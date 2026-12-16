@@ -697,7 +697,8 @@
     1: ['330% auto', '50% 12%'],
     2: ['250% auto', '50% 10%'],
     3: ['250% auto', '50% 10%'],
-    4: ['240% auto', '50% 8%']
+    4: ['240% auto', '50% 8%'],
+    5: ['230% auto', '45% 35%']
   };
   var DEFAULT_CROP = ['250% auto', '50% 10%'];
   var KIND_COLORS = {
@@ -915,7 +916,7 @@
 
   function faceStyle(run) {
     var s = survivor(run);
-    var pic = s ? gamePic(s.pic, 'Res/NPC/') : '';
+    var pic = s ? gamePic(s.pic, 'UI/SelectPeople/') : '';
     if (!pic) return '';
     var crop = FACE_CROPS[run.survivor] || DEFAULT_CROP;
     return bgUrl(pic) + ';background-size:' + crop[0] + ';background-position:' + crop[1];

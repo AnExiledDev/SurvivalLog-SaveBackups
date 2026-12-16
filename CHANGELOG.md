@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.8
+
+- Made for Survival Log 1.2.24311.
+- Every survivor's portrait now shows in the save list. Only the Wage Slave's did before. The Kitten's is framed on its face like the others.
+
 ## 0.5.7
 
 - Made for Survival Log 1.2.24311.
