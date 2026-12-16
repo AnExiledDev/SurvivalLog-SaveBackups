@@ -96,6 +96,22 @@ public sealed class BackupStoreTests : IDisposable
     }
 
     [Fact]
+    public void Restore_leaves_the_copies_the_game_keeps_before_mods_load()
+    {
+        _dirs.Write("Save_A.bytes", "day 3");
+        var meta = Create();
+
+        _dirs.Write("Save_A.bytes.premod.bak", "before mods, latest");
+        _dirs.Write("Save_A.bytes.premod.bak.first", "before mods, first");
+
+        var restored = _store.Restore("Save_A", meta.Id, _dirs.Saves);
+
+        Assert.IsType<Result<Unit>.Done>(restored);
+        Assert.Equal("before mods, latest", _dirs.Read("Save_A.bytes.premod.bak"));
+        Assert.Equal("before mods, first", _dirs.Read("Save_A.bytes.premod.bak.first"));
+    }
+
+    [Fact]
     public void A_restore_that_fails_partway_still_leaves_the_main_file_and_no_temporary_copies()
     {
         _dirs.Write("Save_A.bytes", "day 3");

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.7
+
+- Made for Survival Log 1.2.24311.
+- Restoring a backup no longer deletes the copy of the save the game makes before it first loads the save with mods. Backups no longer include that copy either.
+
 ## 0.5.6
 
 - A rebirth the game turns down no longer makes a Rebirth backup, which pushed out an older one, and no longer holds the game up while it copies.

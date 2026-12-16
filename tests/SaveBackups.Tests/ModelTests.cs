@@ -163,6 +163,9 @@ public sealed class ModelTests
         Assert.True(RunFiles.Belongs("Save_A", "Save_A.bytes.ending.3"));
         Assert.False(RunFiles.Belongs("Save_A", "Save_A.bytes.bak"));
         Assert.False(RunFiles.Belongs("Save_A", "Save_A.bytes.tmp"));
+        Assert.False(RunFiles.Belongs("Save_A", "Save_A.bytes.premod.bak"));
+        Assert.False(RunFiles.Belongs("Save_A", "Save_A.bytes.premod.bak.first"));
+        Assert.False(RunFiles.Belongs("Save_A", "Save_A.premod.bak.first"));
         Assert.False(RunFiles.Belongs("Save_A", "Save_AB.bytes"));
         Assert.Equal("Save_A", RunFiles.Stem("Save_A.bytes"));
     }

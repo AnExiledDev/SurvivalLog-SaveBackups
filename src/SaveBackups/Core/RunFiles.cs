@@ -9,7 +9,8 @@ namespace SaveBackups.Core;
 /// The files on disk that make up one run. The game keeps a run as Save_X.bytes plus files named after it: the round
 /// file (Save_X.round.bytes), the rebirth day snapshots (Save_X.snap0.bytes to snap5) and the ending snapshots
 /// (Save_X.bytes.ending.N). A backup copies all of them, so a restored run's snapshots match its main file. The
-/// game's .bak copy of the main file and its half-written temp files are left out.
+/// game's .bak copies of the main file are left out: Save_X.bytes.bak, and the .premod.bak and .premod.bak.first
+/// copies it makes before it loads a save with mods. So are its half-written temp files.
 /// </summary>
 public static class RunFiles
 {
@@ -32,6 +33,7 @@ public static class RunFiles
         if (string.IsNullOrEmpty(stem) || !fileName.StartsWith(stem + ".", StringComparison.OrdinalIgnoreCase)) return false;
 
         return !fileName.EndsWith(".bak", StringComparison.OrdinalIgnoreCase)
+               && !fileName.Contains(".bak.", StringComparison.OrdinalIgnoreCase)
                && !fileName.EndsWith(".tmp", StringComparison.OrdinalIgnoreCase)
                && !fileName.Contains(".tmp", StringComparison.OrdinalIgnoreCase)
                && !fileName.EndsWith(BackupStore.TempSuffix, StringComparison.OrdinalIgnoreCase);
