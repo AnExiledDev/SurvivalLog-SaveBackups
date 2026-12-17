@@ -1002,7 +1002,6 @@
     var sub = [where(run)];
     if (run.finished && run.status) sub.push(run.status);
     else if (run.endless) sub.push(t('endless'));
-    if (run.season) sub.push(t(run.season));
     sub.push(ago(run.lastPlayedAgo));
     var count = (run.backups || []).length;
     var pips = '';
