@@ -45,6 +45,7 @@ Steam Cloud only syncs `Saves`, so the backups stay on this PC. Copy the folder 
 
 - In a run, the save manager can't load a save, start a new game, or restore over, rename or delete the run you are playing. Quit to the title screen to do those.
 - A copied save doesn't get the original's ending snapshots, so you can't jump back to one of the original's endings from it.
+- The Veteran's endings end the run right away, and the game doesn't save an ending choice for him, so his runs get no ending backup. Restore that day's morning backup to play his ending again.
 - A game snapshot can only be loaded as a new save. It can't replace the save it belongs to.
 - Pictures are taken only while you play. Backups made on the title screen, and those from before 0.3.0, have none. Backups from before 0.4.0 have only the small picture.
 - The Steam Cloud check compares the loop and day the game's save list shows with the newest backup. A save you rolled back on purpose with the game's tools can show the warning once. **Dismiss** clears it.

@@ -4,6 +4,7 @@
 
 - Made for Survival Log 1.2.24330.
 - A save's details show whether it plays by the Winter Rules or the Autumn Rules.
+- The Veteran's endings end the run right away, so his runs get no ending backup. The morning backup from that day lets you play his ending again. This is now listed under known issues.
 
 ## 0.5.8
 
