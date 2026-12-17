@@ -279,7 +279,7 @@ internal sealed class GameSaves
 
     /// <summary>
     /// The runs in the save list as the manager shows them from inside a run, where the Load screen's list is not
-    /// built: names and progress from the list itself, and no texts of the game's.
+    /// built: names and progress from the list itself, without the game's text.
     /// </summary>
     public List<RunView> HistoryRuns()
     {
