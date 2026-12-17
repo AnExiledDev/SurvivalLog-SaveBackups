@@ -271,7 +271,7 @@ internal sealed class GameSaves
                 Text(row.DiffText),
                 Text(row.PhaseText),
                 Flag(row.IsFinished),
-                Flag(row.IsEndless)) { SurvivorId = run?.SurvivorId ?? 0 });
+                Flag(row.IsEndless)) { SurvivorId = run?.SurvivorId ?? 0, RuleVersion = run?.RuleVersion ?? 0 });
         }
 
         return views;
@@ -286,7 +286,7 @@ internal sealed class GameSaves
         var views = new List<RunView>();
 
         foreach (var run in History())
-            views.Add(new RunView(run.FileName, run.Name, run.Progress, "", "", "", "", "", "", run.IsFinished, false) { SurvivorId = run.SurvivorId });
+            views.Add(new RunView(run.FileName, run.Name, run.Progress, "", "", "", "", "", "", run.IsFinished, false) { SurvivorId = run.SurvivorId, RuleVersion = run.RuleVersion });
 
         return views;
     }
@@ -404,7 +404,10 @@ internal sealed class GameSaves
     public static void Enter(string fileName) => Reducer_Web_MainUI.EnterSaveByFileName(fileName);
 
     private static RunFacts Facts(string fileName, string name, HistoryChild child) =>
-        new(fileName, name, new Progress(child.Turn, child.Day, child.GameTime), child.PlayerSelectId, child.DifficultyPresetId, child.IsFinished);
+        new(fileName, name, new Progress(child.Turn, child.Day, child.GameTime), child.PlayerSelectId, child.DifficultyPresetId, child.IsFinished)
+        {
+            RuleVersion = child.EndingRuleVersion,
+        };
 
     private static string Text(R3.ReactiveProperty<string>? property) => property?.Value ?? "";
 

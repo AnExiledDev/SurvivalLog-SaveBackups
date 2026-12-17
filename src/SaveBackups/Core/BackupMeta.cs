@@ -5,7 +5,11 @@ using System.Text.Json;
 namespace SaveBackups.Core;
 
 /// <summary>What the game knew about a run when a backup was made, copied from its save list entry.</summary>
-public sealed record RunFacts(string FileName, string Name, Progress Progress, int SurvivorId, int PresetId, bool IsFinished);
+public sealed record RunFacts(string FileName, string Name, Progress Progress, int SurvivorId, int PresetId, bool IsFinished)
+{
+    /// <summary>The save's EndingRuleVersion, for the save list; not kept in backup.json.</summary>
+    public int RuleVersion { get; init; }
+}
 
 /// <summary>
 /// A backup's backup.json: when and why it was made and what the run looked like. <see cref="Id"/> is the folder name

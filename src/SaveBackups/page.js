@@ -47,6 +47,8 @@
     game: ['Game {0}', '游戏版本 {0}'],
     withBackups: ['{0} with backups', '含备份 {0}'],
     endless: ['Endless', '无尽'],
+    winter: ['Winter Rules', '冬季规则'],
+    autumn: ['Autumn Rules', '秋季规则'],
 
     safe: ['Backed up', '已备份'],
     safeSub: ['Newest: {0} ({1})', '最新：{0}（{1}）'],
@@ -1000,6 +1002,7 @@
     var sub = [where(run)];
     if (run.finished && run.status) sub.push(run.status);
     else if (run.endless) sub.push(t('endless'));
+    if (run.season) sub.push(t(run.season));
     sub.push(ago(run.lastPlayedAgo));
     var count = (run.backups || []).length;
     var pips = '';
@@ -1063,6 +1066,7 @@
   function hero(run) {
     var mode = [survivorName(run), run.diff].filter(Boolean);
     if (run.endless) mode.push(t('endless'));
+    if (run.season) mode.push(t(run.season));
     var reached = whereAt(run) + (run.finished && run.status ? DOT + run.status : '');
     var meta = [t('played', playTime(run.played)), t('lastPlayed', ago(run.lastPlayedAgo)), t('game', view.version || '-'), t('withBackups', size((run.saveBytes || 0) + backupBytes(run)))];
     var big = '';

@@ -25,6 +25,12 @@ public sealed record RunView(
 {
     /// <summary>The survivor's PlayerSelect id, for their portrait; 0 when unknown.</summary>
     public int SurvivorId { get; init; }
+
+    /// <summary>The save's EndingRuleVersion: 1 plays by the autumn rules, 2 and up by the winter rules, 0 is older.</summary>
+    public int RuleVersion { get; init; }
+
+    /// <summary>"winter", "autumn" or "", as the game's save list tells them apart.</summary>
+    public string Season => RuleVersion >= 2 ? "winter" : RuleVersion >= 1 ? "autumn" : "";
 }
 
 /// <summary>A survivor as the new game screen shows them: names in both languages and the two pictures under the WebUI's UI/SelectPeople.</summary>
@@ -150,6 +156,7 @@ public static class PageModel
                 json.WriteString("phase", run.Phase);
                 json.WriteBoolean("finished", run.IsFinished);
                 json.WriteBoolean("endless", run.IsEndless);
+                json.WriteString("season", run.Season);
                 json.WriteBoolean("pinned", note.IsPinned);
                 json.WriteString("note", note.Note);
                 json.WriteNumber("played", note.PlayedSeconds);

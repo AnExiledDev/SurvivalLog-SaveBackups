@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.9
+
+- Made for Survival Log 1.2.24330.
+- The save manager shows which saves play by the Winter Rules or the Autumn Rules.
+
 ## 0.5.8
 
 - Made for Survival Log 1.2.24311.

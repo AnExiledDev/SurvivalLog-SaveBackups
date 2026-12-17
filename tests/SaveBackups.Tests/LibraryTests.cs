@@ -527,6 +527,21 @@ public sealed class LibraryTests : IDisposable
         Assert.Equal(meta.Id, backup.GetProperty("id").GetString());
     }
 
+    // The game's save list marks a save by the rules its ending runs under: 1 is autumn, 2 and up is winter, older saves have none.
+    [Theory]
+    [InlineData(0, "")]
+    [InlineData(1, "autumn")]
+    [InlineData(2, "winter")]
+    [InlineData(3, "winter")]
+    public void A_save_shows_the_season_of_its_ending_rules(int ruleVersion, string season)
+    {
+        var screen = new Screen(new[] { View("Save_A") with { RuleVersion = ruleVersion } }, Array.Empty<BackupMeta>(), new Dictionary<string, DateTime>(), "/b", "F8", false);
+
+        var run = JsonDocument.Parse(PageModel.Json(screen)).RootElement.GetProperty("runs")[0];
+
+        Assert.Equal(season, run.GetProperty("season").GetString());
+    }
+
     [Fact]
     public void Bin_entries_say_how_many_days_they_have_left()
     {
