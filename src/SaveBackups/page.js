@@ -12,287 +12,6 @@
   var WIN_ID = 'slsb';
   var DOT = ' \u00b7 ';
 
-  // Every word the save manager shows, English then Simplified Chinese. {0}, {1} are filled in.
-  var TEXT = {
-    tabSaves: ['Saves', '存档'],
-    tabBin: ['Trash', '回收站'],
-    tabSettings: ['Settings', '设置'],
-    deco: ['// Save Backups', '// 存档备份'],
-    decoSaves: ['{0} saves', '{0} 个存档'],
-    decoBackups: ['{0} backups', '{0} 个备份'],
-    decoPlaying: ['playing {0}', '正在游玩 {0}'],
-    close: ['close', '关闭'],
-
-    search: ['Search saves, survivors, notes', '搜索存档、角色、备注'],
-    filters: { all: ['All', '全部'], live: ['In progress', '进行中'], end: ['Finished', '已结束'], warn: ['Needs a look', '需要查看'] },
-    sorts: { played: ['Last played', '最近游玩'], days: ['Most days', '天数最多'], survivor: ['Survivor', '角色'], name: ['Name', '名称'] },
-    grpPinned: ['Pinned', '置顶'],
-    grpSaves: ['Saves', '存档'],
-    grpSort: ['Sort: {0}', '排序：{0}'],
-    newGame: ['+ New game', '+ 新游戏'],
-    noMatch: ['No saves match.', '没有符合条件的存档。'],
-    pip: { playing: ['Playing', '游玩中'], ending: ['Ending', '结局'], check: ['Check', '待查看'], endless: ['Endless', '无尽'], none: ['None', '无'] },
-    storage: ['Backups', '备份'],
-    storageOf: ['{0} of {1}', '{0} / {1}'],
-    storageSaves: ['Your saves {0}', '存档本身 {0}'],
-    storageBin: ['Trash {0}', '回收站 {0}'],
-
-    day: ['Day {0}', '第 {0} 天'],
-    dayAt: ['Day {0}, {1}', '第 {0} 天 {1}'],
-    loopDay: ['Loop {0}, day {1}', '第 {0} 轮第 {1} 天'],
-    loopDayAt: ['Loop {0}, day {1}, {2}', '第 {0} 轮第 {1} 天 {2}'],
-    loop: ['Loop {0}', '第 {0} 轮'],
-    played: ['Played {0}', '游玩 {0}'],
-    lastPlayed: ['Last played {0}', '上次游玩 {0}'],
-    game: ['Game {0}', '游戏版本 {0}'],
-    withBackups: ['{0} with backups', '含备份 {0}'],
-    endless: ['Endless', '无尽'],
-    winter: ['Winter Rules', '冬季规则'],
-    autumn: ['Autumn Rules', '秋季规则'],
-
-    safe: ['Backed up', '已备份'],
-    safeSub: ['Newest: {0} ({1})', '最新：{0}（{1}）'],
-    noneYet: ['No backups yet', '还没有备份'],
-    noneYetSub: ['The first one is made tomorrow morning', '明天早上会自动备份第一次'],
-    wentBack: ['Went back in time', '存档变旧了'],
-    wentBackSub: ['Your newest backup is ahead of it', '你的最新备份比它新'],
-    playingNow: ['Playing now', '正在游玩'],
-
-    cont: ['Continue', '继续'],
-    seeEnding: ['See the ending', '查看结局'],
-    backUp: ['Back up now', '立即备份'],
-    rename: ['Rename', '改名'],
-    pin: ['Pin', '置顶'],
-    unpin: ['Unpin', '取消置顶'],
-    duplicate: ['Duplicate', '复制'],
-    exportBtn: ['Export', '导出'],
-    openFolder: ['Open folder', '打开文件夹'],
-    del: ['Delete', '删除'],
-    notePh: ['Add a note to this save', '给这个存档写个备注'],
-    playingHint: ['This save is open in your game right now. You can back it up or copy it. To load, replace or delete it, quit to the title screen first.', '这个存档正在游戏中运行。现在可以备份或复制它。要读取、替换或删除，请先退回标题画面。'],
-    otherHint: ['To load a different save, quit to the title screen first.', '要读取其他存档，请先退回标题画面。'],
-
-    behindTitle: ['This save went back in time.', '这个存档变旧了。'],
-    behindBody: ['It is at {0} now, but your backup from {1} is at {2}. This happens when Steam Cloud puts back an older copy, or after a crash. The newer copy is safe in your backups.', '它现在在{0}，但你 {1} 的备份在{2}。Steam 云放回旧存档或者游戏崩溃时就会这样。较新的那份在备份里，很安全。'],
-    lookBoth: ['Look at both', '对比两者'],
-    dismiss: ['Dismiss', '忽略'],
-
-    tabBackups: ['Backups', '备份'],
-    tabSnaps: ['Day snapshots', '每日快照'],
-    tabPhotos: ['Ending photos', '结局照片'],
-    bkFilter: { all: ['All', '全部'], auto: ['Automatic', '自动'], mine: ['Yours', '手动'], kept: ['Kept forever', '永久保留'] },
-    snapsIntro: ['The game keeps these so a rebirth can go back to them. Any of them can become a save of its own.', '游戏保存这些快照供重生时回到过去。每一个都可以变成一个新存档。'],
-    photosIntro: ['The game takes these at each ending this save reached.', '这个存档每到达一个结局，游戏都会拍下照片。'],
-    nowRow: ['The save right now', '存档现在的样子'],
-    newest: ['Newest', '最新'],
-    older: ['Older game', '旧版本'],
-    noKind: ['Nothing here yet.', '这里还没有。'],
-
-    howTitle: ['How backups work', '备份是怎么工作的'],
-    how1: ['Automatic', '自动备份'],
-    how1b: ['Every morning, when you quit, and before a rebirth, an expedition or a zombie wave.', '每天早上、退出时，以及重生、出门探索和尸潮之前都会备份。'],
-    how2: ['Out of Steam Cloud\'s reach', '不受 Steam 云影响'],
-    how2b: ['Backups are kept in their own folder, so an older copy from Steam Cloud can never replace them.', '备份放在单独的文件夹里，云端的旧存档永远不会覆盖它们。'],
-    how3: ['Restore any of them', '随时恢复'],
-    how3b: ['Restore a backup as a new save next to this one, or over this save. Replacing the save backs it up first, so you can always go back.', '可以把备份恢复为新存档，也可以直接覆盖这个存档。覆盖前会先备份当前存档，随时都能回去。'],
-    howKey: ['You can also press {0} in a run, or use Back up now in the pause menu.', '游戏中也可以按 {0}，或者在暂停菜单里点「立即备份」。'],
-    howPause: ['You can also use Back up now in the pause menu.', '游戏中也可以在暂停菜单里点「立即备份」。'],
-
-    restore: ['Restore', '恢复'],
-    compare: ['Compare with now', '与现在对比'],
-    keep: ['Keep forever', '永久保留'],
-    unkeep: ['Kept forever', '已永久保留'],
-    noteBtn: ['Note', '备注'],
-    playAsNew: ['Play as a new save', '作为新存档游玩'],
-    noPicture: ['No picture', '没有截图'],
-    noPictureWhy: ['Pictures are taken only for backups made while you play.', '只有游玩时做的备份才会截图。'],
-    thisIsNow: ['This is your save as it is right now.', '这是存档现在的样子。'],
-    atThis: ['At this backup', '备份时的状态'],
-    atNow: ['Right now', '现在的状态'],
-    atSnap: ['At this snapshot', '快照时的状态'],
-    nowVal: ['now {0}', '现在 {0}'],
-    madeAt: ['Made {0}', '备份于 {0}'],
-    madeAuto: ['automatic', '自动'],
-    madeYou: ['made by you', '手动'],
-    byGame: ['kept by the game', '由游戏保存'],
-    oldWarn: ['Made on game version {0}, and you are playing {1}. It may not load as it did.', '这是游戏版本 {0} 时的备份，当前版本是 {1}，读取后可能和原来不一样。'],
-    st: { life: ['Life', '生命'], satiety: ['Satiety', '饱腹'], mood: ['Morale', '心态'], stamina: ['Stamina', '体力'], planning: ['Planning Points', '信念点'], survival: ['Survival Points', '生存点'], items: ['Items', '物品'], day: ['Day', '天数'] },
-
-    kinds: {
-      now: ['Now', '现在'],
-      morning: ['Morning', '早上'],
-      quit: ['Quit', '退出'],
-      rebirth: ['Before rebirth', '重生前'],
-      manual: ['Made by you', '手动备份'],
-      safety: ['Before a restore or delete', '恢复或删除前'],
-      expedition: ['Before an expedition', '探索前'],
-      wave: ['Before a zombie wave', '尸潮前'],
-      ending: ['Ending', '结局'],
-      imported: ['Imported', '导入'],
-      timer: ['Timer', '定时'],
-      update: ['Before mod updates', '模组更新前'],
-      snap: ['Day snapshot', '每日快照'],
-      round: ['Start of the loop', '本轮开始']
-    },
-    to: ['to {0}', '去{0}'],
-
-    cancel: ['Cancel', '取消'],
-    closeBtn: ['Close', '关闭'],
-    save: ['Save', '保存'],
-    restoreTitle: ['Restore a backup', '恢复备份'],
-    restoreNow: ['Now', '现在'],
-    asNew: ['As a new save', '作为新存档'],
-    safest: ['Safest', '最安全'],
-    asNewBody: ['A copy from {0} is added to your saves. {1} stays exactly as it is.', '把{0}的副本加到存档列表里，「{1}」保持原样。'],
-    replace: ['Replace this save', '替换这个存档'],
-    replaceBody: ['The save goes back to {0}. The save as it is now, at {1}, is backed up first, so you can come back to it from this list.', '存档回到{0}。现在的存档（{1}）会先备份，以后可以从列表里回来。'],
-    replaceBlocked: ['Not while you are playing it. Quit to the title screen first.', '正在游玩时不能替换，请先回到标题画面。'],
-    doAsNew: ['Add as a new save', '加为新存档'],
-    doReplace: ['Go back to {0}', '回到{0}'],
-
-    compareTitle: ['Compare with now', '与现在对比'],
-    then: ['Then', '当时'],
-    nowCol: ['Now', '现在'],
-    change: ['Change', '变化'],
-    same: ['same', '不变'],
-    itemsChanged: ['What changed in your storage since then', '从那以后储物的变化'],
-    gained: ['Gained since', '之后多了'],
-    lost: ['Used or lost since', '之后用掉或丢了'],
-    noItemChange: ['No change in items.', '物品没有变化。'],
-
-    cloudTitle: ['A save went back in time', '存档变旧了'],
-    cloudBody: ['<b>{0}</b> is older than your newest backup of it. Steam Cloud or another PC may have put back an older copy.', '「{0}」比它的最新备份还旧，可能是 Steam 云或别的电脑放回了旧存档。'],
-    onDisk: ['On disk now', '当前存档'],
-    newestBackup: ['Your newest backup', '你的最新备份'],
-    written: ['written {0}', '写入于 {0}'],
-    made: ['made {0}', '备份于 {0}'],
-    cloudFoot: ['Whichever you pick, the other one stays in your backups.', '无论选哪个，另一个都会留在备份里。'],
-    keepDisk: ['Keep {0}', '保留{0}'],
-    useBackup: ['Use {0}', '使用{0}'],
-
-    exportTitle: ['Export', '导出'],
-    exportBody: ['Export <b>{0}</b> as one .slsave file. Move it to another PC, keep it somewhere safe, or send it with a bug report.', '把「{0}」导出为一个 .slsave 文件，可以拿到别的电脑、妥善保存，或随问题报告一起发送。'],
-    exportSave: ['The save as it is now', '存档现在的样子'],
-    exportAll: ['All {0} backups', '全部 {0} 个备份'],
-    exportAllSize: ['{0} instead of {1}', '{0}，只导出存档为 {1}'],
-    exportExtras: ['Pictures and your notes', '截图和备注'],
-    savedTo: ['Saved to', '保存到'],
-
-    importBtn: ['Import', '导入'],
-    importTitle: ['Import a save', '导入存档'],
-    importBody: ['Put a <b>.slsave</b> file, or a loose <b>Save_*.bytes</b> file from another PC, in this folder, then pick it here.', '把 <b>.slsave</b> 文件或别的电脑上的 <b>Save_*.bytes</b> 存档放进这个文件夹，再在这里选择。'],
-    importLoose: ['A loose save file', '单独的存档文件'],
-    importBad: ['Could not be read', '无法读取'],
-    importPoints: ['{0} backups', '{0} 个备份'],
-    importFoot: ['It is added as a new save. Nothing you have is replaced.', '会作为新存档加入，不会替换已有的存档。'],
-    lookAgain: ['Look again', '刷新'],
-
-    deleteTitle: ['Delete this save?', '删除这个存档？'],
-    deleteBody: ['<b>{0}</b> and its {1} backups go to the trash. You can put them back for {2} days.', '「{0}」和它的 {1} 个备份会移到回收站，{2} 天内都可以还原。'],
-    removeTitle: ['Delete this backup?', '删除这个备份？'],
-    removeBody: ['{0} ({1}) goes to the trash. You can put it back for {2} days.', '{0}（{1}）会移到回收站，{2} 天内都可以还原。'],
-    renameTitle: ['Rename', '改名'],
-    noteTitle: ['Note on this backup', '这个备份的备注'],
-    noteHint: ['A few words to tell it apart. Leave it empty to remove the note.', '写几个字方便区分。留空就是删除备注。'],
-
-    binIntro: ['Deleted saves and removed backups wait here for {0} days, then they are gone for good. Backups that get thinned out land here too.', '删除的存档和备份会在这里保留 {0} 天，之后永久删除。被精简掉的备份也会先放到这里。'],
-    binSaves: ['Deleted saves', '已删除的存档'],
-    binBackups: ['Backups', '备份'],
-    binEmpty: ['The trash is empty.', '回收站是空的。'],
-    putBack: ['Put back', '还原'],
-    deleteNow: ['Delete now', '立即删除'],
-    emptyBin: ['Empty the trash ({0})', '清空回收站（{0}）'],
-    emptyTitle: ['Empty the trash?', '清空回收站？'],
-    emptyBody: ['Everything in the trash is deleted for good: {0}.', '回收站里的所有内容将被永久删除：{0}。'],
-    daysLeft: ['{0} days left', '还剩 {0} 天'],
-    thinned: ['thinned out', '已精简'],
-    deletedWhy: ['deleted', '已删除'],
-    goneRun: ['Putting it back brings its newest backup back into your saves.', '还原后，它的最新备份会回到存档列表。'],
-    backupsN: ['{0} backups', '{0} 个备份'],
-
-    setNav: [
-      ['When to back up', '何时备份'],
-      ['How long to keep them', '保留多久'],
-      ['Where they go', '保存位置'],
-      ['Extras', '其他']
-    ],
-    setNavSub: [
-      ['{0} of 8 on', '已开启 {0} / 8'],
-      ['{0} days, then daily', '{0} 天全留，之后每天一个'],
-      ['Default folder', '默认文件夹'],
-      ['Key, pictures, messages', '按键、截图、提示']
-    ],
-    setWhenEx: ['Each kind of backup has its own count, so lots of expedition backups never push out your morning ones. 0 keeps them all.', '每种备份单独计数，探索前的备份再多也不会挤掉早上的备份。0 表示全部保留。'],
-    keepN: ['Keep', '保留'],
-    always: ['Always', '始终'],
-    every: ['every', '每'],
-    minutes: ['minutes', '分钟'],
-    trig: {
-      morning: ['Every morning', '每天早上', 'When a new day starts, right after the game saves.', '新的一天开始、游戏存档之后。'],
-      expedition: ['Before each expedition', '每次探索前', 'When you leave home for a map.', '离家前往地图时。'],
-      wave: ['Before a zombie wave', '尸潮前', 'Once a day, the last save before it hits.', '每天一次，尸潮来临前的最后一次存档。'],
-      rebirth: ['Before a rebirth', '重生前', 'The next loop never writes over it.', '下一轮不会覆盖它。'],
-      ending: ['At an ending', '到达结局时', 'So you can go back and try another ending.', '方便回去尝试其他结局。'],
-      quit: ['When you quit', '退出时', 'To the title screen or out of the game.', '回到标题画面或退出游戏时。'],
-      timer: ['On a timer', '定时备份', 'Real minutes, counted only while you play.', '现实时间，只在游玩时计时。'],
-      update: ['Before mod updates', '模组更新前', 'When the Mod Manager installs updates.', 'Mod Manager 安装更新时。'],
-      manual: ['Your own backups', '手动备份', 'Back up now, here or in the pause menu.', '这里或暂停菜单里的「立即备份」。'],
-      safety: ['Before a restore or delete', '恢复或删除前', 'So any step here can be undone.', '这里的任何操作都能撤销。']
-    },
-    ladderEx: ['Old backups are thinned out automatically, so the folder doesn\'t fill up and you can still go far back. The days here are days in the game.', '旧备份会自动精简，文件夹不会被塞满，也依然能回到很久以前。这里的天数是游戏里的天数。'],
-    lad1a: ['Keep everything from the last', '保留最近'],
-    lad1b: ['days of play', '天的全部备份'],
-    lad2a: ['Then one a day for', '之后每天保留一个，持续'],
-    lad2b: ['more days', '天'],
-    lad3a: ['Then the last one of each loop', '再往前，每轮保留最后一个'],
-    lad3b: ['forever', '永久'],
-    ladKept: ['Backups you keep forever are never thinned out or removed.', '永久保留的备份不会被精简或删除。'],
-    ladNow: ['Today', '今天'],
-    ladOld: ['Older', '更早'],
-    maxMb: ['Space limit for all backups', '所有备份的空间上限', 'When it fills up, the trash is emptied first, then the oldest automatic backups are deleted. 0 means no limit.', '满了以后先清空回收站，再删除最旧的自动备份。0 表示不限。'],
-    binDays: ['The trash keeps things for', '回收站保留', '0 keeps them until you empty it.', '0 表示保留到你手动清空。'],
-    days: ['days', '天'],
-    mb: ['MB', 'MB'],
-    folder: ['Backup folder', '备份文件夹', 'Outside the game\'s Saves folder, so Steam Cloud never touches it. Leave it empty for the default.', '在游戏的存档文件夹之外，Steam 云不会碰它。留空就是默认位置。'],
-    second: ['Second copy', '第二份副本', 'Every backup is copied here too, for example to another drive, a USB stick, OneDrive or Dropbox. Leave it empty for no second copy.', '每个备份也会复制一份到这里，比如另一块硬盘、U 盘、OneDrive 或 Dropbox。留空就是不复制。'],
-    setPath: ['Set', '设置'],
-    cloudNote: ['Steam Cloud only syncs the game\'s Saves folder, so your backups stay on this PC. Set a second copy if you want them somewhere else too.', 'Steam 云只同步游戏的存档文件夹，所以备份只在这台电脑上。想在别处也留一份，就设置第二份副本。'],
-    keyRow: ['Back up now key', '立即备份按键', 'Saves the run and backs it up. Click, then press a key. Backspace clears it.', '保存当前这局并备份。点击后按下按键，退格键清除。'],
-    keyNone: ['None', '无'],
-    keyPress: ['Press a key', '请按键'],
-    pics: ['Take a picture with each backup', '每次备份时截图', 'Only for backups made while you play.', '只限游玩时做的备份。'],
-    verify: ['Check every backup after writing it', '写入后检查每个备份', 'Each backup is read back, so a broken copy never counts as a backup.', '每个备份都会回读一遍，坏掉的副本不会被当成备份。'],
-    warnBehind: ['Warn me when a save goes back in time', '存档变旧时提醒我', 'For example after Steam Cloud puts back an older copy.', '比如 Steam 云放回了旧存档。'],
-    snapsRow: ['Show the game\'s day snapshots', '显示游戏的每日快照', 'Adds the Day snapshots tab to each save.', '在每个存档里显示「每日快照」标签。'],
-    replaceScreen: ['Open the save manager from the Load button', '点击「读取」时打开存档管理', 'Off opens the default Load screen.', '关闭后打开默认的读取画面。'],
-    toasts: ['Show a message for each automatic backup', '每次自动备份时显示提示', '', ''],
-    uiScale: ['Window size', '窗口大小', 'From 75 to 200. At 0 it follows the UI size set in Exiled\'s Toolkit.', '范围 75 到 200。设为 0 时跟随 Exiled\'s Toolkit 的界面大小。'],
-    percent: ['%', '%'],
-
-    footOk: ['All {0} saves are backed up. Newest backup: {1}, {2}.', '全部 {0} 个存档都有备份。最新备份：{1}，{2}。'],
-    footSome: ['{0} of {1} saves are backed up. Newest backup: {2}, {3}.', '{1} 个存档中有 {0} 个已备份。最新备份：{2}，{3}。'],
-    footWarn: ['{0} save needs a look.', '有 {0} 个存档需要查看。'],
-    footRun: ['To load a save or start a new game, quit to the title screen first.', '要读取存档或开始新游戏，请先退回标题画面。'],
-    defaultLoad: ['Default Load screen', '默认读取画面'],
-
-    toastBackup: ['Backed up: {0}', '已备份：{0}'],
-    toastDone: ['Done: {0}', '完成：{0}'],
-    ago: { now: ['just now', '刚刚'], min: ['{0} min ago', '{0} 分钟前'], hour: ['{0} h ago', '{0} 小时前'], day: ['yesterday', '昨天'], days: ['{0} days ago', '{0} 天前'] },
-    noRuns: ['No saves yet.', '还没有存档。'],
-    noPictureSnap: ['The game keeps no picture with its snapshots.', '游戏的快照没有截图。'],
-    reading: ['Reading the save...', '正在读取存档...'],
-    untilEmptied: ['Kept until you empty the trash', '保留到你清空回收站'],
-    binIntroKeep: ['Deleted saves and removed backups wait here until you empty the trash. Backups that get thinned out land here too.', '删除的存档和备份会一直留在这里，直到你清空回收站。被精简掉的备份也会先放到这里。'],
-    openNow: ['Open the backup folder', '打开备份文件夹', '', ''],
-    footNone: ['No backups yet. The first ones are made the next time you play.', '还没有备份。下次游玩时会自动开始备份。'],
-    deleteBodyKeep: ['<b>{0}</b> and its {1} backups go to the trash. You can put them back until you empty it.', '「{0}」和它的 {1} 个备份会移到回收站，清空回收站之前都可以还原。'],
-    removeBodyKeep: ['{0} ({1}) goes to the trash. You can put it back until you empty it.', '{0}（{1}）会移到回收站，清空回收站之前都可以还原。'],
-    deleteForGood: ['{0} and all its backups are deleted for good.', '「{0}」和它的所有备份将被永久删除。'],
-    looking: ['Looking in the folder...', '正在查看文件夹...'],
-    importNone: ['Nothing in the folder yet.', '文件夹里还没有文件。'],
-    playTime: ['{0} h {1} m', '{0} 小时 {1} 分']
-  };
-
   var CSS = `
 #slsb-root { position: fixed; inset: 0; z-index: 2147481000; background: rgba(0,0,0,0.6); animation: slsb-fade .2s ease; }
 @keyframes slsb-fade { from { opacity: 0; } }
@@ -712,6 +431,7 @@
   var TILES = ['planning', 'survival', 'items'];
   var SORTS = ['played', 'days', 'survivor', 'name'];
   var FILTERS = ['all', 'live', 'end', 'warn'];
+  var BACKUP_FILTERS = ['all', 'auto', 'mine', 'kept'];
   var TRIGGERS = [
     ['morning', 'Backups.OnMorning', 'Keep.Morning'],
     ['expedition', 'Backups.BeforeExpedition', 'Keep.Expedition'],
@@ -773,21 +493,65 @@
     return !!(view && view.zh);
   }
 
+  // A game name sent in both languages, such as an item or a survivor.
   function pick(pair) {
     return pair ? pair[isZh() ? 1 : 0] || pair[0] : '';
+  }
+
+  // The plugin sends the words in the game's language (Core/PageTexts.cs) before it opens the manager, and the page
+  // reads them by name.
+  function words() {
+    return window.__slsavebackupsWords || {};
+  }
+
+  function has(name) {
+    return Object.prototype.hasOwnProperty.call(words(), name);
+  }
+
+  // A missing word shows its name, so a gap is easy to spot.
+  function word(name) {
+    return has(name) ? words()[name] : name;
+  }
+
+  function hintOf(name) {
+    return has(name + '.hint') ? words()[name + '.hint'] : '';
   }
 
   function fill(text, args) {
     return String(text).replace(/\{(\d)\}/g, function (m, i) { return args[i] == null ? '' : args[i]; });
   }
 
-  // A text by key, with {0}, {1}... filled from the remaining arguments.
-  function t(key) {
-    return fill(pick(TEXT[key]), [].slice.call(arguments, 1));
+  // A word by name, with {0}, {1}... filled from the remaining arguments.
+  function t(name) {
+    return fill(word(name), [].slice.call(arguments, 1));
   }
 
   function tf(group, key) {
-    return pick(TEXT[group][key]);
+    return word(group + '.' + key);
+  }
+
+  // A line that changes with a count, such as "1 backup" and "2 backups". The count is {0}, the rest {1} and on.
+  function counted(name, count) {
+    return window.ExiledText.countNamed.apply(null, [words(), name, count].concat([].slice.call(arguments, 2)));
+  }
+
+  // A line with markup in its gaps: the words are escaped, the gaps are not.
+  function htmlLine(name) {
+    return fill(esc(word(name)), [].slice.call(arguments, 1));
+  }
+
+  // Two sentences joined the way the game's language joins them.
+  function sentences(a, b) {
+    return fill(word('sentences'), [a, b]);
+  }
+
+  // A counted line with markup in gap {1}. The count goes in first, then the words are escaped, then the markup.
+  function countHtml(name, count, html) {
+    return fill(esc(counted(name, count, '{1}')), [null, html]);
+  }
+
+  function bold(text) {
+    return '<b>' + esc(text) + '</b>';
   }
 
   function esc(s) {
@@ -815,7 +579,7 @@
     if (seconds < 3600) return fill(tf('ago', 'min'), [Math.round(seconds / 60)]);
     if (seconds < 86400) return fill(tf('ago', 'hour'), [Math.round(seconds / 3600)]);
     if (seconds < 172800) return tf('ago', 'day');
-    return fill(tf('ago', 'days'), [Math.round(seconds / 86400)]);
+    return counted('ago.days', Math.round(seconds / 86400));
   }
 
   function playTime(seconds) {
@@ -831,13 +595,8 @@
     return p.turn > 1 ? t('loopDayAt', p.turn, p.day, p.clock) : t('dayAt', p.day, p.clock);
   }
 
-  // A place written mid-sentence: 'loop 2, day 16' in English.
-  function mid(text) {
-    return isZh() ? text : text.charAt(0).toLowerCase() + text.slice(1);
-  }
-
   function kindName(kind) {
-    return TEXT.kinds[kind] ? tf('kinds', kind) : kind;
+    return has('kinds.' + kind) ? tf('kinds', kind) : kind;
   }
 
   function kindDot(kind) {
@@ -1247,7 +1006,7 @@
     var tabs = [['backups', t('tabBackups'), count]];
     if (snaps.length) tabs.push(['snaps', t('tabSnaps'), snaps.length]);
     if (photos.length) tabs.push(['photos', t('tabPhotos'), photos.length]);
-    var chips = ui.sub === 'backups' && count ? '<div class="chips">' + ['all', 'auto', 'mine', 'kept'].map(function (k) {
+    var chips = ui.sub === 'backups' && count ? '<div class="chips">' + BACKUP_FILTERS.map(function (k) {
       return '<button class="chip' + (ui.bkFilter === k ? ' on' : '') + '" data-bkf="' + k + '">' + esc(tf('bkFilter', k)) + '</button>';
     }).join('') + '</div>' : '';
     var head = '<div class="tabs">' + tabs.map(function (x) {
@@ -1278,13 +1037,13 @@
   function leftBar(days) {
     if (days < 0) return '<div class="left">' + esc(t('untilEmptied')) + '</div>';
     var max = Number(view.binDays) || 30;
-    return '<div class="left' + (days <= 5 ? ' low' : '') + '">' + esc(t('daysLeft', days)) + '<div class="bar"><i style="width:' + Math.max(3, Math.min(100, days / max * 100)) + '%"></i></div></div>';
+    return '<div class="left' + (days <= 5 ? ' low' : '') + '">' + esc(counted('daysLeft', days)) + '<div class="bar"><i style="width:' + Math.max(3, Math.min(100, days / max * 100)) + '%"></i></div></div>';
   }
 
   function trashBody() {
     var deleted = view.deleted || [];
     var bin = view.bin || [];
-    var intro = view.binDays > 0 ? t('binIntro', view.binDays) : t('binIntroKeep');
+    var intro = view.binDays > 0 ? counted('binIntro', view.binDays) : t('binIntroKeep');
     var html = '<div class="binp"><div class="inner"><div class="binhead"><div><div class="t">' + esc(t('tabBin')) + '</div><p>' + esc(intro) + '</p></div><span class="sp"></span>' +
       (trashCount() ? '<button class="btn danger" data-act="emptybin">' + esc(t('emptyBin', size(trashBytes()))) + '</button>' : '') + '</div>';
     if (!trashCount()) return html + '<div class="bin-empty">' + esc(t('binEmpty')) + '</div></div></div>';
@@ -1294,7 +1053,7 @@
         var shot = newestShot(run.stem, run.backups);
         var newest = (run.backups || [])[0];
         html += '<div class="brow"><div class="th' + (shot ? ' zoomable"' + zoomAttrs(shot) + ' style="' + bgUrl(shot) + '"' : '"') + '>' + face(run) + '</div>' +
-          '<div><div class="bt">' + esc(title(run)) + '</div><div class="bs">' + esc([survivorName(run), where(run), t('backupsN', (run.backups || []).length), size(backupBytes(run))].join(DOT)) + '</div><div class="bs2">' + esc(t('goneRun')) + '</div></div>' +
+          '<div><div class="bt">' + esc(title(run)) + '</div><div class="bs">' + esc([survivorName(run), where(run), counted('backups', (run.backups || []).length), size(backupBytes(run))].join(DOT)) + '</div><div class="bs2">' + esc(t('goneRun')) + '</div></div>' +
           leftBar(run.daysLeft) + '<div class="acts">' + (newest ? '<button class="btn blue" data-act="bringback" data-stem="' + esc(run.stem) + '" data-id="' + esc(newest.id) + '">' + esc(t('putBack')) + '</button>' : '') +
           '<button class="btn danger" data-act="binrundel" data-stem="' + esc(run.stem) + '">' + esc(t('deleteNow')) + '</button></div></div>';
       });
@@ -1323,27 +1082,29 @@
     return '<input class="num" data-set="' + id + '" data-focus="set:' + id + '" type="text" maxlength="7" spellcheck="false" value="' + esc(value) + '"' + (width ? ' style="width:' + width + 'px"' : '') + '>';
   }
 
-  function lab(quad) {
-    var main = isZh() ? quad[1] : quad[0];
-    var hint = isZh() ? quad[3] : quad[2];
-    return '<div><div class="lab">' + esc(main) + '</div>' + (hint ? '<div class="hint">' + esc(hint) + '</div>' : '') + '</div>';
+  // A settings row's label and the hint under it, if it has one.
+  function lab(name) {
+    var hint = hintOf(name);
+    return '<div><div class="lab">' + esc(word(name)) + '</div>' + (hint ? '<div class="hint">' + esc(hint) + '</div>' : '') + '</div>';
   }
 
+  var SETTING_SECTIONS = [0, 1, 2, 3];
+
   function setNavSub(i) {
-    if (i === 0) return fill(pick(TEXT.setNavSub[0]), [TRIGGERS.filter(function (x) { return x[1] && isOn(x[1]); }).length]);
-    if (i === 1) return fill(pick(TEXT.setNavSub[1]), [setting('Keep.KeepAllDays')]);
-    if (i === 2) return setting('Backups.Folder') || pick(TEXT.setNavSub[2]);
-    return pick(TEXT.setNavSub[3]);
+    if (i === 0) return t('setNavSub.0', TRIGGERS.filter(function (x) { return x[1] && isOn(x[1]); }).length);
+    if (i === 1) return counted('setNavSub.1', Number(setting('Keep.KeepAllDays')) || 0);
+    if (i === 2) return setting('Backups.Folder') || t('setNavSub.2');
+    return t('setNavSub.3');
   }
 
   function settingsRail() {
-    return '<div class="rail snav"><div style="height:12px"></div>' + TEXT.setNav.map(function (n, i) {
-      return '<div class="item' + (ui.setSec === i ? ' sel' : '') + '" data-sec="' + i + '"><div class="no">0' + (i + 1) + '</div><div><div class="nm">' + esc(pick(n)) + '</div><div class="ns">' + esc(setNavSub(i)) + '</div></div></div>';
+    return '<div class="rail snav"><div style="height:12px"></div>' + SETTING_SECTIONS.map(function (i) {
+      return '<div class="item' + (ui.setSec === i ? ' sel' : '') + '" data-sec="' + i + '"><div class="no">0' + (i + 1) + '</div><div><div class="nm">' + esc(tf('setNav', i)) + '</div><div class="ns">' + esc(setNavSub(i)) + '</div></div></div>';
     }).join('') + '<div style="flex:1"></div>' + storeBlock() + '</div>';
   }
 
   function setHero(i, intro) {
-    return '<div class="sets-hero"><div class="no">0' + (i + 1) + '</div><div><h2>' + esc(pick(TEXT.setNav[i])) + '</h2>' + (intro ? '<p>' + esc(intro) + '</p>' : '') + '</div></div>';
+    return '<div class="sets-hero"><div class="no">0' + (i + 1) + '</div><div><h2>' + esc(tf('setNav', i)) + '</h2>' + (intro ? '<p>' + esc(intro) + '</p>' : '') + '</div></div>';
   }
 
   function whenSection() {
@@ -1352,7 +1113,7 @@
       var ctl = '';
       if (x[0] === 'timer') ctl += '<span>' + esc(t('every')) + '</span>' + num('Backups.TimerMinutes', 60) + '<span>' + esc(t('minutes')) + '</span><span style="width:14px"></span>';
       ctl += '<span>' + esc(t('keepN')) + '</span>' + num(x[2], 60) + '<span class="all">' + (setting(x[2]) === '0' ? esc(tf('bkFilter', 'all')) : '') + '</span>';
-      return '<div class="row' + (on ? '' : ' off') + '">' + (x[1] ? tog(x[1]) : '<span class="ctl"><span class="always">' + esc(t('always')) + '</span></span>') + lab(TEXT.trig[x[0]]) + '<div class="ctl">' + ctl + '</div></div>';
+      return '<div class="row' + (on ? '' : ' off') + '">' + (x[1] ? tog(x[1]) : '<span class="ctl"><span class="always">' + esc(t('always')) + '</span></span>') + lab('trig.' + x[0]) + '<div class="ctl">' + ctl + '</div></div>';
     }).join('');
   }
 
@@ -1382,30 +1143,30 @@
     return setHero(1, t('ladderEx')) + ladder + density() +
       '<div class="info"><span class="ico">&#9733;</span><div>' + esc(t('ladKept')) + '</div></div>' +
       '<div class="sec-t" style="margin-top:28px"><span>' + esc(t('storage')) + '</span></div>' +
-      '<div class="row notog">' + lab(TEXT.maxMb) + '<div class="ctl">' + num('Keep.MaxTotalMB', 90) + '<span>' + esc(t('mb')) + '</span></div></div>' +
+      '<div class="row notog">' + lab('maxMb') + '<div class="ctl">' + num('Keep.MaxTotalMB', 90) + '<span>' + esc(t('mb')) + '</span></div></div>' +
       (limit ? '<div style="padding:4px 10px 12px"><div class="bar"><i class="b1" style="width:' + Math.min(100, used / limit * 100) + '%"></i></div><div class="store-l"><span style="--c:#4fa8ff">' + esc(t('storageOf', size(used), size(limit))) + '</span></div></div>' : '') +
-      '<div class="row notog">' + lab(TEXT.binDays) + '<div class="ctl">' + num('Keep.TrashDays', 70) + '<span>' + esc(t('days')) + '</span></div></div>';
+      '<div class="row notog">' + lab('binDays') + '<div class="ctl">' + num('Keep.TrashDays', 70) + '<span>' + esc(t('days')) + '</span></div></div>';
   }
 
-  function pathRow(id, quad, placeholder) {
+  function pathRow(id, name, placeholder) {
     var value = drafts['set:' + id] != null ? drafts['set:' + id] : setting(id);
-    return '<div class="row notog" style="align-items:start">' + lab(quad) + '<div class="ctl" style="flex-direction:column;align-items:flex-end;gap:8px"><div style="display:flex;gap:8px">' +
+    return '<div class="row notog" style="align-items:start">' + lab(name) + '<div class="ctl" style="flex-direction:column;align-items:flex-end;gap:8px"><div style="display:flex;gap:8px">' +
       '<input class="path" data-path="' + id + '" data-focus="set:' + id + '" type="text" spellcheck="false" value="' + esc(value) + '" placeholder="' + esc(placeholder) + '">' +
       '<button class="btn" data-act="setpath" data-id="' + id + '">' + esc(t('setPath')) + '</button></div></div></div>';
   }
 
   function whereSection() {
-    return setHero(2, '') + pathRow('Backups.Folder', TEXT.folder, view.folder || '') + pathRow('Backups.SecondFolder', TEXT.second, 'D:\\Backups\\Survival Log') +
-      '<div class="row notog">' + lab(TEXT.openNow) + '<div class="ctl"><button class="btn" data-act="folder">' + esc(t('openFolder')) + '</button></div></div>' +
+    return setHero(2, '') + pathRow('Backups.Folder', 'folder', view.folder || '') + pathRow('Backups.SecondFolder', 'second', 'D:\\Backups\\Survival Log') +
+      '<div class="row notog">' + lab('openNow') + '<div class="ctl"><button class="btn" data-act="folder">' + esc(t('openFolder')) + '</button></div></div>' +
       '<div class="info"><span class="ico">i</span><div>' + esc(t('cloudNote')) + '</div></div>';
   }
 
   function extrasSection() {
     var key = setting('Controls.BackupKey');
     var keyText = ui.isListening ? t('keyPress') : !key || key === 'None' ? t('keyNone') : key;
-    var rows = [['Backups.TakePictures', TEXT.pics], ['Backups.Verify', TEXT.verify], ['Screen.WarnWhenBehind', TEXT.warnBehind], ['Screen.ShowGameSnapshots', TEXT.snapsRow], ['Screen.ReplaceLoadScreen', TEXT.replaceScreen], ['Toasts.AutoBackupToasts', TEXT.toasts]];
-    return setHero(3, '') + '<div class="row notog">' + lab(TEXT.keyRow) + '<div class="ctl"><button class="keycap' + (ui.isListening ? ' listen' : '') + '" data-act="listen" data-key="1">' + esc(keyText) + '</button></div></div>' +
-      '<div class="row notog">' + lab(TEXT.uiScale) + '<div class="ctl">' + num('Interface.UiScale', 64) + '<span>' + esc(t('percent')) + '</span></div></div>' +
+    var rows = [['Backups.TakePictures', 'pics'], ['Backups.Verify', 'verify'], ['Screen.WarnWhenBehind', 'warnBehind'], ['Screen.ShowGameSnapshots', 'snapsRow'], ['Screen.ReplaceLoadScreen', 'replaceScreen'], ['Toasts.AutoBackupToasts', 'toasts']];
+    return setHero(3, '') + '<div class="row notog">' + lab('keyRow') + '<div class="ctl"><button class="keycap' + (ui.isListening ? ' listen' : '') + '" data-act="listen" data-key="1">' + esc(keyText) + '</button></div></div>' +
+      '<div class="row notog">' + lab('uiScale') + '<div class="ctl">' + num('Interface.UiScale', 64) + '<span>' + esc(t('percent')) + '</span></div></div>' +
       rows.map(function (x) { return '<div class="row">' + tog(x[0]) + lab(x[1]) + '<div></div></div>'; }).join('');
   }
 
@@ -1420,7 +1181,7 @@
     var count = trashCount();
     var tabs = [['saves', t('tabSaves'), ''], ['trash', t('tabBin'), count || ''], ['settings', t('tabSettings'), '']];
     var playing = view.inRun ? findRun(view.inRun) : null;
-    var deco = '<span>' + esc(t('deco')) + '</span><span><b>' + esc(t('decoSaves', runs().length)) + '</b></span><span><b>' + esc(t('decoBackups', totalBackups())) + '</b></span>';
+    var deco = '<span>' + esc(t('deco')) + '</span><span><b>' + esc(counted('saves', runs().length)) + '</b></span><span><b>' + esc(counted('backups', totalBackups())) + '</b></span>';
     if (playing) deco += '<span class="run">' + esc(t('decoPlaying', title(playing))) + '</span>';
     return '<div class="hd"><div class="hd-icon"></div><div class="hd-tabs">' + tabs.map(function (x) {
       return '<div class="hd-title' + (ui.tab === x[0] ? ' on' : '') + '" data-tab="' + x[0] + '">' + esc(x[1]) + (x[2] !== '' ? '<i>' + x[2] + '</i>' : '') + '</div>';
@@ -1445,8 +1206,8 @@
     else if (!newest) text = esc(t('footNone', runs().length));
     else {
       var total = runs().length;
-      text = esc(backed === total ? t('footOk', total, title(newestRun), mid(whereAt(newest))) : t('footSome', backed, total, title(newestRun), mid(whereAt(newest))));
-      if (warn) { text += ' <em>' + esc(t('footWarn', warn)) + '</em>'; dot += ' warn'; }
+      text = esc(backed === total ? counted('footOk', total, title(newestRun), whereAt(newest)) : counted('footSome', backed, total, title(newestRun), whereAt(newest)));
+      if (warn) { text += ' <em>' + esc(counted('footWarn', warn)) + '</em>'; dot += ' warn'; }
     }
     return '<div class="ft"><span class="' + dot + '"></span><span class="ft-t">' + text + '</span>' +
       '<button class="btn" data-act="import">' + esc(t('importBtn')) + '</button>' +
@@ -1538,7 +1299,7 @@
     var b = backupById(run, run.behind.id);
     if (!b) return '';
     var d = detailOf(run);
-    var body = '<p>' + fill(pick(TEXT.cloudBody), [esc(title(run))]) + '</p><div class="vs" style="margin-top:16px">' +
+    var body = '<p>' + htmlLine('cloudBody', bold(title(run))) + '</p><div class="vs" style="margin-top:16px">' +
       '<div class="side pick" data-act="dismiss">' + shotBox(runPic(run), true) + '<div class="who">' + esc(t('onDisk')) + '<b>' + esc(whereAt(run)) + '</b><small>' + esc(t('written', run.lastPlayed || '-')) + '</small></div></div>' +
       '<div class="side pick" data-act="usebackup" style="border-color:rgba(79,168,255,0.5)">' + shotBox(shotOf(run.stem, b), true) + '<div class="who" style="color:#4fa8ff">' + esc(t('newestBackup')) + '<b>' + esc(whereAt(b)) + '</b><small>' + esc(t('made', b.at) + DOT + kindName(b.kind)) + '</small></div></div></div>' +
       statRows(run, d ? d.now : null, b, b.stats, t('onDisk'), t('newestBackup'));
@@ -1550,9 +1311,9 @@
     var all = !!ui.modal.all;
     var extras = ui.modal.extras !== false;
     var count = (run.backups || []).length;
-    var body = '<p>' + fill(pick(TEXT.exportBody), [esc(title(run))]) + '</p><div style="margin-top:10px">' +
+    var body = '<p>' + htmlLine('exportBody', bold(title(run))) + '</p><div style="margin-top:10px">' +
       '<div class="mrow"><span class="lb">' + esc(t('exportSave')) + '</span><div class="tog on lock"><div class="track"></div><div class="knob"></div></div></div>' +
-      (count ? '<div class="mrow"><span class="lb">' + esc(t('exportAll', count)) + '<small>' + esc(t('exportAllSize', size((run.saveBytes || 0) + backupBytes(run)), size(run.saveBytes))) + '</small></span><div class="tog' + (all ? ' on' : '') + '" data-act="exall"><div class="track"></div><div class="knob"></div></div></div>' : '') +
+      (count ? '<div class="mrow"><span class="lb">' + esc(counted('exportAll', count)) + '<small>' + esc(t('exportAllSize', size((run.saveBytes || 0) + backupBytes(run)), size(run.saveBytes))) + '</small></span><div class="tog' + (all ? ' on' : '') + '" data-act="exall"><div class="track"></div><div class="knob"></div></div></div>' : '') +
       '<div class="mrow"><span class="lb">' + esc(t('exportExtras')) + '</span><div class="tog' + (extras ? ' on' : '') + '" data-act="exextras"><div class="track"></div><div class="knob"></div></div></div></div>' +
       '<div class="pathline"><span>' + esc(t('savedTo')) + ': ' + esc((view.folder || '') + '\\Exports') + '</span>' + btn(t('openFolder'), 'sm', 'openexports') + '</div>';
     return frame(t('exportTitle'), body, btn(t('cancel'), '', 'mclose') + btn(t('exportBtn'), 'pri', 'doexport'));
@@ -1562,7 +1323,7 @@
     var facts = [];
     if (f.loose) facts.push(t('importLoose'));
     else if (!f.readable) facts.push(t('importBad'));
-    else facts.push(survivorName(f), where(f), t('importPoints', f.points), t('game', f.version || '-'));
+    else facts.push(survivorName(f), where(f), counted('backups', f.points), t('game', f.version || '-'));
     facts.push(size(f.bytes), f.at);
     var icon = f.survivor ? face(f) : '<div class="face">' + (f.readable ? '?' : '&times;') + '</div>';
     return '<div class="ifile' + (ui.modal.file === f.file ? ' on' : '') + (f.readable ? '' : ' bad') + '"' + (f.readable ? ' data-act="ipick" data-file="' + esc(f.file) + '"' : '') + '>' + icon +
@@ -1573,7 +1334,7 @@
     var folder = imports ? imports.folder : (view.folder || '') + '\\Import';
     var files = imports ? imports.files || [] : null;
     var list = files == null ? '<div class="intro">' + esc(t('looking')) + '</div>' : files.length ? files.map(importRow).join('') : '<div class="intro">' + esc(t('importNone')) + '</div>';
-    var body = '<p>' + pick(TEXT.importBody) + '</p><div class="pathline"><span>' + esc(folder) + '</span>' + btn(t('openFolder'), 'sm', 'openimport') + btn(t('lookAgain'), 'sm', 'importlist') + '</div>' + list;
+    var body = '<p>' + htmlLine('importBody', bold('.slsave'), bold('Save_*.bytes')) + '</p><div class="pathline"><span>' + esc(folder) + '</span>' + btn(t('openFolder'), 'sm', 'openimport') + btn(t('lookAgain'), 'sm', 'importlist') + '</div>' + list;
     var foot = '<span class="mh">' + esc(t('importFoot')) + '</span><span class="sp"></span>' + btn(t('cancel'), '', 'mclose') + '<button class="btn pri" data-act="doimport"' + (ui.modal.file ? '' : ' disabled') + '>' + esc(t('importBtn')) + '</button>';
     return frame(t('importTitle'), body, foot, true);
   }
@@ -1844,9 +1605,15 @@
     draw();
   }
 
+  // How long the trash keeps things, as a sentence that follows "... goes to the trash."
+  function trashNote() {
+    return view.binDays > 0 ? counted('trashDays', view.binDays) : t('trashKeep');
+  }
+
   function deleteSaveBody(run) {
-    var n = (run.backups || []).length;
-    return view.binDays > 0 ? fill(pick(TEXT.deleteBody), [esc(title(run)), n, view.binDays]) : fill(pick(TEXT.deleteBodyKeep), [esc(title(run)), n]);
+    var count = (run.backups || []).length;
+    var gone = count ? countHtml('deleteSave', count, bold(title(run))) : htmlLine('deleteSaveAlone', bold(title(run)));
+    return sentences(gone, esc(trashNote()));
   }
 
   var ACT = {
@@ -1906,7 +1673,7 @@
     delpt: function () {
       var p = currentPoint();
       if (!p || !p.backup) return;
-      var body = view.binDays > 0 ? t('removeBody', whereAt(p), kindName(p.kind), view.binDays) : t('removeBodyKeep', whereAt(p), kindName(p.kind));
+      var body = sentences(t('removePoint', whereAt(p), kindName(p.kind)), trashNote());
       confirmStep(t('removeTitle'), esc(body), t('del'), ['remove', ui.selected, p.backup.id]);
     },
     snapnew: function () { var p = currentPoint(); if (p && p.snap) sendAndClose(['snapnew', ui.selected, p.snap.file]); },

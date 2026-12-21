@@ -54,9 +54,9 @@ Steam Cloud only syncs `Saves`, so the backups stay on this PC. Copy the folder 
 
 ## Requirements
 
-- Survival Log 1.2.24330. It was built on this version, and a game update can break it until the mod is updated.
+- Survival Log 1.2.24510. It was built on this version, and a game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
-- [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.19.0 or newer. Save Backups does not load without it. It shows the mod's messages as toasts, sizes the save manager to the Toolkit's UI size, and applies settings changed on the Mod Manager's Mods screen without a restart.
+- [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.37.0 or newer. Save Backups does not load without it. It shows the mod's messages as toasts, sizes the save manager to the Toolkit's UI size, and applies settings changed on the Mod Manager's Mods screen without a restart.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
 
 ## Install
@@ -79,7 +79,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.savebackups.cfg`, created t
 
 Check `BepInEx\LogOutput.log` for `===== Save Backups <version> started`, then a `backup key` line with the key you set (`None` when unbound). Every backup, restore and delete, and anything that went wrong, is in `BepInEx\save-backups.log`, which survives restarts.
 
-If the pause menu has no **Back up now** button, check that Exiled's Toolkit 0.19.0 or newer is installed, since the Toolkit places the button. If the Load button opens the game's normal Load screen, check that `ReplaceLoadScreen` is `true`, and look in the log for a line starting with `could not hook`.
+If the pause menu has no **Back up now** button, check that Exiled's Toolkit 0.37.0 or newer is installed, since the Toolkit places the button. If the Load button opens the game's normal Load screen, check that `ReplaceLoadScreen` is `true`, and look in the log for a line starting with `could not hook`.
 
 ## Feedback and bug reports
 

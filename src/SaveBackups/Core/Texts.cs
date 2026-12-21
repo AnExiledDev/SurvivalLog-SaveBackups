@@ -2,7 +2,7 @@ using ExiledToolkit.Kit;
 
 namespace SaveBackups.Core;
 
-/// <summary>The words of the mod's toasts. The save manager's own words are in page.js.</summary>
+/// <summary>The words of the mod's toasts. The save manager's words are in PageTexts.</summary>
 public static class Texts
 {
     /// <summary>Who a toast is from, on its first line.</summary>

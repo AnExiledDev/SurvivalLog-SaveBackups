@@ -23,7 +23,11 @@ internal sealed class WebPage
     public WebPage(Action<string> log)
     {
         _log = log;
-        _page = new ToolkitPage(typeof(WebPage).Assembly, ScriptResource, Api, PageCommand.Prefix + "noscript", log);
+        _page = new ToolkitPage(typeof(WebPage).Assembly, ScriptResource, Api, PageCommand.Prefix + "noscript", log)
+        {
+            Words = PageTexts.Words.Script,
+            ToolkitScripts = new[] { ToolkitPage.Text },
+        };
     }
 
     /// <summary>True once the script said it is ready, until the page says it lost it.</summary>
@@ -33,24 +37,24 @@ internal sealed class WebPage
 
     public void Install() => _page.Install();
 
-    public void Open(string viewJson) => Run(".open(" + JsText.Literal(viewJson) + ")");
+    public void Open(string viewJson) => Call("open(" + JsText.Literal(viewJson) + ")");
 
     /// <summary>Redraws the manager if it is still open.</summary>
-    public void Show(string viewJson) => Run(".show(" + JsText.Literal(viewJson) + ")");
+    public void Show(string viewJson) => Call("show(" + JsText.Literal(viewJson) + ")");
 
-    public void Close() => Run(".close()");
+    public void Close() => Call("close()");
 
     /// <summary>The detail view's extra data for one run (stats, items, the game's snapshots, ending photos).</summary>
-    public void Detail(string detailJson) => Run(".detail(" + JsText.Literal(detailJson) + ")");
+    public void Detail(string detailJson) => Call("detail(" + JsText.Literal(detailJson) + ")");
 
     /// <summary>The files waiting in the Import folder, for the Import dialog.</summary>
-    public void Imports(string importsJson) => Run(".imports(" + JsText.Literal(importsJson) + ")");
+    public void Imports(string importsJson) => Call("imports(" + JsText.Literal(importsJson) + ")");
 
     /// <summary>The page gets no keys; Esc closes its open dialog, or the manager when none is open.</summary>
-    public void Escape() => Run(".escape()");
+    public void Escape() => Call("escape()");
 
     /// <summary>Lets the page take clicks again after a step it was waiting on.</summary>
-    public void Done() => Run(".done()");
+    public void Done() => Call("done()");
 
     public void Toast(string text, ToastKind kind = ToastKind.Info, double seconds = 0)
     {
@@ -60,6 +64,9 @@ internal sealed class WebPage
         if (Toasts.Show(request).IsNone) _log("toast not shown: " + text);
     }
 
-    /// <summary>Calls the page's own function when its script is there; a page without it changes nothing.</summary>
-    private void Run(string call) => _page.Run(Api + "&&" + Api + call);
+    /// <summary>
+    /// Calls the page's function, with the words first when they are due. A page that lost its script says so, and the
+    /// session puts it back.
+    /// </summary>
+    private void Call(string expression) => _page.Call(expression);
 }

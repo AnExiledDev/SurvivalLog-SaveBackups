@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.10
+
+- Made for Survival Log 1.2.24510. Needs Exiled's Toolkit 0.37.0 or newer.
+- Cleaned up how the mod keeps its text, so it can be translated.
+- Counts read right when there is only one, such as "1 save" and "1 day left".
+- The line at the bottom of the save manager and the delete messages are worded a little more clearly.
+
 ## 0.5.9
 
 - Made for Survival Log 1.2.24330.
