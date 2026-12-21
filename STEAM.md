@@ -11,7 +11,7 @@ Description (Steam BBCode):
 [list]
 [*]This is a BepInEx mod. Install BepInEx 6 first with [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857711972]this guide[/url]. The game's mod menu can't load it.[/*]
 [*]It also needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857695440]Exiled's Toolkit[/url] 0.37.0 or later and [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857707463]Mod Manager[/url] 0.22.1 or later.[/*]
-[*]It writes outside the game folder: backups go next to your saves. See "What it touches" below.[/*]
+[*]It writes outside the game folder: backups go next to your saves. See What it touches below.[/*]
 [*]BepInEx mods can do anything on your PC, and nobody checks them. Only install mods from authors you trust.[/*]
 [*]Subscribing doesn't put it in the game, and unsubscribing doesn't take it out. The guide shows how.[/*]
 [*]Made for Survival Log 1.2.24510. A game update can break it until the mod is updated.[/*]
