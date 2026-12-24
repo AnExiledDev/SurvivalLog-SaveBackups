@@ -132,7 +132,7 @@ public static class PageTexts
         ("st.planning", new("Planning Points", "信念点")),
         ("st.survival", new("Survival Points", "生存点")),
         ("st.items", new("Items", "物品")),
-        ("st.day", new("Day", "天数")),
+        ("st.day", new("Current day", "天数")),
 
         ("kinds.now", new("Now", "现在")),
         ("kinds.morning", new("Morning", "早上")),

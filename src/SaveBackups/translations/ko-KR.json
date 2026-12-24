@@ -1,0 +1,1805 @@
+{
+  "format": 1,
+  "language": "ko-KR",
+  "name": "한국어",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "SaveBackups.PageTexts.Lines.tabSaves": {
+      "en": "Saves",
+      "zh": "存档",
+      "text": "세이브"
+    },
+    "SaveBackups.PageTexts.Lines.tabBin": {
+      "en": "Trash",
+      "zh": "回收站",
+      "text": "휴지통"
+    },
+    "SaveBackups.PageTexts.Lines.tabSettings": {
+      "en": "Settings",
+      "zh": "设置",
+      "text": "설정"
+    },
+    "SaveBackups.PageTexts.Lines.deco": {
+      "en": "// Save Backups",
+      "zh": "// 存档备份",
+      "text": "// Save Backups"
+    },
+    "SaveBackups.PageTexts.Lines.decoPlaying": {
+      "en": "playing {0}",
+      "zh": "正在游玩 {0}",
+      "text": "{0} 플레이 중"
+    },
+    "SaveBackups.PageTexts.Lines.close": {
+      "en": "close",
+      "zh": "关闭",
+      "text": "닫기"
+    },
+    "SaveBackups.PageTexts.Lines.search": {
+      "en": "Search saves, survivors, notes",
+      "zh": "搜索存档、角色、备注",
+      "text": "세이브, 생존자, 메모 검색"
+    },
+    "SaveBackups.PageTexts.Lines.filters.all": {
+      "en": "All",
+      "zh": "全部",
+      "text": "전체"
+    },
+    "SaveBackups.PageTexts.Lines.filters.live": {
+      "en": "In progress",
+      "zh": "进行中",
+      "text": "진행 중"
+    },
+    "SaveBackups.PageTexts.Lines.filters.end": {
+      "en": "Finished",
+      "zh": "已结束",
+      "text": "끝남"
+    },
+    "SaveBackups.PageTexts.Lines.filters.warn": {
+      "en": "Needs a look",
+      "zh": "需要查看",
+      "text": "확인 필요"
+    },
+    "SaveBackups.PageTexts.Lines.sorts.played": {
+      "en": "Last played",
+      "zh": "最近游玩",
+      "text": "최근 플레이"
+    },
+    "SaveBackups.PageTexts.Lines.sorts.days": {
+      "en": "Most days",
+      "zh": "天数最多",
+      "text": "일수 많은 순"
+    },
+    "SaveBackups.PageTexts.Lines.sorts.survivor": {
+      "en": "Survivor",
+      "zh": "角色",
+      "text": "생존자"
+    },
+    "SaveBackups.PageTexts.Lines.sorts.name": {
+      "en": "Name",
+      "zh": "名称",
+      "text": "이름"
+    },
+    "SaveBackups.PageTexts.Lines.grpPinned": {
+      "en": "Pinned",
+      "zh": "置顶",
+      "text": "고정됨"
+    },
+    "SaveBackups.PageTexts.Lines.grpSort": {
+      "en": "Sort: {0}",
+      "zh": "排序：{0}",
+      "text": "정렬: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.newGame": {
+      "en": "+ New game",
+      "zh": "+ 新游戏",
+      "text": "+ 새 게임"
+    },
+    "SaveBackups.PageTexts.Lines.noMatch": {
+      "en": "No saves match.",
+      "zh": "没有符合条件的存档。",
+      "text": "조건에 맞는 세이브가 없습니다."
+    },
+    "SaveBackups.PageTexts.Lines.pip.playing": {
+      "en": "Playing",
+      "zh": "游玩中",
+      "text": "플레이 중"
+    },
+    "SaveBackups.PageTexts.Lines.pip.ending": {
+      "en": "Ending",
+      "zh": "结局",
+      "text": "엔딩"
+    },
+    "SaveBackups.PageTexts.Lines.pip.check": {
+      "en": "Check",
+      "zh": "待查看",
+      "text": "확인"
+    },
+    "SaveBackups.PageTexts.Lines.storage": {
+      "en": "Backups",
+      "zh": "备份",
+      "text": "백업"
+    },
+    "SaveBackups.PageTexts.Lines.storageOf": {
+      "en": "{0} of {1}",
+      "zh": "{0} / {1}",
+      "text": "{1} 중 {0}"
+    },
+    "SaveBackups.PageTexts.Lines.storageSaves": {
+      "en": "Your saves {0}",
+      "zh": "存档本身 {0}",
+      "text": "내 세이브 {0}"
+    },
+    "SaveBackups.PageTexts.Lines.storageBin": {
+      "en": "Trash {0}",
+      "zh": "回收站 {0}",
+      "text": "휴지통 {0}"
+    },
+    "SaveBackups.PageTexts.Lines.day": {
+      "en": "Day {0}",
+      "zh": "第 {0} 天",
+      "text": "{0}일차"
+    },
+    "SaveBackups.PageTexts.Lines.dayAt": {
+      "en": "Day {0}, {1}",
+      "zh": "第 {0} 天 {1}",
+      "text": "{0}일차, {1}"
+    },
+    "SaveBackups.PageTexts.Lines.loopDay": {
+      "en": "Loop {0}, day {1}",
+      "zh": "第 {0} 轮第 {1} 天",
+      "text": "루프 {0}, {1}일차"
+    },
+    "SaveBackups.PageTexts.Lines.loopDayAt": {
+      "en": "Loop {0}, day {1}, {2}",
+      "zh": "第 {0} 轮第 {1} 天 {2}",
+      "text": "루프 {0}, {1}일차, {2}"
+    },
+    "SaveBackups.PageTexts.Lines.loop": {
+      "en": "Loop {0}",
+      "zh": "第 {0} 轮",
+      "text": "루프 {0}"
+    },
+    "SaveBackups.PageTexts.Lines.played": {
+      "en": "Played {0}",
+      "zh": "游玩 {0}",
+      "text": "플레이 시간 {0}"
+    },
+    "SaveBackups.PageTexts.Lines.lastPlayed": {
+      "en": "Last played {0}",
+      "zh": "上次游玩 {0}",
+      "text": "마지막 플레이: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.game": {
+      "en": "Game {0}",
+      "zh": "游戏版本 {0}",
+      "text": "게임 버전 {0}"
+    },
+    "SaveBackups.PageTexts.Lines.withBackups": {
+      "en": "{0} with backups",
+      "zh": "含备份 {0}",
+      "text": "백업 포함 {0}"
+    },
+    "SaveBackups.PageTexts.Lines.endless": {
+      "en": "Endless",
+      "zh": "无尽",
+      "text": "무한 모드"
+    },
+    "SaveBackups.PageTexts.Lines.winter": {
+      "en": "Winter Rules",
+      "zh": "冬季规则",
+      "text": "겨울 규칙"
+    },
+    "SaveBackups.PageTexts.Lines.autumn": {
+      "en": "Autumn Rules",
+      "zh": "秋季规则",
+      "text": "가을 규칙"
+    },
+    "SaveBackups.PageTexts.Lines.safe": {
+      "en": "Backed up",
+      "zh": "已备份",
+      "text": "백업됨"
+    },
+    "SaveBackups.PageTexts.Lines.safeSub": {
+      "en": "Newest: {0} ({1})",
+      "zh": "最新：{0}（{1}）",
+      "text": "최신: {0} ({1})"
+    },
+    "SaveBackups.PageTexts.Lines.noneYet": {
+      "en": "No backups yet",
+      "zh": "还没有备份",
+      "text": "아직 백업 없음"
+    },
+    "SaveBackups.PageTexts.Lines.noneYetSub": {
+      "en": "The first one is made tomorrow morning",
+      "zh": "明天早上会自动备份第一次",
+      "text": "첫 백업은 내일 아침에 만들어집니다"
+    },
+    "SaveBackups.PageTexts.Lines.wentBack": {
+      "en": "Went back in time",
+      "zh": "存档变旧了",
+      "text": "이전 시점으로 돌아감"
+    },
+    "SaveBackups.PageTexts.Lines.wentBackSub": {
+      "en": "Your newest backup is ahead of it",
+      "zh": "你的最新备份比它新",
+      "text": "최신 백업이 이 세이브보다 더 앞서 있습니다"
+    },
+    "SaveBackups.PageTexts.Lines.playingNow": {
+      "en": "Playing now",
+      "zh": "正在游玩",
+      "text": "지금 플레이 중"
+    },
+    "SaveBackups.PageTexts.Lines.cont": {
+      "en": "Continue",
+      "zh": "继续",
+      "text": "계속하기"
+    },
+    "SaveBackups.PageTexts.Lines.seeEnding": {
+      "en": "See the ending",
+      "zh": "查看结局",
+      "text": "엔딩 보기"
+    },
+    "SaveBackups.PageTexts.Lines.backUp": {
+      "en": "Back up now",
+      "zh": "立即备份",
+      "text": "지금 백업"
+    },
+    "SaveBackups.PageTexts.Lines.rename": {
+      "en": "Rename",
+      "zh": "改名",
+      "text": "이름 변경"
+    },
+    "SaveBackups.PageTexts.Lines.pin": {
+      "en": "Pin",
+      "zh": "置顶",
+      "text": "고정"
+    },
+    "SaveBackups.PageTexts.Lines.unpin": {
+      "en": "Unpin",
+      "zh": "取消置顶",
+      "text": "고정 해제"
+    },
+    "SaveBackups.PageTexts.Lines.duplicate": {
+      "en": "Duplicate",
+      "zh": "复制",
+      "text": "복제"
+    },
+    "SaveBackups.PageTexts.Lines.exportBtn": {
+      "en": "Export",
+      "zh": "导出",
+      "text": "내보내기"
+    },
+    "SaveBackups.PageTexts.Lines.openFolder": {
+      "en": "Open folder",
+      "zh": "打开文件夹",
+      "text": "폴더 열기"
+    },
+    "SaveBackups.PageTexts.Lines.del": {
+      "en": "Delete",
+      "zh": "删除",
+      "text": "삭제"
+    },
+    "SaveBackups.PageTexts.Lines.notePh": {
+      "en": "Add a note to this save",
+      "zh": "给这个存档写个备注",
+      "text": "이 세이브에 메모 추가"
+    },
+    "SaveBackups.PageTexts.Lines.playingHint": {
+      "en": "This save is open in your game right now. You can back it up or copy it. To load, replace or delete it, quit to the title screen first.",
+      "zh": "这个存档正在游戏中运行。现在可以备份或复制它。要读取、替换或删除，请先退回标题画面。",
+      "text": "이 세이브는 지금 게임에서 열려 있습니다. 백업하거나 복제할 수 있습니다. 불러오거나 교체하거나 삭제하려면 먼저 타이틀 화면으로 나가세요."
+    },
+    "SaveBackups.PageTexts.Lines.otherHint": {
+      "en": "To load a different save, quit to the title screen first.",
+      "zh": "要读取其他存档，请先退回标题画面。",
+      "text": "다른 세이브를 불러오려면 먼저 타이틀 화면으로 나가세요."
+    },
+    "SaveBackups.PageTexts.Lines.behindTitle": {
+      "en": "This save went back in time.",
+      "zh": "这个存档变旧了。",
+      "text": "이 세이브가 이전 시점으로 돌아갔습니다."
+    },
+    "SaveBackups.PageTexts.Lines.behindBody": {
+      "en": "It is at {0} now, but your backup from {1} is at {2}. This happens when Steam Cloud puts back an older copy, or after a crash. The newer copy is safe in your backups.",
+      "zh": "它现在在{0}，但你 {1} 的备份在{2}。Steam 云放回旧存档或者游戏崩溃时就会这样。较新的那份在备份里，很安全。",
+      "text": "지금은 {0}인데, {1}에 만든 백업은 {2}입니다. Steam 클라우드가 오래된 사본을 되돌려 놓거나 게임이 강제 종료되면 이런 일이 생깁니다. 더 최신인 사본은 백업에 안전하게 있습니다."
+    },
+    "SaveBackups.PageTexts.Lines.lookBoth": {
+      "en": "Look at both",
+      "zh": "对比两者",
+      "text": "둘 다 보기"
+    },
+    "SaveBackups.PageTexts.Lines.dismiss": {
+      "en": "Dismiss",
+      "zh": "忽略",
+      "text": "무시"
+    },
+    "SaveBackups.PageTexts.Lines.tabSnaps": {
+      "en": "Day snapshots",
+      "zh": "每日快照",
+      "text": "일일 스냅샷"
+    },
+    "SaveBackups.PageTexts.Lines.tabPhotos": {
+      "en": "Ending photos",
+      "zh": "结局照片",
+      "text": "엔딩 사진"
+    },
+    "SaveBackups.PageTexts.Lines.bkFilter.auto": {
+      "en": "Automatic",
+      "zh": "自动",
+      "text": "자동"
+    },
+    "SaveBackups.PageTexts.Lines.bkFilter.mine": {
+      "en": "Yours",
+      "zh": "手动",
+      "text": "직접 만든 것"
+    },
+    "SaveBackups.PageTexts.Lines.bkFilter.kept": {
+      "en": "Kept forever",
+      "zh": "已永久保留",
+      "text": "영구 보관됨"
+    },
+    "SaveBackups.PageTexts.Lines.snapsIntro": {
+      "en": "The game keeps these so a rebirth can go back to them. Any of them can become a save of its own.",
+      "zh": "游戏保存这些快照供重生时回到过去。每一个都可以变成一个新存档。",
+      "text": "환생할 때 돌아갈 수 있도록 게임이 보관하는 스냅샷입니다. 어느 것이든 별도의 세이브로 만들 수 있습니다."
+    },
+    "SaveBackups.PageTexts.Lines.photosIntro": {
+      "en": "The game takes these at each ending this save reached.",
+      "zh": "这个存档每到达一个结局，游戏都会拍下照片。",
+      "text": "이 세이브가 엔딩에 도달할 때마다 게임이 찍은 사진입니다."
+    },
+    "SaveBackups.PageTexts.Lines.nowRow": {
+      "en": "The save right now",
+      "zh": "存档现在的样子",
+      "text": "지금 이 세이브의 상태"
+    },
+    "SaveBackups.PageTexts.Lines.newest": {
+      "en": "Newest",
+      "zh": "最新",
+      "text": "최신"
+    },
+    "SaveBackups.PageTexts.Lines.older": {
+      "en": "Older game",
+      "zh": "旧版本",
+      "text": "이전 게임 버전"
+    },
+    "SaveBackups.PageTexts.Lines.noKind": {
+      "en": "Nothing here yet.",
+      "zh": "这里还没有。",
+      "text": "아직 아무것도 없습니다."
+    },
+    "SaveBackups.PageTexts.Lines.howTitle": {
+      "en": "How backups work",
+      "zh": "备份是怎么工作的",
+      "text": "백업 작동 방식"
+    },
+    "SaveBackups.PageTexts.Lines.how1b": {
+      "en": "Every morning, when you quit, and before a rebirth, an expedition or a zombie wave.",
+      "zh": "每天早上、退出时，以及重生、出门探索和尸潮之前都会备份。",
+      "text": "매일 아침, 게임을 나갈 때, 그리고 환생, 탐색, 좀비 웨이브 전에 백업합니다."
+    },
+    "SaveBackups.PageTexts.Lines.how2": {
+      "en": "Out of Steam Cloud's reach",
+      "zh": "不受 Steam 云影响",
+      "text": "Steam 클라우드와 분리"
+    },
+    "SaveBackups.PageTexts.Lines.how2b": {
+      "en": "Backups are kept in their own folder, so an older copy from Steam Cloud can never replace them.",
+      "zh": "备份放在单独的文件夹里，云端的旧存档永远不会覆盖它们。",
+      "text": "백업은 별도의 폴더에 보관되므로, Steam 클라우드의 오래된 사본이 백업을 덮어쓸 수 없습니다."
+    },
+    "SaveBackups.PageTexts.Lines.how3": {
+      "en": "Restore any of them",
+      "zh": "随时恢复",
+      "text": "어느 것이든 복원"
+    },
+    "SaveBackups.PageTexts.Lines.how3b": {
+      "en": "Restore a backup as a new save next to this one, or over this save. Replacing the save backs it up first, so you can always go back.",
+      "zh": "可以把备份恢复为新存档，也可以直接覆盖这个存档。覆盖前会先备份当前存档，随时都能回去。",
+      "text": "백업을 이 세이브 옆에 새 세이브로 복원하거나, 이 세이브에 덮어쓸 수 있습니다. 덮어쓰기 전에 현재 세이브를 먼저 백업하므로 언제든 돌아갈 수 있습니다."
+    },
+    "SaveBackups.PageTexts.Lines.howKey": {
+      "en": "You can also press {0} in a run, or use Back up now in the pause menu.",
+      "zh": "游戏中也可以按 {0}，或者在暂停菜单里点「立即备份」。",
+      "text": "플레이 중에 {0} 키를 누르거나 일시정지 메뉴의 '지금 백업'을 써도 됩니다."
+    },
+    "SaveBackups.PageTexts.Lines.howPause": {
+      "en": "You can also use Back up now in the pause menu.",
+      "zh": "游戏中也可以在暂停菜单里点「立即备份」。",
+      "text": "일시정지 메뉴의 '지금 백업'을 써도 됩니다."
+    },
+    "SaveBackups.PageTexts.Lines.restore": {
+      "en": "Restore",
+      "zh": "恢复",
+      "text": "복원"
+    },
+    "SaveBackups.PageTexts.Lines.compare": {
+      "en": "Compare with now",
+      "zh": "与现在对比",
+      "text": "현재와 비교"
+    },
+    "SaveBackups.PageTexts.Lines.keep": {
+      "en": "Keep forever",
+      "zh": "永久保留",
+      "text": "영구 보관"
+    },
+    "SaveBackups.PageTexts.Lines.noteBtn": {
+      "en": "Note",
+      "zh": "备注",
+      "text": "메모"
+    },
+    "SaveBackups.PageTexts.Lines.playAsNew": {
+      "en": "Play as a new save",
+      "zh": "作为新存档游玩",
+      "text": "새 세이브로 플레이"
+    },
+    "SaveBackups.PageTexts.Lines.noPicture": {
+      "en": "No picture",
+      "zh": "没有截图",
+      "text": "스크린샷 없음"
+    },
+    "SaveBackups.PageTexts.Lines.noPictureWhy": {
+      "en": "Pictures are taken only for backups made while you play.",
+      "zh": "只有游玩时做的备份才会截图。",
+      "text": "스크린샷은 플레이 중에 만든 백업에만 찍힙니다."
+    },
+    "SaveBackups.PageTexts.Lines.thisIsNow": {
+      "en": "This is your save as it is right now.",
+      "zh": "这是存档现在的样子。",
+      "text": "지금 이 순간의 세이브입니다."
+    },
+    "SaveBackups.PageTexts.Lines.atThis": {
+      "en": "At this backup",
+      "zh": "备份时的状态",
+      "text": "이 백업 당시"
+    },
+    "SaveBackups.PageTexts.Lines.atNow": {
+      "en": "Right now",
+      "zh": "现在的状态",
+      "text": "지금"
+    },
+    "SaveBackups.PageTexts.Lines.atSnap": {
+      "en": "At this snapshot",
+      "zh": "快照时的状态",
+      "text": "이 스냅샷 당시"
+    },
+    "SaveBackups.PageTexts.Lines.nowVal": {
+      "en": "now {0}",
+      "zh": "现在 {0}",
+      "text": "현재 {0}"
+    },
+    "SaveBackups.PageTexts.Lines.madeAt": {
+      "en": "Made {0}",
+      "zh": "备份于 {0}",
+      "text": "생성: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.madeAuto": {
+      "en": "automatic",
+      "zh": "自动",
+      "text": "자동"
+    },
+    "SaveBackups.PageTexts.Lines.madeYou": {
+      "en": "made by you",
+      "zh": "手动",
+      "text": "직접 만듦"
+    },
+    "SaveBackups.PageTexts.Lines.byGame": {
+      "en": "kept by the game",
+      "zh": "由游戏保存",
+      "text": "게임이 보관"
+    },
+    "SaveBackups.PageTexts.Lines.oldWarn": {
+      "en": "Made on game version {0}, and you are playing {1}. It may not load as it did.",
+      "zh": "这是游戏版本 {0} 时的备份，当前版本是 {1}，读取后可能和原来不一样。",
+      "text": "게임 버전 {0}에서 만든 백업이며, 지금 버전은 {1}입니다. 불러왔을 때 그때와 다를 수 있습니다."
+    },
+    "SaveBackups.PageTexts.Lines.st.life": {
+      "en": "Life",
+      "zh": "生命",
+      "text": "생명력"
+    },
+    "SaveBackups.PageTexts.Lines.st.satiety": {
+      "en": "Satiety",
+      "zh": "饱腹",
+      "text": "포만감"
+    },
+    "SaveBackups.PageTexts.Lines.st.mood": {
+      "en": "Morale",
+      "zh": "心态",
+      "text": "사기"
+    },
+    "SaveBackups.PageTexts.Lines.st.stamina": {
+      "en": "Stamina",
+      "zh": "体力",
+      "text": "스태미나"
+    },
+    "SaveBackups.PageTexts.Lines.st.planning": {
+      "en": "Planning Points",
+      "zh": "信念点",
+      "text": "계획 포인트"
+    },
+    "SaveBackups.PageTexts.Lines.st.survival": {
+      "en": "Survival Points",
+      "zh": "生存点",
+      "text": "생존 포인트"
+    },
+    "SaveBackups.PageTexts.Lines.st.items": {
+      "en": "Items",
+      "zh": "物品",
+      "text": "아이템"
+    },
+    "SaveBackups.PageTexts.Lines.st.day": {
+      "en": "Current day",
+      "zh": "天数",
+      "text": "현재 일차"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.now": {
+      "en": "Now",
+      "zh": "现在",
+      "text": "지금"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.morning": {
+      "en": "Morning",
+      "zh": "早上",
+      "text": "아침"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.quit": {
+      "en": "Quit",
+      "zh": "退出",
+      "text": "종료"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.rebirth": {
+      "en": "Before rebirth",
+      "zh": "重生前",
+      "text": "환생 전"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.manual": {
+      "en": "Made by you",
+      "zh": "手动备份",
+      "text": "직접 만듦"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.safety": {
+      "en": "Before a restore or delete",
+      "zh": "恢复或删除前",
+      "text": "복원 또는 삭제 전"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.expedition": {
+      "en": "Before an expedition",
+      "zh": "探索前",
+      "text": "탐색 전"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.wave": {
+      "en": "Before a zombie wave",
+      "zh": "尸潮前",
+      "text": "좀비 웨이브 전"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.imported": {
+      "en": "Imported",
+      "zh": "导入",
+      "text": "가져옴"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.timer": {
+      "en": "Timer",
+      "zh": "定时",
+      "text": "타이머"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.update": {
+      "en": "Before mod updates",
+      "zh": "模组更新前",
+      "text": "모드 업데이트 전"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.snap": {
+      "en": "Day snapshot",
+      "zh": "每日快照",
+      "text": "일일 스냅샷"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.round": {
+      "en": "Start of the loop",
+      "zh": "本轮开始",
+      "text": "루프 시작"
+    },
+    "SaveBackups.PageTexts.Lines.cancel": {
+      "en": "Cancel",
+      "zh": "取消",
+      "text": "취소"
+    },
+    "SaveBackups.PageTexts.Lines.closeBtn": {
+      "en": "Close",
+      "zh": "关闭",
+      "text": "닫기"
+    },
+    "SaveBackups.PageTexts.Lines.save": {
+      "en": "Save",
+      "zh": "保存",
+      "text": "저장"
+    },
+    "SaveBackups.PageTexts.Lines.restoreTitle": {
+      "en": "Restore a backup",
+      "zh": "恢复备份",
+      "text": "백업 복원"
+    },
+    "SaveBackups.PageTexts.Lines.asNew": {
+      "en": "As a new save",
+      "zh": "作为新存档",
+      "text": "새 세이브로"
+    },
+    "SaveBackups.PageTexts.Lines.safest": {
+      "en": "Safest",
+      "zh": "最安全",
+      "text": "가장 안전"
+    },
+    "SaveBackups.PageTexts.Lines.asNewBody": {
+      "en": "A copy from {0} is added to your saves. {1} stays exactly as it is.",
+      "zh": "把{0}的副本加到存档列表里，「{1}」保持原样。",
+      "text": "{0}의 사본이 세이브 목록에 추가됩니다. '{1}'은(는) 그대로 유지됩니다."
+    },
+    "SaveBackups.PageTexts.Lines.replace": {
+      "en": "Replace this save",
+      "zh": "替换这个存档",
+      "text": "이 세이브 교체"
+    },
+    "SaveBackups.PageTexts.Lines.replaceBody": {
+      "en": "The save goes back to {0}. The save as it is now, at {1}, is backed up first, so you can come back to it from this list.",
+      "zh": "存档回到{0}。现在的存档（{1}）会先备份，以后可以从列表里回来。",
+      "text": "세이브가 {0} 시점으로 돌아갑니다. 지금 상태의 세이브({1})를 먼저 백업하므로, 이 목록에서 다시 돌아올 수 있습니다."
+    },
+    "SaveBackups.PageTexts.Lines.replaceBlocked": {
+      "en": "Not while you are playing it. Quit to the title screen first.",
+      "zh": "正在游玩时不能替换，请先回到标题画面。",
+      "text": "플레이 중에는 할 수 없습니다. 먼저 타이틀 화면으로 나가세요."
+    },
+    "SaveBackups.PageTexts.Lines.doAsNew": {
+      "en": "Add as a new save",
+      "zh": "加为新存档",
+      "text": "새 세이브로 추가"
+    },
+    "SaveBackups.PageTexts.Lines.doReplace": {
+      "en": "Go back to {0}",
+      "zh": "回到{0}",
+      "text": "{0}(으)로 돌아가기"
+    },
+    "SaveBackups.PageTexts.Lines.then": {
+      "en": "Then",
+      "zh": "当时",
+      "text": "당시"
+    },
+    "SaveBackups.PageTexts.Lines.change": {
+      "en": "Change",
+      "zh": "变化",
+      "text": "변경"
+    },
+    "SaveBackups.PageTexts.Lines.same": {
+      "en": "same",
+      "zh": "不变",
+      "text": "같음"
+    },
+    "SaveBackups.PageTexts.Lines.itemsChanged": {
+      "en": "What changed in your storage since then",
+      "zh": "从那以后储物的变化",
+      "text": "그 이후 보관함에서 바뀐 것"
+    },
+    "SaveBackups.PageTexts.Lines.gained": {
+      "en": "Gained since",
+      "zh": "之后多了",
+      "text": "그 이후 늘어난 것"
+    },
+    "SaveBackups.PageTexts.Lines.lost": {
+      "en": "Used or lost since",
+      "zh": "之后用掉或丢了",
+      "text": "그 이후 쓰거나 잃은 것"
+    },
+    "SaveBackups.PageTexts.Lines.noItemChange": {
+      "en": "No change in items.",
+      "zh": "物品没有变化。",
+      "text": "아이템 변화가 없습니다."
+    },
+    "SaveBackups.PageTexts.Lines.cloudTitle": {
+      "en": "A save went back in time",
+      "zh": "存档变旧了",
+      "text": "이전 시점으로 돌아간 세이브"
+    },
+    "SaveBackups.PageTexts.Lines.cloudBody": {
+      "en": "{0} is older than your newest backup of it. Steam Cloud or another PC may have put back an older copy.",
+      "zh": "「{0}」比它的最新备份还旧，可能是 Steam 云或别的电脑放回了旧存档。",
+      "text": "'{0}'이(가) 최신 백업보다 오래된 상태입니다. Steam 클라우드나 다른 PC가 오래된 사본을 되돌려 놓았을 수 있습니다."
+    },
+    "SaveBackups.PageTexts.Lines.onDisk": {
+      "en": "On disk now",
+      "zh": "当前存档",
+      "text": "현재 저장된 세이브"
+    },
+    "SaveBackups.PageTexts.Lines.newestBackup": {
+      "en": "Your newest backup",
+      "zh": "你的最新备份",
+      "text": "최신 백업"
+    },
+    "SaveBackups.PageTexts.Lines.written": {
+      "en": "written {0}",
+      "zh": "写入于 {0}",
+      "text": "저장: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.made": {
+      "en": "made {0}",
+      "zh": "备份于 {0}",
+      "text": "생성: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.cloudFoot": {
+      "en": "Whichever you pick, the other one stays in your backups.",
+      "zh": "无论选哪个，另一个都会留在备份里。",
+      "text": "어느 쪽을 골라도 다른 하나는 백업에 남습니다."
+    },
+    "SaveBackups.PageTexts.Lines.keepDisk": {
+      "en": "Keep {0}",
+      "zh": "保留{0}",
+      "text": "{0} 유지"
+    },
+    "SaveBackups.PageTexts.Lines.useBackup": {
+      "en": "Use {0}",
+      "zh": "使用{0}",
+      "text": "{0} 사용"
+    },
+    "SaveBackups.PageTexts.Lines.exportBody": {
+      "en": "Export {0} as one .slsave file. Move it to another PC, keep it somewhere safe, or send it with a bug report.",
+      "zh": "把「{0}」导出为一个 .slsave 文件，可以拿到别的电脑、妥善保存，或随问题报告一起发送。",
+      "text": "'{0}'을(를) .slsave 파일 하나로 내보냅니다. 다른 PC로 옮기거나, 안전한 곳에 보관하거나, 버그 신고에 첨부하세요."
+    },
+    "SaveBackups.PageTexts.Lines.exportSave": {
+      "en": "The save as it is now",
+      "zh": "存档现在的样子",
+      "text": "지금 상태의 세이브"
+    },
+    "SaveBackups.PageTexts.Lines.exportAllSize": {
+      "en": "{0} instead of {1}",
+      "zh": "{0}，只导出存档为 {1}",
+      "text": "{1} 대신 {0}"
+    },
+    "SaveBackups.PageTexts.Lines.exportExtras": {
+      "en": "Pictures and your notes",
+      "zh": "截图和备注",
+      "text": "스크린샷과 메모"
+    },
+    "SaveBackups.PageTexts.Lines.savedTo": {
+      "en": "Saved to",
+      "zh": "保存到",
+      "text": "저장 위치"
+    },
+    "SaveBackups.PageTexts.Lines.importBtn": {
+      "en": "Import",
+      "zh": "导入",
+      "text": "가져오기"
+    },
+    "SaveBackups.PageTexts.Lines.importTitle": {
+      "en": "Import a save",
+      "zh": "导入存档",
+      "text": "세이브 가져오기"
+    },
+    "SaveBackups.PageTexts.Lines.importBody": {
+      "en": "Put a {0} file, or a loose {1} file from another PC, in this folder, then pick it here.",
+      "zh": "把 {0} 文件或别的电脑上的 {1} 存档放进这个文件夹，再在这里选择。",
+      "text": "{0} 파일이나 다른 PC에서 가져온 {1} 파일을 이 폴더에 넣은 다음 여기에서 고르세요."
+    },
+    "SaveBackups.PageTexts.Lines.importLoose": {
+      "en": "A loose save file",
+      "zh": "单独的存档文件",
+      "text": "개별 세이브 파일"
+    },
+    "SaveBackups.PageTexts.Lines.importBad": {
+      "en": "Could not be read",
+      "zh": "无法读取",
+      "text": "읽을 수 없음"
+    },
+    "SaveBackups.PageTexts.Lines.importFoot": {
+      "en": "It is added as a new save. Nothing you have is replaced.",
+      "zh": "会作为新存档加入，不会替换已有的存档。",
+      "text": "새 세이브로 추가됩니다. 기존 세이브는 교체되지 않습니다."
+    },
+    "SaveBackups.PageTexts.Lines.lookAgain": {
+      "en": "Look again",
+      "zh": "刷新",
+      "text": "새로 고침"
+    },
+    "SaveBackups.PageTexts.Lines.deleteTitle": {
+      "en": "Delete this save?",
+      "zh": "删除这个存档？",
+      "text": "이 세이브를 삭제할까요?"
+    },
+    "SaveBackups.PageTexts.Lines.removeTitle": {
+      "en": "Delete this backup?",
+      "zh": "删除这个备份？",
+      "text": "이 백업을 삭제할까요?"
+    },
+    "SaveBackups.PageTexts.Lines.noteTitle": {
+      "en": "Note on this backup",
+      "zh": "这个备份的备注",
+      "text": "이 백업의 메모"
+    },
+    "SaveBackups.PageTexts.Lines.noteHint": {
+      "en": "A few words to tell it apart. Leave it empty to remove the note.",
+      "zh": "写几个字方便区分。留空就是删除备注。",
+      "text": "구별할 수 있게 몇 단어만 적으세요. 비워 두면 메모가 삭제됩니다."
+    },
+    "SaveBackups.PageTexts.Lines.binSaves": {
+      "en": "Deleted saves",
+      "zh": "已删除的存档",
+      "text": "삭제한 세이브"
+    },
+    "SaveBackups.PageTexts.Lines.binEmpty": {
+      "en": "The trash is empty.",
+      "zh": "回收站是空的。",
+      "text": "휴지통이 비어 있습니다."
+    },
+    "SaveBackups.PageTexts.Lines.putBack": {
+      "en": "Put back",
+      "zh": "还原",
+      "text": "되돌리기"
+    },
+    "SaveBackups.PageTexts.Lines.deleteNow": {
+      "en": "Delete now",
+      "zh": "立即删除",
+      "text": "지금 삭제"
+    },
+    "SaveBackups.PageTexts.Lines.emptyBin": {
+      "en": "Empty the trash ({0})",
+      "zh": "清空回收站（{0}）",
+      "text": "휴지통 비우기 ({0})"
+    },
+    "SaveBackups.PageTexts.Lines.emptyTitle": {
+      "en": "Empty the trash?",
+      "zh": "清空回收站？",
+      "text": "휴지통을 비울까요?"
+    },
+    "SaveBackups.PageTexts.Lines.emptyBody": {
+      "en": "Everything in the trash is deleted for good: {0}.",
+      "zh": "回收站里的所有内容将被永久删除：{0}。",
+      "text": "휴지통에 있는 모든 것이 영구 삭제됩니다: {0}."
+    },
+    "SaveBackups.PageTexts.Lines.removePoint": {
+      "en": "{0} ({1}) goes to the trash.",
+      "zh": "{0}（{1}）会移到回收站。",
+      "text": "{0} ({1}) 백업을 휴지통으로 옮깁니다."
+    },
+    "SaveBackups.PageTexts.Lines.deleteSaveAlone": {
+      "en": "{0} goes to the trash.",
+      "zh": "「{0}」会移到回收站。",
+      "text": "'{0}'을(를) 휴지통으로 옮깁니다."
+    },
+    "SaveBackups.PageTexts.Lines.trashKeep": {
+      "en": "Anything in the trash can be put back until you empty it.",
+      "zh": "清空回收站之前都可以还原。",
+      "text": "휴지통을 비우기 전까지는 되돌릴 수 있습니다."
+    },
+    "SaveBackups.PageTexts.Lines.sentences": {
+      "en": "{0} {1}",
+      "zh": "{0}{1}",
+      "text": "{0} {1}"
+    },
+    "SaveBackups.PageTexts.Lines.thinned": {
+      "en": "thinned out",
+      "zh": "已精简",
+      "text": "자동 정리됨"
+    },
+    "SaveBackups.PageTexts.Lines.deletedWhy": {
+      "en": "deleted",
+      "zh": "已删除",
+      "text": "삭제됨"
+    },
+    "SaveBackups.PageTexts.Lines.goneRun": {
+      "en": "Putting it back brings its newest backup back into your saves.",
+      "zh": "还原后，它的最新备份会回到存档列表。",
+      "text": "되돌리면 최신 백업이 세이브 목록으로 돌아옵니다."
+    },
+    "SaveBackups.PageTexts.Lines.setNav.0": {
+      "en": "When to back up",
+      "zh": "何时备份",
+      "text": "백업 시점"
+    },
+    "SaveBackups.PageTexts.Lines.setNav.1": {
+      "en": "How long to keep them",
+      "zh": "保留多久",
+      "text": "보관 기간"
+    },
+    "SaveBackups.PageTexts.Lines.setNav.2": {
+      "en": "Where they go",
+      "zh": "保存位置",
+      "text": "저장 위치"
+    },
+    "SaveBackups.PageTexts.Lines.setNav.3": {
+      "en": "Extras",
+      "zh": "其他",
+      "text": "기타"
+    },
+    "SaveBackups.PageTexts.Lines.setNavSub.0": {
+      "en": "{0} of 8 on",
+      "zh": "已开启 {0} / 8",
+      "text": "8개 중 {0}개 켜짐"
+    },
+    "SaveBackups.PageTexts.Lines.setNavSub.2": {
+      "en": "Default folder",
+      "zh": "默认文件夹",
+      "text": "기본 폴더"
+    },
+    "SaveBackups.PageTexts.Lines.setNavSub.3": {
+      "en": "Key, pictures, messages",
+      "zh": "按键、截图、提示",
+      "text": "키, 스크린샷, 알림"
+    },
+    "SaveBackups.PageTexts.Lines.setWhenEx": {
+      "en": "Each kind of backup has its own count, so lots of expedition backups never push out your morning ones. 0 keeps them all.",
+      "zh": "每种备份单独计数，探索前的备份再多也不会挤掉早上的备份。0 表示全部保留。",
+      "text": "백업은 종류별로 따로 세므로, 탐색 백업이 아무리 많아도 아침 백업을 밀어내지 않습니다. 0이면 모두 보관합니다."
+    },
+    "SaveBackups.PageTexts.Lines.keepN": {
+      "en": "Keep",
+      "zh": "保留",
+      "text": "유지"
+    },
+    "SaveBackups.PageTexts.Lines.always": {
+      "en": "Always",
+      "zh": "始终",
+      "text": "항상"
+    },
+    "SaveBackups.PageTexts.Lines.every": {
+      "en": "every",
+      "zh": "每",
+      "text": "간격"
+    },
+    "SaveBackups.PageTexts.Lines.minutes": {
+      "en": "minutes",
+      "zh": "分钟",
+      "text": "분"
+    },
+    "SaveBackups.PageTexts.Lines.trig.morning": {
+      "en": "Every morning",
+      "zh": "每天早上",
+      "text": "매일 아침"
+    },
+    "SaveBackups.PageTexts.Lines.trig.morning.hint": {
+      "en": "When a new day starts, right after the game saves.",
+      "zh": "新的一天开始、游戏存档之后。",
+      "text": "새 날이 시작되고 게임이 저장된 직후입니다."
+    },
+    "SaveBackups.PageTexts.Lines.trig.expedition": {
+      "en": "Before each expedition",
+      "zh": "每次探索前",
+      "text": "탐색 전마다"
+    },
+    "SaveBackups.PageTexts.Lines.trig.expedition.hint": {
+      "en": "When you leave home for a map.",
+      "zh": "离家前往地图时。",
+      "text": "집을 떠나 지도로 나갈 때입니다."
+    },
+    "SaveBackups.PageTexts.Lines.trig.wave.hint": {
+      "en": "Once a day, the last save before it hits.",
+      "zh": "每天一次，尸潮来临前的最后一次存档。",
+      "text": "하루에 한 번, 웨이브가 닥치기 전 마지막 저장입니다."
+    },
+    "SaveBackups.PageTexts.Lines.trig.rebirth": {
+      "en": "Before a rebirth",
+      "zh": "重生前",
+      "text": "환생 전"
+    },
+    "SaveBackups.PageTexts.Lines.trig.rebirth.hint": {
+      "en": "The next loop never writes over it.",
+      "zh": "下一轮不会覆盖它。",
+      "text": "다음 루프가 이 백업을 덮어쓰지 않습니다."
+    },
+    "SaveBackups.PageTexts.Lines.trig.ending": {
+      "en": "At an ending",
+      "zh": "到达结局时",
+      "text": "엔딩 도달 시"
+    },
+    "SaveBackups.PageTexts.Lines.trig.ending.hint": {
+      "en": "So you can go back and try another ending.",
+      "zh": "方便回去尝试其他结局。",
+      "text": "돌아가서 다른 엔딩을 시도할 수 있습니다."
+    },
+    "SaveBackups.PageTexts.Lines.trig.quit": {
+      "en": "When you quit",
+      "zh": "退出时",
+      "text": "게임을 나갈 때"
+    },
+    "SaveBackups.PageTexts.Lines.trig.quit.hint": {
+      "en": "To the title screen or out of the game.",
+      "zh": "回到标题画面或退出游戏时。",
+      "text": "타이틀 화면으로 나가거나 게임을 종료할 때입니다."
+    },
+    "SaveBackups.PageTexts.Lines.trig.timer": {
+      "en": "On a timer",
+      "zh": "定时备份",
+      "text": "타이머"
+    },
+    "SaveBackups.PageTexts.Lines.trig.timer.hint": {
+      "en": "Real minutes, counted only while you play.",
+      "zh": "现实时间，只在游玩时计时。",
+      "text": "현실 시간 기준이며, 플레이하는 동안만 셉니다."
+    },
+    "SaveBackups.PageTexts.Lines.trig.update.hint": {
+      "en": "When the Mod Manager installs updates.",
+      "zh": "Mod Manager 安装更新时。",
+      "text": "Mod Manager가 업데이트를 설치할 때입니다."
+    },
+    "SaveBackups.PageTexts.Lines.trig.manual": {
+      "en": "Your own backups",
+      "zh": "手动备份",
+      "text": "직접 만든 백업"
+    },
+    "SaveBackups.PageTexts.Lines.trig.manual.hint": {
+      "en": "Back up now, here or in the pause menu.",
+      "zh": "这里或暂停菜单里的「立即备份」。",
+      "text": "여기나 일시정지 메뉴의 '지금 백업'입니다."
+    },
+    "SaveBackups.PageTexts.Lines.trig.safety.hint": {
+      "en": "So any step here can be undone.",
+      "zh": "这里的任何操作都能撤销。",
+      "text": "여기서 하는 모든 작업을 되돌릴 수 있습니다."
+    },
+    "SaveBackups.PageTexts.Lines.ladderEx": {
+      "en": "Old backups are thinned out automatically, so the folder doesn't fill up and you can still go far back. The days here are days in the game.",
+      "zh": "旧备份会自动精简，文件夹不会被塞满，也依然能回到很久以前。这里的天数是游戏里的天数。",
+      "text": "오래된 백업은 자동으로 정리되어 폴더가 가득 차지 않으면서도 오래전으로 돌아갈 수 있습니다. 여기서 말하는 날은 게임 속 날짜입니다."
+    },
+    "SaveBackups.PageTexts.Lines.lad1a": {
+      "en": "Keep everything from the last",
+      "zh": "保留最近",
+      "text": "최근"
+    },
+    "SaveBackups.PageTexts.Lines.lad1b": {
+      "en": "days of play",
+      "zh": "天的全部备份",
+      "text": "일 플레이의 백업은 모두 보관"
+    },
+    "SaveBackups.PageTexts.Lines.lad2a": {
+      "en": "Then one a day for",
+      "zh": "之后每天保留一个，持续",
+      "text": "그 이전"
+    },
+    "SaveBackups.PageTexts.Lines.lad2b": {
+      "en": "more days",
+      "zh": "天",
+      "text": "일은 하루에 하나씩 보관"
+    },
+    "SaveBackups.PageTexts.Lines.lad3a": {
+      "en": "Then the last one of each loop",
+      "zh": "再往前，每轮保留最后一个",
+      "text": "더 이전은 루프마다 마지막 하나 보관"
+    },
+    "SaveBackups.PageTexts.Lines.ladKept": {
+      "en": "Backups you keep forever are never thinned out or removed.",
+      "zh": "永久保留的备份不会被精简或删除。",
+      "text": "영구 보관한 백업은 정리되거나 삭제되지 않습니다."
+    },
+    "SaveBackups.PageTexts.Lines.ladNow": {
+      "en": "Today",
+      "zh": "今天",
+      "text": "오늘"
+    },
+    "SaveBackups.PageTexts.Lines.ladOld": {
+      "en": "Older",
+      "zh": "更早",
+      "text": "이전"
+    },
+    "SaveBackups.PageTexts.Lines.maxMb": {
+      "en": "Space limit for all backups",
+      "zh": "所有备份的空间上限",
+      "text": "모든 백업의 용량 제한"
+    },
+    "SaveBackups.PageTexts.Lines.maxMb.hint": {
+      "en": "When it fills up, the trash is emptied first, then the oldest automatic backups are deleted. 0 means no limit.",
+      "zh": "满了以后先清空回收站，再删除最旧的自动备份。0 表示不限。",
+      "text": "가득 차면 휴지통을 먼저 비우고, 그다음 가장 오래된 자동 백업부터 삭제합니다. 0이면 제한이 없습니다."
+    },
+    "SaveBackups.PageTexts.Lines.binDays": {
+      "en": "The trash keeps things for",
+      "zh": "回收站保留",
+      "text": "휴지통 보관 기간"
+    },
+    "SaveBackups.PageTexts.Lines.binDays.hint": {
+      "en": "0 keeps them until you empty it.",
+      "zh": "0 表示保留到你手动清空。",
+      "text": "0이면 직접 비울 때까지 보관합니다."
+    },
+    "SaveBackups.PageTexts.Lines.days": {
+      "en": "days",
+      "zh": "天",
+      "text": "일"
+    },
+    "SaveBackups.PageTexts.Lines.mb": {
+      "en": "MB",
+      "zh": "MB",
+      "text": "MB"
+    },
+    "SaveBackups.PageTexts.Lines.folder": {
+      "en": "Backup folder",
+      "zh": "备份文件夹",
+      "text": "백업 폴더"
+    },
+    "SaveBackups.PageTexts.Lines.folder.hint": {
+      "en": "Outside the game's Saves folder, so Steam Cloud never touches it. Leave it empty for the default.",
+      "zh": "在游戏的存档文件夹之外，Steam 云不会碰它。留空就是默认位置。",
+      "text": "게임의 Saves 폴더 밖에 있어 Steam 클라우드가 건드리지 않습니다. 비워 두면 기본 폴더를 씁니다."
+    },
+    "SaveBackups.PageTexts.Lines.second": {
+      "en": "Second copy",
+      "zh": "第二份副本",
+      "text": "두 번째 사본"
+    },
+    "SaveBackups.PageTexts.Lines.second.hint": {
+      "en": "Every backup is copied here too, for example to another drive, a USB stick, OneDrive or Dropbox. Leave it empty for no second copy.",
+      "zh": "每个备份也会复制一份到这里，比如另一块硬盘、U 盘、OneDrive 或 Dropbox。留空就是不复制。",
+      "text": "모든 백업을 여기에도 복사합니다. 다른 드라이브, USB 메모리, OneDrive, Dropbox 등을 쓸 수 있습니다. 비워 두면 두 번째 사본을 만들지 않습니다."
+    },
+    "SaveBackups.PageTexts.Lines.setPath": {
+      "en": "Set",
+      "zh": "设置",
+      "text": "설정"
+    },
+    "SaveBackups.PageTexts.Lines.cloudNote": {
+      "en": "Steam Cloud only syncs the game's Saves folder, so your backups stay on this PC. Set a second copy if you want them somewhere else too.",
+      "zh": "Steam 云只同步游戏的存档文件夹，所以备份只在这台电脑上。想在别处也留一份，就设置第二份副本。",
+      "text": "Steam 클라우드는 게임의 Saves 폴더만 동기화하므로 백업은 이 PC에만 있습니다. 다른 곳에도 두고 싶다면 두 번째 사본을 설정하세요."
+    },
+    "SaveBackups.PageTexts.Lines.keyRow": {
+      "en": "Back up now key",
+      "zh": "立即备份按键",
+      "text": "'지금 백업' 키"
+    },
+    "SaveBackups.PageTexts.Lines.keyRow.hint": {
+      "en": "Saves the run and backs it up. Click, then press a key. Backspace clears it.",
+      "zh": "保存当前这局并备份。点击后按下按键，退格键清除。",
+      "text": "현재 플레이를 저장하고 백업합니다. 클릭한 다음 키를 누르세요. Backspace를 누르면 지워집니다."
+    },
+    "SaveBackups.PageTexts.Lines.keyNone": {
+      "en": "None",
+      "zh": "无",
+      "text": "없음"
+    },
+    "SaveBackups.PageTexts.Lines.keyPress": {
+      "en": "Press a key",
+      "zh": "请按键",
+      "text": "키를 누르세요"
+    },
+    "SaveBackups.PageTexts.Lines.pics": {
+      "en": "Take a picture with each backup",
+      "zh": "每次备份时截图",
+      "text": "백업할 때마다 스크린샷 찍기"
+    },
+    "SaveBackups.PageTexts.Lines.pics.hint": {
+      "en": "Only for backups made while you play.",
+      "zh": "只限游玩时做的备份。",
+      "text": "플레이 중에 만든 백업에만 적용됩니다."
+    },
+    "SaveBackups.PageTexts.Lines.verify": {
+      "en": "Check every backup after writing it",
+      "zh": "写入后检查每个备份",
+      "text": "모든 백업을 만든 뒤 검사"
+    },
+    "SaveBackups.PageTexts.Lines.verify.hint": {
+      "en": "Each backup is read back, so a broken copy never counts as a backup.",
+      "zh": "每个备份都会回读一遍，坏掉的副本不会被当成备份。",
+      "text": "백업을 다시 읽어 확인하므로, 손상된 사본은 백업으로 치지 않습니다."
+    },
+    "SaveBackups.PageTexts.Lines.warnBehind": {
+      "en": "Warn me when a save goes back in time",
+      "zh": "存档变旧时提醒我",
+      "text": "세이브가 이전 시점으로 돌아가면 경고"
+    },
+    "SaveBackups.PageTexts.Lines.warnBehind.hint": {
+      "en": "For example after Steam Cloud puts back an older copy.",
+      "zh": "比如 Steam 云放回了旧存档。",
+      "text": "예를 들어 Steam 클라우드가 오래된 사본을 되돌려 놓은 뒤입니다."
+    },
+    "SaveBackups.PageTexts.Lines.snapsRow": {
+      "en": "Show the game's day snapshots",
+      "zh": "显示游戏的每日快照",
+      "text": "게임의 일일 스냅샷 표시"
+    },
+    "SaveBackups.PageTexts.Lines.snapsRow.hint": {
+      "en": "Adds the Day snapshots tab to each save.",
+      "zh": "在每个存档里显示「每日快照」标签。",
+      "text": "각 세이브에 '일일 스냅샷' 탭을 추가합니다."
+    },
+    "SaveBackups.PageTexts.Lines.replaceScreen": {
+      "en": "Open the save manager from the Load button",
+      "zh": "点击「读取」时打开存档管理",
+      "text": "'불러오기' 버튼으로 세이브 관리자 열기"
+    },
+    "SaveBackups.PageTexts.Lines.replaceScreen.hint": {
+      "en": "Off opens the default Load screen.",
+      "zh": "关闭后打开默认的读取画面。",
+      "text": "끄면 기본 불러오기 화면이 열립니다."
+    },
+    "SaveBackups.PageTexts.Lines.toasts": {
+      "en": "Show a message for each automatic backup",
+      "zh": "每次自动备份时显示提示",
+      "text": "자동 백업마다 알림 표시"
+    },
+    "SaveBackups.PageTexts.Lines.uiScale": {
+      "en": "Window size",
+      "zh": "窗口大小",
+      "text": "창 크기"
+    },
+    "SaveBackups.PageTexts.Lines.uiScale.hint": {
+      "en": "From 75 to 200. At 0 it follows the UI size set in Exiled's Toolkit.",
+      "zh": "范围 75 到 200。设为 0 时跟随 Exiled's Toolkit 的界面大小。",
+      "text": "75부터 200까지입니다. 0이면 Exiled's Toolkit에서 설정한 UI 크기를 따릅니다."
+    },
+    "SaveBackups.PageTexts.Lines.percent": {
+      "en": "%",
+      "zh": "%",
+      "text": "%"
+    },
+    "SaveBackups.PageTexts.Lines.footRun": {
+      "en": "To load a save or start a new game, quit to the title screen first.",
+      "zh": "要读取存档或开始新游戏，请先退回标题画面。",
+      "text": "세이브를 불러오거나 새 게임을 시작하려면 먼저 타이틀 화면으로 나가세요."
+    },
+    "SaveBackups.PageTexts.Lines.defaultLoad": {
+      "en": "Default Load screen",
+      "zh": "默认读取画面",
+      "text": "기본 불러오기 화면"
+    },
+    "SaveBackups.PageTexts.Lines.ago.now": {
+      "en": "just now",
+      "zh": "刚刚",
+      "text": "방금"
+    },
+    "SaveBackups.PageTexts.Lines.ago.min": {
+      "en": "{0} min ago",
+      "zh": "{0} 分钟前",
+      "text": "{0}분 전"
+    },
+    "SaveBackups.PageTexts.Lines.ago.hour": {
+      "en": "{0} h ago",
+      "zh": "{0} 小时前",
+      "text": "{0}시간 전"
+    },
+    "SaveBackups.PageTexts.Lines.ago.day": {
+      "en": "yesterday",
+      "zh": "昨天",
+      "text": "어제"
+    },
+    "SaveBackups.PageTexts.Lines.noRuns": {
+      "en": "No saves yet.",
+      "zh": "还没有存档。",
+      "text": "아직 세이브가 없습니다."
+    },
+    "SaveBackups.PageTexts.Lines.noPictureSnap": {
+      "en": "The game keeps no picture with its snapshots.",
+      "zh": "游戏的快照没有截图。",
+      "text": "게임의 스냅샷에는 스크린샷이 없습니다."
+    },
+    "SaveBackups.PageTexts.Lines.reading": {
+      "en": "Reading the save...",
+      "zh": "正在读取存档...",
+      "text": "세이브를 읽는 중..."
+    },
+    "SaveBackups.PageTexts.Lines.untilEmptied": {
+      "en": "Kept until you empty the trash",
+      "zh": "保留到你清空回收站",
+      "text": "휴지통을 비울 때까지 보관"
+    },
+    "SaveBackups.PageTexts.Lines.binIntroKeep": {
+      "en": "Deleted saves and removed backups wait here until you empty the trash. Backups that get thinned out land here too.",
+      "zh": "删除的存档和备份会一直留在这里，直到你清空回收站。被精简掉的备份也会先放到这里。",
+      "text": "삭제한 세이브와 백업은 휴지통을 비울 때까지 여기에 있습니다. 자동 정리된 백업도 여기로 옵니다."
+    },
+    "SaveBackups.PageTexts.Lines.openNow": {
+      "en": "Open the backup folder",
+      "zh": "打开备份文件夹",
+      "text": "백업 폴더 열기"
+    },
+    "SaveBackups.PageTexts.Lines.footNone": {
+      "en": "No backups yet. The first ones are made the next time you play.",
+      "zh": "还没有备份。下次游玩时会自动开始备份。",
+      "text": "아직 백업이 없습니다. 다음에 플레이할 때 첫 백업이 만들어집니다."
+    },
+    "SaveBackups.PageTexts.Lines.deleteForGood": {
+      "en": "{0} and all its backups are deleted for good.",
+      "zh": "「{0}」和它的所有备份将被永久删除。",
+      "text": "'{0}'와(과) 그 백업이 모두 영구 삭제됩니다."
+    },
+    "SaveBackups.PageTexts.Lines.looking": {
+      "en": "Looking in the folder...",
+      "zh": "正在查看文件夹...",
+      "text": "폴더를 확인하는 중..."
+    },
+    "SaveBackups.PageTexts.Lines.importNone": {
+      "en": "Nothing in the folder yet.",
+      "zh": "文件夹里还没有文件。",
+      "text": "아직 폴더에 아무것도 없습니다."
+    },
+    "SaveBackups.PageTexts.Lines.playTime": {
+      "en": "{0} h {1} m",
+      "zh": "{0} 小时 {1} 分",
+      "text": "{0}시간 {1}분"
+    },
+    "SaveBackups.PageTexts.Counts.saves.One": {
+      "en": "{0} save",
+      "zh": "{0} 个存档",
+      "text": "세이브 {0}개"
+    },
+    "SaveBackups.PageTexts.Counts.saves.Many": {
+      "en": "{0} saves",
+      "zh": "{0} 个存档",
+      "text": "세이브 {0}개",
+      "counts": {
+        "other": "세이브 {0}개"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.backups.One": {
+      "en": "{0} backup",
+      "zh": "{0} 个备份",
+      "text": "백업 {0}개"
+    },
+    "SaveBackups.PageTexts.Counts.backups.Many": {
+      "en": "{0} backups",
+      "zh": "{0} 个备份",
+      "text": "백업 {0}개",
+      "counts": {
+        "other": "백업 {0}개"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.exportAll.Many": {
+      "en": "All {0} backups",
+      "zh": "全部 {0} 个备份",
+      "text": "백업 {0}개 모두",
+      "counts": {
+        "other": "백업 {0}개 모두"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.daysLeft.One": {
+      "en": "{0} day left",
+      "zh": "还剩 {0} 天",
+      "text": "{0}일 남음"
+    },
+    "SaveBackups.PageTexts.Counts.daysLeft.Many": {
+      "en": "{0} days left",
+      "zh": "还剩 {0} 天",
+      "text": "{0}일 남음",
+      "counts": {
+        "other": "{0}일 남음"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.ago.days.One": {
+      "en": "{0} day ago",
+      "zh": "{0} 天前",
+      "text": "{0}일 전"
+    },
+    "SaveBackups.PageTexts.Counts.ago.days.Many": {
+      "en": "{0} days ago",
+      "zh": "{0} 天前",
+      "text": "{0}일 전",
+      "counts": {
+        "other": "{0}일 전"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.setNavSub.1.One": {
+      "en": "{0} day, then daily",
+      "zh": "{0} 天全留，之后每天一个",
+      "text": "{0}일은 모두, 이후 하루 하나"
+    },
+    "SaveBackups.PageTexts.Counts.setNavSub.1.Many": {
+      "en": "{0} days, then daily",
+      "zh": "{0} 天全留，之后每天一个",
+      "text": "{0}일은 모두, 이후 하루 하나",
+      "counts": {
+        "other": "{0}일은 모두, 이후 하루 하나"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.binIntro.One": {
+      "en": "Deleted saves and removed backups wait here for {0} day, then they are gone for good. Backups that get thinned out land here too.",
+      "zh": "删除的存档和备份会在这里保留 {0} 天，之后永久删除。被精简掉的备份也会先放到这里。",
+      "text": "삭제한 세이브와 백업은 여기에 {0}일 동안 있다가 영구 삭제됩니다. 자동 정리된 백업도 여기로 옵니다."
+    },
+    "SaveBackups.PageTexts.Counts.binIntro.Many": {
+      "en": "Deleted saves and removed backups wait here for {0} days, then they are gone for good. Backups that get thinned out land here too.",
+      "zh": "删除的存档和备份会在这里保留 {0} 天，之后永久删除。被精简掉的备份也会先放到这里。",
+      "text": "삭제한 세이브와 백업은 여기에 {0}일 동안 있다가 영구 삭제됩니다. 자동 정리된 백업도 여기로 옵니다.",
+      "counts": {
+        "other": "삭제한 세이브와 백업은 여기에 {0}일 동안 있다가 영구 삭제됩니다. 자동 정리된 백업도 여기로 옵니다."
+      }
+    },
+    "SaveBackups.PageTexts.Counts.deleteSave.One": {
+      "en": "{1} and its backup go to the trash.",
+      "zh": "「{1}」和它的备份会移到回收站。",
+      "text": "'{1}'와(과) 그 백업을 휴지통으로 옮깁니다."
+    },
+    "SaveBackups.PageTexts.Counts.deleteSave.Many": {
+      "en": "{1} and its {0} backups go to the trash.",
+      "zh": "「{1}」和它的 {0} 个备份会移到回收站。",
+      "text": "'{1}'와(과) 그 백업 {0}개를 휴지통으로 옮깁니다.",
+      "counts": {
+        "other": "'{1}'와(과) 그 백업 {0}개를 휴지통으로 옮깁니다."
+      }
+    },
+    "SaveBackups.PageTexts.Counts.trashDays.One": {
+      "en": "Anything in the trash can be put back for {0} day.",
+      "zh": "{0} 天内都可以还原。",
+      "text": "휴지통에 있는 것은 {0}일 동안 되돌릴 수 있습니다."
+    },
+    "SaveBackups.PageTexts.Counts.trashDays.Many": {
+      "en": "Anything in the trash can be put back for {0} days.",
+      "zh": "{0} 天内都可以还原。",
+      "text": "휴지통에 있는 것은 {0}일 동안 되돌릴 수 있습니다.",
+      "counts": {
+        "other": "휴지통에 있는 것은 {0}일 동안 되돌릴 수 있습니다."
+      }
+    },
+    "SaveBackups.PageTexts.Counts.footWarn.One": {
+      "en": "{0} save needs a look.",
+      "zh": "有 {0} 个存档需要查看。",
+      "text": "확인이 필요한 세이브가 {0}개 있습니다."
+    },
+    "SaveBackups.PageTexts.Counts.footWarn.Many": {
+      "en": "{0} saves need a look.",
+      "zh": "有 {0} 个存档需要查看。",
+      "text": "확인이 필요한 세이브가 {0}개 있습니다.",
+      "counts": {
+        "other": "확인이 필요한 세이브가 {0}개 있습니다."
+      }
+    },
+    "SaveBackups.PageTexts.Counts.footOk.One": {
+      "en": "Your save is backed up. Newest backup: {1} ({2}).",
+      "zh": "存档已有备份。最新备份：{1}（{2}）。",
+      "text": "세이브가 백업되어 있습니다. 최신 백업: {1} ({2})."
+    },
+    "SaveBackups.PageTexts.Counts.footOk.Many": {
+      "en": "All {0} saves are backed up. Newest backup: {1} ({2}).",
+      "zh": "全部 {0} 个存档都有备份。最新备份：{1}（{2}）。",
+      "text": "세이브 {0}개가 모두 백업되어 있습니다. 최신 백업: {1} ({2}).",
+      "counts": {
+        "other": "세이브 {0}개가 모두 백업되어 있습니다. 최신 백업: {1} ({2})."
+      }
+    },
+    "SaveBackups.PageTexts.Counts.footSome.One": {
+      "en": "{0} of {1} saves is backed up. Newest backup: {2} ({3}).",
+      "zh": "{1} 个存档中有 {0} 个已备份。最新备份：{2}（{3}）。",
+      "text": "세이브 {1}개 중 {0}개가 백업되어 있습니다. 최신 백업: {2} ({3})."
+    },
+    "SaveBackups.PageTexts.Counts.footSome.Many": {
+      "en": "{0} of {1} saves are backed up. Newest backup: {2} ({3}).",
+      "zh": "{1} 个存档中有 {0} 个已备份。最新备份：{2}（{3}）。",
+      "text": "세이브 {1}개 중 {0}개가 백업되어 있습니다. 최신 백업: {2} ({3}).",
+      "counts": {
+        "other": "세이브 {1}개 중 {0}개가 백업되어 있습니다. 최신 백업: {2} ({3})."
+      }
+    },
+    "SaveBackups.Texts.Source": {
+      "en": "Save Backups",
+      "zh": "存档备份",
+      "text": "Save Backups"
+    },
+    "SaveBackups.Texts.BackedUp": {
+      "en": "Backed up {0}, day {1}.",
+      "zh": "已备份「{0}」，第 {1} 天。",
+      "text": "'{0}'을(를) 백업했습니다. {1}일차입니다."
+    },
+    "SaveBackups.Texts.NotNow": {
+      "en": "The game is busy, try again in a moment.",
+      "zh": "游戏正忙，请稍后再试。",
+      "text": "게임이 바쁩니다. 잠시 후 다시 시도하세요."
+    },
+    "SaveBackups.Texts.NoRun": {
+      "en": "There is no run to back up.",
+      "zh": "当前没有可备份的存档。",
+      "text": "백업할 플레이가 없습니다."
+    },
+    "SaveBackups.Texts.Failed": {
+      "en": "Something went wrong. See BepInEx/save-backups.log for details.",
+      "zh": "出错了，详见 BepInEx/save-backups.log。",
+      "text": "문제가 생겼습니다. 자세한 내용은 BepInEx/save-backups.log를 보세요."
+    },
+    "SaveBackups.Texts.Restored": {
+      "en": "Restored {0} to day {1}.",
+      "zh": "已将「{0}」恢复到第 {1} 天。",
+      "text": "'{0}'을(를) {1}일차로 복원했습니다."
+    },
+    "SaveBackups.Texts.Deleted": {
+      "en": "Deleted {0}. Its backups are kept under Deleted saves.",
+      "zh": "已删除「{0}」。它的备份保留在「已删除的存档」中。",
+      "text": "'{0}'을(를) 삭제했습니다. 백업은 '삭제한 세이브'에 보관됩니다."
+    },
+    "SaveBackups.Texts.BroughtBack": {
+      "en": "{0} is back in your saves.",
+      "zh": "「{0}」已回到存档列表。",
+      "text": "'{0}'이(가) 세이브 목록으로 돌아왔습니다."
+    },
+    "SaveBackups.Texts.Behind": {
+      "en": "{0} is behind its last backup (day {1}). Steam Cloud may have put back an older copy. Open Load to restore it.",
+      "zh": "「{0}」比最近的备份（第 {1} 天）更旧，可能是 Steam 云同步换回了旧存档。打开「读取存档」即可恢复。",
+      "text": "'{0}'이(가) 마지막 백업({1}일차)보다 뒤처져 있습니다. Steam 클라우드가 오래된 사본을 되돌려 놓았을 수 있습니다. 복원하려면 '불러오기'를 여세요."
+    },
+    "SaveBackups.Texts.CopyName": {
+      "en": "{0} (day {1} copy)",
+      "zh": "{0}（第 {1} 天副本）",
+      "text": "{0} ({1}일차 사본)"
+    },
+    "SaveBackups.Texts.Copied": {
+      "en": "Copied as a new save: {0}.",
+      "zh": "已复制为新存档：「{0}」。",
+      "text": "새 세이브로 복사했습니다: {0}."
+    },
+    "SaveBackups.Texts.Exported": {
+      "en": "Exported to {0}",
+      "zh": "已导出到 {0}",
+      "text": "{0}(으)로 내보냈습니다"
+    },
+    "SaveBackups.Texts.Imported": {
+      "en": "Imported {0} backup(s).",
+      "zh": "已导入 {0} 个备份。",
+      "text": "백업 {0}개를 가져왔습니다."
+    },
+    "SaveBackups.Texts.ImportedSome": {
+      "en": "Imported {0} backup(s). {1} file(s) could not be imported, see BepInEx/save-backups.log.",
+      "zh": "已导入 {0} 个备份。有 {1} 个文件无法导入，详见 BepInEx/save-backups.log。",
+      "text": "백업 {0}개를 가져왔습니다. 파일 {1}개는 가져올 수 없었습니다. BepInEx/save-backups.log를 보세요."
+    },
+    "SaveBackups.Texts.NothingToImport": {
+      "en": "Nothing to import. Put .slsave files in {0} and press Import again.",
+      "zh": "没有可导入的文件。请把 .slsave 文件放进 {0}，然后再点一次「导入」。",
+      "text": "가져올 것이 없습니다. {0}에 .slsave 파일을 넣고 '가져오기'를 다시 누르세요."
+    },
+    "SaveBackups.Texts.Renamed": {
+      "en": "Renamed to {0}.",
+      "zh": "已改名为「{0}」。",
+      "text": "이름을 '{0}'(으)로 바꿨습니다."
+    },
+    "SaveBackups.Texts.DuplicateName": {
+      "en": "{0} (copy)",
+      "zh": "{0}（副本）",
+      "text": "{0} (사본)"
+    },
+    "SaveBackups.Texts.PutBack": {
+      "en": "Put back in the list of {0}.",
+      "zh": "已放回「{0}」的还原点列表。",
+      "text": "'{0}'의 백업 목록으로 되돌렸습니다."
+    },
+    "SaveBackups.Texts.BinDeleted": {
+      "en": "Deleted for good.",
+      "zh": "已永久删除。",
+      "text": "영구 삭제했습니다."
+    },
+    "SaveBackups.Texts.BinEmptied": {
+      "en": "The trash is empty. {0} backup(s) deleted for good.",
+      "zh": "回收站已清空，永久删除了 {0} 个备份。",
+      "text": "휴지통을 비웠습니다. 백업 {0}개를 영구 삭제했습니다."
+    },
+    "SaveBackups.Texts.SettingRefused": {
+      "en": "That setting could not be changed: {0}",
+      "zh": "无法修改这项设置：{0}",
+      "text": "설정을 바꿀 수 없었습니다: {0}"
+    },
+    "SaveBackups.Texts.SnapCopied": {
+      "en": "The game's snapshot of day {0} is now a new save: {1}.",
+      "zh": "游戏的第 {0} 天快照已成为新存档：「{1}」。",
+      "text": "게임의 {0}일차 스냅샷이 새 세이브가 되었습니다: {1}."
+    },
+    "SaveBackups.Texts.ImportedSave": {
+      "en": "Added {0} as a new save.",
+      "zh": "已添加为新存档：「{0}」。",
+      "text": "'{0}'을(를) 새 세이브로 추가했습니다."
+    },
+    "SaveBackups.Texts.MirrorFailed": {
+      "en": "The second copy could not be written: {0}",
+      "zh": "无法写入第二份备份：{0}",
+      "text": "두 번째 사본을 쓸 수 없었습니다: {0}"
+    },
+    "SaveBackups.Texts.VerifyFailed": {
+      "en": "A backup did not match the save and was not kept. See BepInEx/save-backups.log.",
+      "zh": "有一个备份与存档不一致，未保留。详见 BepInEx/save-backups.log。",
+      "text": "백업 하나가 세이브와 일치하지 않아 보관하지 않았습니다. BepInEx/save-backups.log를 보세요."
+    },
+    "SaveBackups.Texts.NoPicture": {
+      "en": "No picture this time: {0}",
+      "zh": "这次没有拍到画面：{0}",
+      "text": "이번에는 스크린샷이 없습니다: {0}"
+    },
+    "SaveBackups.Texts.InRunBlocked": {
+      "en": "Not while you are playing this save. Quit to the title screen first.",
+      "zh": "正在游玩这个存档时不能这样做。请先返回标题画面。",
+      "text": "이 세이브를 플레이하는 동안에는 할 수 없습니다. 먼저 타이틀 화면으로 나가세요."
+    },
+    "SaveBackups.Texts.NotANumber": {
+      "en": "Type a whole number from {0} to {1}. The setting was not changed.",
+      "zh": "请输入 {0} 到 {1} 之间的整数，设置未更改。",
+      "text": "{0}부터 {1}까지의 정수를 입력하세요. 설정은 바뀌지 않았습니다."
+    },
+    "SaveBackups.Texts.NotAFolder": {
+      "en": "Type a full folder path, like D:/Backups. The setting was not changed.",
+      "zh": "请输入完整的文件夹路径，例如 D:/Backups，设置未更改。",
+      "text": "D:/Backups처럼 전체 폴더 경로를 입력하세요. 설정은 바뀌지 않았습니다."
+    },
+    "SaveBackups.Texts.NotAKey": {
+      "en": "Pick one key, like F8. The setting was not changed.",
+      "zh": "请选择一个按键，例如 F8，设置未更改。",
+      "text": "F8처럼 키 하나를 고르세요. 설정은 바뀌지 않았습니다."
+    },
+    "SaveBackups.Texts.NotAValue": {
+      "en": "That value doesn't work for this setting. The setting was not changed.",
+      "zh": "这个值不适用于这项设置，设置未更改。",
+      "text": "이 설정에 쓸 수 없는 값입니다. 설정은 바뀌지 않았습니다."
+    },
+    "SaveBackups.about.Name": {
+      "en": "Save Backups",
+      "zh": "存档备份",
+      "text": "Save Backups"
+    },
+    "SaveBackups.about.Description": {
+      "en": "Backs up every save automatically each morning, when you quit, before a rebirth, an expedition or a zombie wave, and at an ending. The backups are kept where Steam Cloud can't touch them, each with a picture of the game. The Load button opens a save manager with each survivor's portrait and a timeline of backups, where you can compare a backup with now, restore it as a new save or over the old one, bring things back from the trash, and export or import saves. The pause menu gets a Back up now button.",
+      "zh": "每天早上、退出时、重生前、探索前、尸潮前和到达结局时自动备份所有存档。备份放在 Steam 云同步碰不到的地方，每个都附带一张游戏画面。「读取存档」按钮会打开存档管理，显示每位角色的头像和备份时间线，可以与当前对比、恢复为新存档或覆盖原存档、从回收站找回，以及导出和导入存档。暂停菜单会多出「立即备份」按钮。",
+      "text": "매일 아침, 게임을 나갈 때, 환생, 탐색, 좀비 웨이브 전, 그리고 엔딩에서 모든 세이브를 자동으로 백업합니다. 백업은 Steam 클라우드가 건드릴 수 없는 곳에 게임 스크린샷과 함께 보관됩니다. '불러오기' 버튼을 누르면 생존자의 초상화와 백업 타임라인이 있는 세이브 관리자가 열립니다. 여기서 백업을 현재와 비교하고, 새 세이브로 복원하거나 기존 세이브에 덮어쓰고, 휴지통에서 되돌리고, 세이브를 내보내거나 가져올 수 있습니다. 일시정지 메뉴에는 '지금 백업' 버튼이 생깁니다."
+    },
+    "SaveBackups.config.Backups.Folder": {
+      "en": "Folder the backups are kept in. Empty, the default, keeps them in the game's folder (LocalLow/LLS/SLGame/SaveBackups), next to Saves but out of Steam Cloud.",
+      "zh": "备份存放的文件夹。留空（默认）则放在游戏的数据文件夹（LocalLow/LLS/SLGame/SaveBackups），与 Saves 相邻，但不会被 Steam 云同步。",
+      "text": "백업을 보관하는 폴더입니다. 기본값인 빈칸이면 게임 폴더(LocalLow/LLS/SLGame/SaveBackups)에 보관합니다. Saves 옆이지만 Steam 클라우드 대상은 아닙니다."
+    },
+    "SaveBackups.config.Backups.SecondFolder": {
+      "en": "A second folder that gets a copy of every backup, such as another drive or a synced folder. Empty, the default, keeps one copy.",
+      "zh": "第二个文件夹，每个备份都会再复制一份到这里，例如另一块硬盘或同步文件夹。留空（默认）则只保留一份。",
+      "text": "모든 백업의 사본을 받는 두 번째 폴더입니다. 다른 드라이브나 동기화 폴더 등을 쓸 수 있습니다. 기본값인 빈칸이면 사본을 하나만 보관합니다."
+    },
+    "SaveBackups.config.Backups.OnMorning": {
+      "en": "Back up the run each morning, right after the game saves.",
+      "zh": "每天早上游戏自动存档后，备份当前存档。",
+      "text": "매일 아침 게임이 저장된 직후에 현재 플레이를 백업합니다."
+    },
+    "SaveBackups.config.Backups.OnQuit": {
+      "en": "Back up the run when you quit to the title screen or close the game.",
+      "zh": "返回标题画面或关闭游戏时，备份当前存档。",
+      "text": "타이틀 화면으로 나가거나 게임을 닫을 때 현재 플레이를 백업합니다."
+    },
+    "SaveBackups.config.Backups.BeforeRebirth": {
+      "en": "Back up the run right before a rebirth rolls it back.",
+      "zh": "在重生让存档回退之前，备份当前存档。",
+      "text": "환생으로 플레이가 이전 시점으로 돌아가기 직전에 백업합니다."
+    },
+    "SaveBackups.config.Backups.BeforeExpedition": {
+      "en": "Back up the run right before the survivor sets out on an expedition. The game saves first when it can.",
+      "zh": "幸存者出发探索之前，备份当前存档。可以存档时会先让游戏存档。",
+      "text": "생존자가 탐색을 떠나기 직전에 현재 플레이를 백업합니다. 가능하면 게임이 먼저 저장합니다."
+    },
+    "SaveBackups.config.Backups.BeforeWave": {
+      "en": "Back up the run right before a zombie wave starts, once a day. The game saves first when it can.",
+      "zh": "尸潮开始之前备份当前存档，每天一次。可以存档时会先让游戏存档。",
+      "text": "좀비 웨이브가 시작되기 직전에 하루 한 번 현재 플레이를 백업합니다. 가능하면 게임이 먼저 저장합니다."
+    },
+    "SaveBackups.config.Backups.AtEnding": {
+      "en": "Back up the run when it reaches an ending and the game saved your choice, so you can restore it and try another ending.",
+      "zh": "存档到达结局、游戏保存你的选择时备份，之后可以恢复它去尝试其他结局。",
+      "text": "엔딩에 도달하고 게임이 선택을 저장했을 때 현재 플레이를 백업합니다. 나중에 복원해서 다른 엔딩을 시도할 수 있습니다."
+    },
+    "SaveBackups.config.Backups.BeforeModUpdates": {
+      "en": "Back up your saves when the Mod Manager is about to install mod updates: the run you are playing, or every save on the title screen.",
+      "zh": "Mod Manager 安装模组更新之前备份存档：游戏中备份当前存档，在标题画面则备份所有存档。",
+      "text": "Mod Manager가 모드 업데이트를 설치하기 직전에 세이브를 백업합니다. 플레이 중이면 현재 플레이를, 타이틀 화면이면 모든 세이브를 백업합니다."
+    },
+    "SaveBackups.config.Backups.OnTimer": {
+      "en": "Also back up the run after every TimerMinutes minutes of play. The game saves first.",
+      "zh": "每游玩 TimerMinutes 分钟也备份一次当前存档。备份前会先让游戏存档。",
+      "text": "플레이 시간 TimerMinutes분마다 현재 플레이를 추가로 백업합니다. 게임이 먼저 저장합니다."
+    },
+    "SaveBackups.config.Backups.TimerMinutes": {
+      "en": "Minutes of play between timer backups, when OnTimer is on.",
+      "zh": "开启 OnTimer 时，两次定时备份之间的游玩分钟数。",
+      "text": "OnTimer가 켜져 있을 때 타이머 백업 사이의 플레이 시간(분)입니다."
+    },
+    "SaveBackups.config.Backups.TakePictures": {
+      "en": "Take a picture of the game with each backup made while you play, shown in the save manager.",
+      "zh": "游玩时每次备份都会拍一张游戏画面，在存档管理中显示。",
+      "text": "플레이 중에 만드는 백업마다 게임 스크린샷을 찍어 세이브 관리자에 표시합니다."
+    },
+    "SaveBackups.config.Backups.Verify": {
+      "en": "Read each backup back and compare it with the save before it counts as made. A copy that does not match is not kept.",
+      "zh": "每次备份后都会读回并与存档比对，一致才算完成。不一致的副本不会保留。",
+      "text": "백업을 다시 읽어 세이브와 비교한 뒤에야 완료로 칩니다. 일치하지 않는 사본은 보관하지 않습니다."
+    },
+    "SaveBackups.config.Controls.BackupKey": {
+      "en": "Key that saves the run you are playing and backs it up, like the Back up now button in the pause menu. It only works in a run, when the game can save. None, the default, leaves it unbound.",
+      "zh": "在游戏中按下此键会先保存当前存档，再备份它，与暂停菜单里的「立即备份」按钮相同。只在可以存档的时候有效。默认为 None，即不绑定按键。",
+      "text": "일시정지 메뉴의 '지금 백업' 버튼처럼, 지금 플레이를 저장하고 백업하는 키입니다. 플레이 중에 게임이 저장할 수 있을 때만 작동합니다. 기본값인 None이면 키가 지정되지 않습니다."
+    },
+    "SaveBackups.config.Interface.UiScale": {
+      "en": "How big the save manager is drawn, in percent, from 75 to 200. At 0 it follows the UI size set in Exiled's Toolkit (its UiScale). The save manager nearly fills the screen, so above about 105 it stops at the biggest size that still fits.",
+      "zh": "存档管理的显示大小（百分比），范围 75 到 200。设为 0 时跟随 Exiled's Toolkit 的界面大小设置（它的 UiScale）。存档管理几乎占满屏幕，所以超过 105 左右后只会以能完整显示的最大尺寸显示。",
+      "text": "세이브 관리자의 크기(퍼센트)로, 75부터 200까지입니다. 0이면 Exiled's Toolkit에서 설정한 UI 크기(UiScale)를 따릅니다. 세이브 관리자는 화면을 거의 채우므로, 약 105를 넘으면 화면에 들어가는 가장 큰 크기에서 멈춥니다."
+    },
+    "SaveBackups.config.Keep.Morning": {
+      "en": "How many morning backups each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个早上的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "세이브마다 아침 백업을 몇 개까지 보관할지 정합니다. 새 백업이 만들어지면 더 오래된 것은 휴지통으로 갑니다. '영구 보관'한 백업은 세지 않습니다. 0이면 모두 보관합니다."
+    },
+    "SaveBackups.config.Keep.Quit": {
+      "en": "How many backups made when you quit each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个退出时的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "세이브마다 게임을 나갈 때 만든 백업을 몇 개까지 보관할지 정합니다. 새 백업이 만들어지면 더 오래된 것은 휴지통으로 갑니다. '영구 보관'한 백업은 세지 않습니다. 0이면 모두 보관합니다."
+    },
+    "SaveBackups.config.Keep.Rebirth": {
+      "en": "How many backups made before a rebirth each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个重生前的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "세이브마다 환생 전에 만든 백업을 몇 개까지 보관할지 정합니다. 새 백업이 만들어지면 더 오래된 것은 휴지통으로 갑니다. '영구 보관'한 백업은 세지 않습니다. 0이면 모두 보관합니다."
+    },
+    "SaveBackups.config.Keep.Manual": {
+      "en": "How many backups you made yourself each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个手动备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "세이브마다 직접 만든 백업을 몇 개까지 보관할지 정합니다. 새 백업이 만들어지면 더 오래된 것은 휴지통으로 갑니다. '영구 보관'한 백업은 세지 않습니다. 0이면 모두 보관합니다."
+    },
+    "SaveBackups.config.Keep.Safety": {
+      "en": "How many backups made before a restore or a delete each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个恢复或删除前的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "세이브마다 복원이나 삭제 전에 만든 백업을 몇 개까지 보관할지 정합니다. 새 백업이 만들어지면 더 오래된 것은 휴지통으로 갑니다. '영구 보관'한 백업은 세지 않습니다. 0이면 모두 보관합니다."
+    },
+    "SaveBackups.config.Keep.Expedition": {
+      "en": "How many backups made before an expedition each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个探索前的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "세이브마다 탐색 전에 만든 백업을 몇 개까지 보관할지 정합니다. 새 백업이 만들어지면 더 오래된 것은 휴지통으로 갑니다. '영구 보관'한 백업은 세지 않습니다. 0이면 모두 보관합니다."
+    },
+    "SaveBackups.config.Keep.Wave": {
+      "en": "How many backups made before a zombie wave each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个尸潮前的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "세이브마다 좀비 웨이브 전에 만든 백업을 몇 개까지 보관할지 정합니다. 새 백업이 만들어지면 더 오래된 것은 휴지통으로 갑니다. '영구 보관'한 백업은 세지 않습니다. 0이면 모두 보관합니다."
+    },
+    "SaveBackups.config.Keep.Ending": {
+      "en": "How many backups made at an ending each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个结局时的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "세이브마다 엔딩에서 만든 백업을 몇 개까지 보관할지 정합니다. 새 백업이 만들어지면 더 오래된 것은 휴지통으로 갑니다. '영구 보관'한 백업은 세지 않습니다. 0이면 모두 보관합니다."
+    },
+    "SaveBackups.config.Keep.Timer": {
+      "en": "How many timer backups each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个定时备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "세이브마다 타이머 백업을 몇 개까지 보관할지 정합니다. 새 백업이 만들어지면 더 오래된 것은 휴지통으로 갑니다. '영구 보관'한 백업은 세지 않습니다. 0이면 모두 보관합니다."
+    },
+    "SaveBackups.config.Keep.Update": {
+      "en": "How many backups made before mod updates each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个模组更新前的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "세이브마다 모드 업데이트 전에 만든 백업을 몇 개까지 보관할지 정합니다. 새 백업이 만들어지면 더 오래된 것은 휴지통으로 갑니다. '영구 보관'한 백업은 세지 않습니다. 0이면 모두 보관합니다."
+    },
+    "SaveBackups.config.Keep.KeepAllDays": {
+      "en": "Every backup from this many of the most recent days of play is kept. Older automatic backups are thinned to one a day (see DailyDays). 0 turns thinning off.",
+      "zh": "最近这么多个游戏日的备份全部保留。更早的自动备份会精简为每天一个（见 DailyDays）。设为 0 表示不精简。",
+      "text": "최근 플레이한 날 중 이 일수만큼은 백업을 모두 보관합니다. 더 오래된 자동 백업은 하루 하나로 정리합니다(DailyDays 참고). 0이면 정리하지 않습니다."
+    },
+    "SaveBackups.config.Keep.DailyDays": {
+      "en": "After KeepAllDays, one backup a day is kept for this many more days of play. For older backups, the last one of each loop is kept when PerLoop is on. Thinned backups go to the trash.",
+      "zh": "超过 KeepAllDays 之后，再往前这么多个游戏日每天保留一个备份。更早的备份在开启 PerLoop 时每个轮回保留最后一个。被精简的备份会进入回收站。",
+      "text": "KeepAllDays가 지난 뒤, 이 일수만큼의 플레이는 하루에 백업 하나씩 보관합니다. 더 오래된 백업은 PerLoop가 켜져 있으면 루프마다 마지막 하나를 보관합니다. 정리된 백업은 휴지통으로 갑니다."
+    },
+    "SaveBackups.config.Keep.PerLoop": {
+      "en": "Past DailyDays, keep the last backup of each loop. False leaves them to the limit for each kind of backup.",
+      "zh": "超过 DailyDays 后，保留每个轮回的最后一个备份。设为 false 则交给各类备份的数量上限处理。",
+      "text": "DailyDays가 지난 뒤, 루프마다 마지막 백업을 보관합니다. false면 백업 종류별 개수 제한에 맡깁니다."
+    },
+    "SaveBackups.config.Keep.MaxTotalMB": {
+      "en": "The most space all backups and the trash together may take, in MB. Past it, the trash is emptied oldest first, then the oldest backups go, automatic ones before your own. Pinned backups and each save's newest backup are always kept. 0 means no limit.",
+      "zh": "所有备份和回收站合计最多占用的空间（MB）。超出后先从最旧的开始清空回收站，再删除最旧的备份，自动备份先于手动备份。已固定的备份和每个存档最新的备份始终保留。设为 0 表示不限制。",
+      "text": "모든 백업과 휴지통이 합쳐서 차지할 수 있는 최대 용량(MB)입니다. 넘으면 먼저 휴지통을 오래된 것부터 비우고, 그다음 오래된 백업부터 삭제합니다. 자동 백업을 직접 만든 백업보다 먼저 삭제합니다. '영구 보관'한 백업과 각 세이브의 최신 백업은 항상 보관합니다. 0이면 제한이 없습니다."
+    },
+    "SaveBackups.config.Keep.TrashDays": {
+      "en": "Days a removed backup, or a deleted save's backups, stay in the trash before they are deleted for good. 0 keeps them until you empty the trash.",
+      "zh": "被移除的备份以及已删除存档的备份在回收站中保留的天数，之后永久删除。设为 0 表示一直保留，直到手动清空回收站。",
+      "text": "삭제한 백업이나 삭제한 세이브의 백업이 영구 삭제되기 전에 휴지통에 남아 있는 일수입니다. 0이면 휴지통을 비울 때까지 보관합니다."
+    },
+    "SaveBackups.config.Screen.ReplaceLoadScreen": {
+      "en": "The title screen's Load button opens the save manager, with every save's backups. Its Default Load screen button opens the game's list. False keeps the game's list.",
+      "zh": "标题画面的「读取存档」按钮会打开存档管理，显示每个存档的备份。其中的「默认读取画面」按钮可打开游戏原本的列表。设为 false 则使用游戏原本的列表。",
+      "text": "타이틀 화면의 '불러오기' 버튼을 누르면 모든 세이브의 백업이 있는 세이브 관리자가 열립니다. 그 안의 '기본 불러오기 화면' 버튼은 게임의 목록을 엽니다. false면 게임의 목록을 그대로 씁니다."
+    },
+    "SaveBackups.config.Screen.WarnWhenBehind": {
+      "en": "Warn on the title screen when a save is older than its last backup, as when Steam Cloud put back an older copy.",
+      "zh": "当某个存档比它最近的备份更旧时（例如 Steam 云同步换回了旧存档），在标题画面提醒。",
+      "text": "Steam 클라우드가 오래된 사본을 되돌려 놓은 경우처럼, 세이브가 마지막 백업보다 오래되었으면 타이틀 화면에서 경고합니다."
+    },
+    "SaveBackups.config.Screen.ShowGameSnapshots": {
+      "en": "Show the game's day snapshots of a save in the save manager, where each can be copied out as a new save.",
+      "zh": "在存档管理中显示游戏的每日快照，每个快照都可以复制为新存档。",
+      "text": "세이브 관리자에 세이브별로 게임의 일일 스냅샷을 표시합니다. 각 스냅샷을 새 세이브로 복사할 수 있습니다."
+    },
+    "SaveBackups.config.Toasts.AutoBackupToasts": {
+      "en": "Show a message for every automatic backup as well as the ones you make yourself.",
+      "zh": "除了手动备份，每次自动备份也显示提示。",
+      "text": "직접 만든 백업뿐 아니라 자동 백업마다 알림을 표시합니다."
+    }
+  }
+}

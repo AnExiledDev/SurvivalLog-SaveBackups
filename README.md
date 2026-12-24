@@ -24,7 +24,7 @@ The game keeps one copy of each save, and Steam Cloud can quietly put back an ol
 - **Settings tab**: change every setting in the save manager, the backup key included. Changes apply at once.
 - **Log file**: every backup, restore and delete is written to `BepInEx\save-backups.log`.
 
-The save manager and messages follow the game's language, English or Simplified Chinese.
+The save manager and messages follow the game's language: English, Chinese, Korean, Japanese, Russian or French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
 
 Save Backups writes only one thing into a save: the maximum Life, Satiety, Morale and Stamina your survivor can reach, so the save manager can show them. Those numbers stay in the save if you remove the mod, and the game ignores them. You can remove the mod at any time. Your saves stay as they are, and the backups stay in their folder.
 
@@ -54,7 +54,7 @@ Steam Cloud only syncs `Saves`, so the backups stay on this PC. Copy the folder 
 
 ## Requirements
 
-- Survival Log 1.2.24510. It was built on this version, and a game update can break it until the mod is updated.
+- Survival Log 1.2.24806. It was built on this version, and a game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
 - [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.37.0 or newer. Save Backups does not load without it. It shows the mod's messages as toasts, sizes the save manager to the Toolkit's UI size, and applies settings changed on the Mod Manager's Mods screen without a restart.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.

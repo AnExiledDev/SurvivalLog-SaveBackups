@@ -1,0 +1,1841 @@
+{
+  "format": 1,
+  "language": "ru-RU",
+  "name": "Русский",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "SaveBackups.PageTexts.Lines.tabSaves": {
+      "en": "Saves",
+      "zh": "存档",
+      "text": "Сохранения"
+    },
+    "SaveBackups.PageTexts.Lines.tabBin": {
+      "en": "Trash",
+      "zh": "回收站",
+      "text": "Корзина"
+    },
+    "SaveBackups.PageTexts.Lines.tabSettings": {
+      "en": "Settings",
+      "zh": "设置",
+      "text": "Настройки"
+    },
+    "SaveBackups.PageTexts.Lines.deco": {
+      "en": "// Save Backups",
+      "zh": "// 存档备份",
+      "text": "// Save Backups"
+    },
+    "SaveBackups.PageTexts.Lines.decoPlaying": {
+      "en": "playing {0}",
+      "zh": "正在游玩 {0}",
+      "text": "идёт игра: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.close": {
+      "en": "close",
+      "zh": "关闭",
+      "text": "закрыть"
+    },
+    "SaveBackups.PageTexts.Lines.search": {
+      "en": "Search saves, survivors, notes",
+      "zh": "搜索存档、角色、备注",
+      "text": "Поиск: сохранения, выжившие, заметки"
+    },
+    "SaveBackups.PageTexts.Lines.filters.all": {
+      "en": "All",
+      "zh": "全部",
+      "text": "Все"
+    },
+    "SaveBackups.PageTexts.Lines.filters.live": {
+      "en": "In progress",
+      "zh": "进行中",
+      "text": "В процессе"
+    },
+    "SaveBackups.PageTexts.Lines.filters.end": {
+      "en": "Finished",
+      "zh": "已结束",
+      "text": "Завершённые"
+    },
+    "SaveBackups.PageTexts.Lines.filters.warn": {
+      "en": "Needs a look",
+      "zh": "需要查看",
+      "text": "Проверить"
+    },
+    "SaveBackups.PageTexts.Lines.sorts.played": {
+      "en": "Last played",
+      "zh": "最近游玩",
+      "text": "Недавние"
+    },
+    "SaveBackups.PageTexts.Lines.sorts.days": {
+      "en": "Most days",
+      "zh": "天数最多",
+      "text": "Больше дней"
+    },
+    "SaveBackups.PageTexts.Lines.sorts.survivor": {
+      "en": "Survivor",
+      "zh": "角色",
+      "text": "Выживший"
+    },
+    "SaveBackups.PageTexts.Lines.sorts.name": {
+      "en": "Name",
+      "zh": "名称",
+      "text": "Название"
+    },
+    "SaveBackups.PageTexts.Lines.grpPinned": {
+      "en": "Pinned",
+      "zh": "置顶",
+      "text": "Закреплённые"
+    },
+    "SaveBackups.PageTexts.Lines.grpSort": {
+      "en": "Sort: {0}",
+      "zh": "排序：{0}",
+      "text": "Порядок: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.newGame": {
+      "en": "+ New game",
+      "zh": "+ 新游戏",
+      "text": "+ Новая игра"
+    },
+    "SaveBackups.PageTexts.Lines.noMatch": {
+      "en": "No saves match.",
+      "zh": "没有符合条件的存档。",
+      "text": "Подходящих сохранений нет."
+    },
+    "SaveBackups.PageTexts.Lines.pip.playing": {
+      "en": "Playing",
+      "zh": "游玩中",
+      "text": "Играет"
+    },
+    "SaveBackups.PageTexts.Lines.pip.ending": {
+      "en": "Ending",
+      "zh": "结局",
+      "text": "Концовка"
+    },
+    "SaveBackups.PageTexts.Lines.pip.check": {
+      "en": "Check",
+      "zh": "待查看",
+      "text": "Проверить"
+    },
+    "SaveBackups.PageTexts.Lines.storage": {
+      "en": "Backups",
+      "zh": "备份",
+      "text": "Резервные копии"
+    },
+    "SaveBackups.PageTexts.Lines.storageOf": {
+      "en": "{0} of {1}",
+      "zh": "{0} / {1}",
+      "text": "{0} из {1}"
+    },
+    "SaveBackups.PageTexts.Lines.storageSaves": {
+      "en": "Your saves {0}",
+      "zh": "存档本身 {0}",
+      "text": "Сохранения {0}"
+    },
+    "SaveBackups.PageTexts.Lines.storageBin": {
+      "en": "Trash {0}",
+      "zh": "回收站 {0}",
+      "text": "Корзина {0}"
+    },
+    "SaveBackups.PageTexts.Lines.day": {
+      "en": "Day {0}",
+      "zh": "第 {0} 天",
+      "text": "День {0}"
+    },
+    "SaveBackups.PageTexts.Lines.dayAt": {
+      "en": "Day {0}, {1}",
+      "zh": "第 {0} 天 {1}",
+      "text": "День {0}, {1}"
+    },
+    "SaveBackups.PageTexts.Lines.loopDay": {
+      "en": "Loop {0}, day {1}",
+      "zh": "第 {0} 轮第 {1} 天",
+      "text": "Цикл {0}, день {1}"
+    },
+    "SaveBackups.PageTexts.Lines.loopDayAt": {
+      "en": "Loop {0}, day {1}, {2}",
+      "zh": "第 {0} 轮第 {1} 天 {2}",
+      "text": "Цикл {0}, день {1}, {2}"
+    },
+    "SaveBackups.PageTexts.Lines.loop": {
+      "en": "Loop {0}",
+      "zh": "第 {0} 轮",
+      "text": "Цикл {0}"
+    },
+    "SaveBackups.PageTexts.Lines.played": {
+      "en": "Played {0}",
+      "zh": "游玩 {0}",
+      "text": "Время в игре: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.lastPlayed": {
+      "en": "Last played {0}",
+      "zh": "上次游玩 {0}",
+      "text": "Последняя игра: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.game": {
+      "en": "Game {0}",
+      "zh": "游戏版本 {0}",
+      "text": "Версия игры {0}"
+    },
+    "SaveBackups.PageTexts.Lines.withBackups": {
+      "en": "{0} with backups",
+      "zh": "含备份 {0}",
+      "text": "{0} с копиями"
+    },
+    "SaveBackups.PageTexts.Lines.endless": {
+      "en": "Endless",
+      "zh": "无尽",
+      "text": "Бесконечный режим"
+    },
+    "SaveBackups.PageTexts.Lines.winter": {
+      "en": "Winter Rules",
+      "zh": "冬季规则",
+      "text": "Зимние правила"
+    },
+    "SaveBackups.PageTexts.Lines.autumn": {
+      "en": "Autumn Rules",
+      "zh": "秋季规则",
+      "text": "Осенние правила"
+    },
+    "SaveBackups.PageTexts.Lines.safe": {
+      "en": "Backed up",
+      "zh": "已备份",
+      "text": "Копия есть"
+    },
+    "SaveBackups.PageTexts.Lines.safeSub": {
+      "en": "Newest: {0} ({1})",
+      "zh": "最新：{0}（{1}）",
+      "text": "Новейшая: {0} ({1})"
+    },
+    "SaveBackups.PageTexts.Lines.noneYet": {
+      "en": "No backups yet",
+      "zh": "还没有备份",
+      "text": "Копий пока нет"
+    },
+    "SaveBackups.PageTexts.Lines.noneYetSub": {
+      "en": "The first one is made tomorrow morning",
+      "zh": "明天早上会自动备份第一次",
+      "text": "Первая появится завтра утром"
+    },
+    "SaveBackups.PageTexts.Lines.wentBack": {
+      "en": "Went back in time",
+      "zh": "存档变旧了",
+      "text": "Откатилось назад"
+    },
+    "SaveBackups.PageTexts.Lines.wentBackSub": {
+      "en": "Your newest backup is ahead of it",
+      "zh": "你的最新备份比它新",
+      "text": "Ваша новейшая копия ушла дальше"
+    },
+    "SaveBackups.PageTexts.Lines.playingNow": {
+      "en": "Playing now",
+      "zh": "正在游玩",
+      "text": "Сейчас в игре"
+    },
+    "SaveBackups.PageTexts.Lines.cont": {
+      "en": "Continue",
+      "zh": "继续",
+      "text": "Продолжить"
+    },
+    "SaveBackups.PageTexts.Lines.seeEnding": {
+      "en": "See the ending",
+      "zh": "查看结局",
+      "text": "Смотреть концовку"
+    },
+    "SaveBackups.PageTexts.Lines.backUp": {
+      "en": "Back up now",
+      "zh": "立即备份",
+      "text": "Сделать копию"
+    },
+    "SaveBackups.PageTexts.Lines.rename": {
+      "en": "Rename",
+      "zh": "改名",
+      "text": "Переименовать"
+    },
+    "SaveBackups.PageTexts.Lines.pin": {
+      "en": "Pin",
+      "zh": "置顶",
+      "text": "Закрепить"
+    },
+    "SaveBackups.PageTexts.Lines.unpin": {
+      "en": "Unpin",
+      "zh": "取消置顶",
+      "text": "Открепить"
+    },
+    "SaveBackups.PageTexts.Lines.duplicate": {
+      "en": "Duplicate",
+      "zh": "复制",
+      "text": "Дублировать"
+    },
+    "SaveBackups.PageTexts.Lines.exportBtn": {
+      "en": "Export",
+      "zh": "导出",
+      "text": "Экспорт"
+    },
+    "SaveBackups.PageTexts.Lines.openFolder": {
+      "en": "Open folder",
+      "zh": "打开文件夹",
+      "text": "Открыть папку"
+    },
+    "SaveBackups.PageTexts.Lines.del": {
+      "en": "Delete",
+      "zh": "删除",
+      "text": "Удалить"
+    },
+    "SaveBackups.PageTexts.Lines.notePh": {
+      "en": "Add a note to this save",
+      "zh": "给这个存档写个备注",
+      "text": "Добавить заметку к сохранению"
+    },
+    "SaveBackups.PageTexts.Lines.playingHint": {
+      "en": "This save is open in your game right now. You can back it up or copy it. To load, replace or delete it, quit to the title screen first.",
+      "zh": "这个存档正在游戏中运行。现在可以备份或复制它。要读取、替换或删除，请先退回标题画面。",
+      "text": "Это сохранение сейчас открыто в игре. Можно сделать его резервную копию или дублировать его. Чтобы загрузить, заменить или удалить его, сначала выйдите в главное меню."
+    },
+    "SaveBackups.PageTexts.Lines.otherHint": {
+      "en": "To load a different save, quit to the title screen first.",
+      "zh": "要读取其他存档，请先退回标题画面。",
+      "text": "Чтобы загрузить другое сохранение, сначала выйдите в главное меню."
+    },
+    "SaveBackups.PageTexts.Lines.behindTitle": {
+      "en": "This save went back in time.",
+      "zh": "这个存档变旧了。",
+      "text": "Это сохранение откатилось назад."
+    },
+    "SaveBackups.PageTexts.Lines.behindBody": {
+      "en": "It is at {0} now, but your backup from {1} is at {2}. This happens when Steam Cloud puts back an older copy, or after a crash. The newer copy is safe in your backups.",
+      "zh": "它现在在{0}，但你 {1} 的备份在{2}。Steam 云放回旧存档或者游戏崩溃时就会这样。较新的那份在备份里，很安全。",
+      "text": "Сейчас в нём «{0}», а в резервной копии от {1} уже «{2}». Так бывает, когда Steam Cloud возвращает старую версию или после сбоя игры. Более новая версия цела и лежит в резервных копиях."
+    },
+    "SaveBackups.PageTexts.Lines.lookBoth": {
+      "en": "Look at both",
+      "zh": "对比两者",
+      "text": "Сравнить обе"
+    },
+    "SaveBackups.PageTexts.Lines.dismiss": {
+      "en": "Dismiss",
+      "zh": "忽略",
+      "text": "Скрыть"
+    },
+    "SaveBackups.PageTexts.Lines.tabSnaps": {
+      "en": "Day snapshots",
+      "zh": "每日快照",
+      "text": "Снимки дней"
+    },
+    "SaveBackups.PageTexts.Lines.tabPhotos": {
+      "en": "Ending photos",
+      "zh": "结局照片",
+      "text": "Фото концовок"
+    },
+    "SaveBackups.PageTexts.Lines.bkFilter.auto": {
+      "en": "Automatic",
+      "zh": "自动",
+      "text": "Автоматические"
+    },
+    "SaveBackups.PageTexts.Lines.bkFilter.mine": {
+      "en": "Yours",
+      "zh": "手动",
+      "text": "Свои"
+    },
+    "SaveBackups.PageTexts.Lines.bkFilter.kept": {
+      "en": "Kept forever",
+      "zh": "已永久保留",
+      "text": "Хранится всегда"
+    },
+    "SaveBackups.PageTexts.Lines.snapsIntro": {
+      "en": "The game keeps these so a rebirth can go back to them. Any of them can become a save of its own.",
+      "zh": "游戏保存这些快照供重生时回到过去。每一个都可以变成一个新存档。",
+      "text": "Игра хранит эти снимки, чтобы при перерождении можно было к ним вернуться. Любой из них можно сделать отдельным сохранением."
+    },
+    "SaveBackups.PageTexts.Lines.photosIntro": {
+      "en": "The game takes these at each ending this save reached.",
+      "zh": "这个存档每到达一个结局，游戏都会拍下照片。",
+      "text": "Игра делает эти фото при каждой концовке, до которой дошло это сохранение."
+    },
+    "SaveBackups.PageTexts.Lines.nowRow": {
+      "en": "The save right now",
+      "zh": "存档现在的样子",
+      "text": "Сохранение сейчас"
+    },
+    "SaveBackups.PageTexts.Lines.newest": {
+      "en": "Newest",
+      "zh": "最新",
+      "text": "Новейшая"
+    },
+    "SaveBackups.PageTexts.Lines.older": {
+      "en": "Older game",
+      "zh": "旧版本",
+      "text": "Старая версия игры"
+    },
+    "SaveBackups.PageTexts.Lines.noKind": {
+      "en": "Nothing here yet.",
+      "zh": "这里还没有。",
+      "text": "Здесь пока ничего нет."
+    },
+    "SaveBackups.PageTexts.Lines.howTitle": {
+      "en": "How backups work",
+      "zh": "备份是怎么工作的",
+      "text": "Как работают резервные копии"
+    },
+    "SaveBackups.PageTexts.Lines.how1b": {
+      "en": "Every morning, when you quit, and before a rebirth, an expedition or a zombie wave.",
+      "zh": "每天早上、退出时，以及重生、出门探索和尸潮之前都会备份。",
+      "text": "Каждое утро, при выходе, а также перед перерождением, вылазкой и волной зомби."
+    },
+    "SaveBackups.PageTexts.Lines.how2": {
+      "en": "Out of Steam Cloud's reach",
+      "zh": "不受 Steam 云影响",
+      "text": "Вне доступа Steam Cloud"
+    },
+    "SaveBackups.PageTexts.Lines.how2b": {
+      "en": "Backups are kept in their own folder, so an older copy from Steam Cloud can never replace them.",
+      "zh": "备份放在单独的文件夹里，云端的旧存档永远不会覆盖它们。",
+      "text": "Резервные копии лежат в своей папке, поэтому старая версия из Steam Cloud никогда их не заменит."
+    },
+    "SaveBackups.PageTexts.Lines.how3": {
+      "en": "Restore any of them",
+      "zh": "随时恢复",
+      "text": "Восстановить можно любую"
+    },
+    "SaveBackups.PageTexts.Lines.how3b": {
+      "en": "Restore a backup as a new save next to this one, or over this save. Replacing the save backs it up first, so you can always go back.",
+      "zh": "可以把备份恢复为新存档，也可以直接覆盖这个存档。覆盖前会先备份当前存档，随时都能回去。",
+      "text": "Копию можно восстановить как новое сохранение рядом с этим или поверх этого. Перед заменой делается резервная копия текущего сохранения, так что всегда можно вернуться."
+    },
+    "SaveBackups.PageTexts.Lines.howKey": {
+      "en": "You can also press {0} in a run, or use Back up now in the pause menu.",
+      "zh": "游戏中也可以按 {0}，或者在暂停菜单里点「立即备份」。",
+      "text": "Ещё можно нажать {0} во время игры или выбрать «Сделать копию» в меню паузы."
+    },
+    "SaveBackups.PageTexts.Lines.howPause": {
+      "en": "You can also use Back up now in the pause menu.",
+      "zh": "游戏中也可以在暂停菜单里点「立即备份」。",
+      "text": "Ещё можно выбрать «Сделать копию» в меню паузы."
+    },
+    "SaveBackups.PageTexts.Lines.restore": {
+      "en": "Restore",
+      "zh": "恢复",
+      "text": "Восстановить"
+    },
+    "SaveBackups.PageTexts.Lines.compare": {
+      "en": "Compare with now",
+      "zh": "与现在对比",
+      "text": "Сравнить с текущим"
+    },
+    "SaveBackups.PageTexts.Lines.keep": {
+      "en": "Keep forever",
+      "zh": "永久保留",
+      "text": "Хранить всегда"
+    },
+    "SaveBackups.PageTexts.Lines.noteBtn": {
+      "en": "Note",
+      "zh": "备注",
+      "text": "Заметка"
+    },
+    "SaveBackups.PageTexts.Lines.playAsNew": {
+      "en": "Play as a new save",
+      "zh": "作为新存档游玩",
+      "text": "Играть как новое сохранение"
+    },
+    "SaveBackups.PageTexts.Lines.noPicture": {
+      "en": "No picture",
+      "zh": "没有截图",
+      "text": "Нет скриншота"
+    },
+    "SaveBackups.PageTexts.Lines.noPictureWhy": {
+      "en": "Pictures are taken only for backups made while you play.",
+      "zh": "只有游玩时做的备份才会截图。",
+      "text": "Скриншоты есть только у копий, сделанных во время игры."
+    },
+    "SaveBackups.PageTexts.Lines.thisIsNow": {
+      "en": "This is your save as it is right now.",
+      "zh": "这是存档现在的样子。",
+      "text": "Это ваше сохранение в его текущем виде."
+    },
+    "SaveBackups.PageTexts.Lines.atThis": {
+      "en": "At this backup",
+      "zh": "备份时的状态",
+      "text": "На момент копии"
+    },
+    "SaveBackups.PageTexts.Lines.atNow": {
+      "en": "Right now",
+      "zh": "现在的状态",
+      "text": "Сейчас"
+    },
+    "SaveBackups.PageTexts.Lines.atSnap": {
+      "en": "At this snapshot",
+      "zh": "快照时的状态",
+      "text": "На момент снимка"
+    },
+    "SaveBackups.PageTexts.Lines.nowVal": {
+      "en": "now {0}",
+      "zh": "现在 {0}",
+      "text": "сейчас {0}"
+    },
+    "SaveBackups.PageTexts.Lines.madeAt": {
+      "en": "Made {0}",
+      "zh": "备份于 {0}",
+      "text": "Создано: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.madeAuto": {
+      "en": "automatic",
+      "zh": "自动",
+      "text": "автоматически"
+    },
+    "SaveBackups.PageTexts.Lines.madeYou": {
+      "en": "made by you",
+      "zh": "手动",
+      "text": "вручную"
+    },
+    "SaveBackups.PageTexts.Lines.byGame": {
+      "en": "kept by the game",
+      "zh": "由游戏保存",
+      "text": "хранится игрой"
+    },
+    "SaveBackups.PageTexts.Lines.oldWarn": {
+      "en": "Made on game version {0}, and you are playing {1}. It may not load as it did.",
+      "zh": "这是游戏版本 {0} 时的备份，当前版本是 {1}，读取后可能和原来不一样。",
+      "text": "Копия сделана в версии игры {0}, а у вас сейчас {1}. После загрузки что-то может быть не так, как было."
+    },
+    "SaveBackups.PageTexts.Lines.st.life": {
+      "en": "Life",
+      "zh": "生命",
+      "text": "Жизнь"
+    },
+    "SaveBackups.PageTexts.Lines.st.satiety": {
+      "en": "Satiety",
+      "zh": "饱腹",
+      "text": "Сытость"
+    },
+    "SaveBackups.PageTexts.Lines.st.mood": {
+      "en": "Morale",
+      "zh": "心态",
+      "text": "Мораль"
+    },
+    "SaveBackups.PageTexts.Lines.st.stamina": {
+      "en": "Stamina",
+      "zh": "体力",
+      "text": "Выносливость"
+    },
+    "SaveBackups.PageTexts.Lines.st.planning": {
+      "en": "Planning Points",
+      "zh": "信念点",
+      "text": "Очки планирования"
+    },
+    "SaveBackups.PageTexts.Lines.st.survival": {
+      "en": "Survival Points",
+      "zh": "生存点",
+      "text": "Очки выживания"
+    },
+    "SaveBackups.PageTexts.Lines.st.items": {
+      "en": "Items",
+      "zh": "物品",
+      "text": "Предметы"
+    },
+    "SaveBackups.PageTexts.Lines.st.day": {
+      "en": "Current day",
+      "zh": "天数",
+      "text": "Текущий день"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.now": {
+      "en": "Now",
+      "zh": "现在",
+      "text": "Сейчас"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.morning": {
+      "en": "Morning",
+      "zh": "早上",
+      "text": "Утро"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.quit": {
+      "en": "Quit",
+      "zh": "退出",
+      "text": "Выход"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.rebirth": {
+      "en": "Before rebirth",
+      "zh": "重生前",
+      "text": "Перед перерождением"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.manual": {
+      "en": "Made by you",
+      "zh": "手动备份",
+      "text": "Сделана вручную"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.safety": {
+      "en": "Before a restore or delete",
+      "zh": "恢复或删除前",
+      "text": "Перед восстановлением или удалением"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.expedition": {
+      "en": "Before an expedition",
+      "zh": "探索前",
+      "text": "Перед вылазкой"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.wave": {
+      "en": "Before a zombie wave",
+      "zh": "尸潮前",
+      "text": "Перед волной зомби"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.imported": {
+      "en": "Imported",
+      "zh": "导入",
+      "text": "Импорт"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.timer": {
+      "en": "Timer",
+      "zh": "定时",
+      "text": "Таймер"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.update": {
+      "en": "Before mod updates",
+      "zh": "模组更新前",
+      "text": "Перед обновлением модов"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.snap": {
+      "en": "Day snapshot",
+      "zh": "每日快照",
+      "text": "Снимок дня"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.round": {
+      "en": "Start of the loop",
+      "zh": "本轮开始",
+      "text": "Начало цикла"
+    },
+    "SaveBackups.PageTexts.Lines.cancel": {
+      "en": "Cancel",
+      "zh": "取消",
+      "text": "Отмена"
+    },
+    "SaveBackups.PageTexts.Lines.closeBtn": {
+      "en": "Close",
+      "zh": "关闭",
+      "text": "Закрыть"
+    },
+    "SaveBackups.PageTexts.Lines.save": {
+      "en": "Save",
+      "zh": "保存",
+      "text": "Сохранить"
+    },
+    "SaveBackups.PageTexts.Lines.restoreTitle": {
+      "en": "Restore a backup",
+      "zh": "恢复备份",
+      "text": "Восстановить копию"
+    },
+    "SaveBackups.PageTexts.Lines.asNew": {
+      "en": "As a new save",
+      "zh": "作为新存档",
+      "text": "Как новое сохранение"
+    },
+    "SaveBackups.PageTexts.Lines.safest": {
+      "en": "Safest",
+      "zh": "最安全",
+      "text": "Самое безопасное"
+    },
+    "SaveBackups.PageTexts.Lines.asNewBody": {
+      "en": "A copy from {0} is added to your saves. {1} stays exactly as it is.",
+      "zh": "把{0}的副本加到存档列表里，「{1}」保持原样。",
+      "text": "К вашим сохранениям добавится копия: {0}. «{1}» останется без изменений."
+    },
+    "SaveBackups.PageTexts.Lines.replace": {
+      "en": "Replace this save",
+      "zh": "替换这个存档",
+      "text": "Заменить это сохранение"
+    },
+    "SaveBackups.PageTexts.Lines.replaceBody": {
+      "en": "The save goes back to {0}. The save as it is now, at {1}, is backed up first, so you can come back to it from this list.",
+      "zh": "存档回到{0}。现在的存档（{1}）会先备份，以后可以从列表里回来。",
+      "text": "Сохранение вернётся к «{0}». Для его текущего состояния («{1}») сначала делается резервная копия, так что к нему можно будет вернуться из этого списка."
+    },
+    "SaveBackups.PageTexts.Lines.replaceBlocked": {
+      "en": "Not while you are playing it. Quit to the title screen first.",
+      "zh": "正在游玩时不能替换，请先回到标题画面。",
+      "text": "Нельзя, пока вы в него играете. Сначала выйдите в главное меню."
+    },
+    "SaveBackups.PageTexts.Lines.doAsNew": {
+      "en": "Add as a new save",
+      "zh": "加为新存档",
+      "text": "Добавить как новое"
+    },
+    "SaveBackups.PageTexts.Lines.doReplace": {
+      "en": "Go back to {0}",
+      "zh": "回到{0}",
+      "text": "Вернуться к «{0}»"
+    },
+    "SaveBackups.PageTexts.Lines.then": {
+      "en": "Then",
+      "zh": "当时",
+      "text": "Тогда"
+    },
+    "SaveBackups.PageTexts.Lines.change": {
+      "en": "Change",
+      "zh": "变化",
+      "text": "Изменение"
+    },
+    "SaveBackups.PageTexts.Lines.same": {
+      "en": "same",
+      "zh": "不变",
+      "text": "без изменений"
+    },
+    "SaveBackups.PageTexts.Lines.itemsChanged": {
+      "en": "What changed in your storage since then",
+      "zh": "从那以后储物的变化",
+      "text": "Что с тех пор изменилось в хранилище"
+    },
+    "SaveBackups.PageTexts.Lines.gained": {
+      "en": "Gained since",
+      "zh": "之后多了",
+      "text": "С тех пор прибавилось"
+    },
+    "SaveBackups.PageTexts.Lines.lost": {
+      "en": "Used or lost since",
+      "zh": "之后用掉或丢了",
+      "text": "С тех пор потрачено или потеряно"
+    },
+    "SaveBackups.PageTexts.Lines.noItemChange": {
+      "en": "No change in items.",
+      "zh": "物品没有变化。",
+      "text": "Предметы не изменились."
+    },
+    "SaveBackups.PageTexts.Lines.cloudTitle": {
+      "en": "A save went back in time",
+      "zh": "存档变旧了",
+      "text": "Сохранение откатилось назад"
+    },
+    "SaveBackups.PageTexts.Lines.cloudBody": {
+      "en": "{0} is older than your newest backup of it. Steam Cloud or another PC may have put back an older copy.",
+      "zh": "「{0}」比它的最新备份还旧，可能是 Steam 云或别的电脑放回了旧存档。",
+      "text": "«{0}» старее своей новейшей резервной копии. Возможно, Steam Cloud или другой ПК вернул старую версию."
+    },
+    "SaveBackups.PageTexts.Lines.onDisk": {
+      "en": "On disk now",
+      "zh": "当前存档",
+      "text": "Сейчас на диске"
+    },
+    "SaveBackups.PageTexts.Lines.newestBackup": {
+      "en": "Your newest backup",
+      "zh": "你的最新备份",
+      "text": "Ваша новейшая копия"
+    },
+    "SaveBackups.PageTexts.Lines.written": {
+      "en": "written {0}",
+      "zh": "写入于 {0}",
+      "text": "записано: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.made": {
+      "en": "made {0}",
+      "zh": "备份于 {0}",
+      "text": "создано: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.cloudFoot": {
+      "en": "Whichever you pick, the other one stays in your backups.",
+      "zh": "无论选哪个，另一个都会留在备份里。",
+      "text": "Что бы вы ни выбрали, второй вариант останется в резервных копиях."
+    },
+    "SaveBackups.PageTexts.Lines.keepDisk": {
+      "en": "Keep {0}",
+      "zh": "保留{0}",
+      "text": "Оставить {0}"
+    },
+    "SaveBackups.PageTexts.Lines.useBackup": {
+      "en": "Use {0}",
+      "zh": "使用{0}",
+      "text": "Взять {0}"
+    },
+    "SaveBackups.PageTexts.Lines.exportBody": {
+      "en": "Export {0} as one .slsave file. Move it to another PC, keep it somewhere safe, or send it with a bug report.",
+      "zh": "把「{0}」导出为一个 .slsave 文件，可以拿到别的电脑、妥善保存，或随问题报告一起发送。",
+      "text": "Экспорт «{0}» в один файл .slsave. Его можно перенести на другой ПК, убрать в надёжное место или приложить к сообщению об ошибке."
+    },
+    "SaveBackups.PageTexts.Lines.exportSave": {
+      "en": "The save as it is now",
+      "zh": "存档现在的样子",
+      "text": "Сохранение в текущем виде"
+    },
+    "SaveBackups.PageTexts.Lines.exportAllSize": {
+      "en": "{0} instead of {1}",
+      "zh": "{0}，只导出存档为 {1}",
+      "text": "{0} вместо {1}"
+    },
+    "SaveBackups.PageTexts.Lines.exportExtras": {
+      "en": "Pictures and your notes",
+      "zh": "截图和备注",
+      "text": "Скриншоты и ваши заметки"
+    },
+    "SaveBackups.PageTexts.Lines.savedTo": {
+      "en": "Saved to",
+      "zh": "保存到",
+      "text": "Сохраняется в"
+    },
+    "SaveBackups.PageTexts.Lines.importBtn": {
+      "en": "Import",
+      "zh": "导入",
+      "text": "Импорт"
+    },
+    "SaveBackups.PageTexts.Lines.importTitle": {
+      "en": "Import a save",
+      "zh": "导入存档",
+      "text": "Импорт сохранения"
+    },
+    "SaveBackups.PageTexts.Lines.importBody": {
+      "en": "Put a {0} file, or a loose {1} file from another PC, in this folder, then pick it here.",
+      "zh": "把 {0} 文件或别的电脑上的 {1} 存档放进这个文件夹，再在这里选择。",
+      "text": "Положите в эту папку файл {0} или отдельный файл {1} с другого ПК, затем выберите его здесь."
+    },
+    "SaveBackups.PageTexts.Lines.importLoose": {
+      "en": "A loose save file",
+      "zh": "单独的存档文件",
+      "text": "Отдельный файл сохранения"
+    },
+    "SaveBackups.PageTexts.Lines.importBad": {
+      "en": "Could not be read",
+      "zh": "无法读取",
+      "text": "Не удалось прочитать"
+    },
+    "SaveBackups.PageTexts.Lines.importFoot": {
+      "en": "It is added as a new save. Nothing you have is replaced.",
+      "zh": "会作为新存档加入，不会替换已有的存档。",
+      "text": "Добавится как новое сохранение. Ничего из имеющегося не заменяется."
+    },
+    "SaveBackups.PageTexts.Lines.lookAgain": {
+      "en": "Look again",
+      "zh": "刷新",
+      "text": "Обновить"
+    },
+    "SaveBackups.PageTexts.Lines.deleteTitle": {
+      "en": "Delete this save?",
+      "zh": "删除这个存档？",
+      "text": "Удалить это сохранение?"
+    },
+    "SaveBackups.PageTexts.Lines.removeTitle": {
+      "en": "Delete this backup?",
+      "zh": "删除这个备份？",
+      "text": "Удалить эту резервную копию?"
+    },
+    "SaveBackups.PageTexts.Lines.noteTitle": {
+      "en": "Note on this backup",
+      "zh": "这个备份的备注",
+      "text": "Заметка к этой копии"
+    },
+    "SaveBackups.PageTexts.Lines.noteHint": {
+      "en": "A few words to tell it apart. Leave it empty to remove the note.",
+      "zh": "写几个字方便区分。留空就是删除备注。",
+      "text": "Пара слов, чтобы отличать её от других. Оставьте поле пустым, чтобы удалить заметку."
+    },
+    "SaveBackups.PageTexts.Lines.binSaves": {
+      "en": "Deleted saves",
+      "zh": "已删除的存档",
+      "text": "Удалённые сохранения"
+    },
+    "SaveBackups.PageTexts.Lines.binEmpty": {
+      "en": "The trash is empty.",
+      "zh": "回收站是空的。",
+      "text": "Корзина пуста."
+    },
+    "SaveBackups.PageTexts.Lines.putBack": {
+      "en": "Put back",
+      "zh": "还原",
+      "text": "Вернуть"
+    },
+    "SaveBackups.PageTexts.Lines.deleteNow": {
+      "en": "Delete now",
+      "zh": "立即删除",
+      "text": "Удалить сейчас"
+    },
+    "SaveBackups.PageTexts.Lines.emptyBin": {
+      "en": "Empty the trash ({0})",
+      "zh": "清空回收站（{0}）",
+      "text": "Очистить корзину ({0})"
+    },
+    "SaveBackups.PageTexts.Lines.emptyTitle": {
+      "en": "Empty the trash?",
+      "zh": "清空回收站？",
+      "text": "Очистить корзину?"
+    },
+    "SaveBackups.PageTexts.Lines.emptyBody": {
+      "en": "Everything in the trash is deleted for good: {0}.",
+      "zh": "回收站里的所有内容将被永久删除：{0}。",
+      "text": "Всё содержимое корзины будет удалено навсегда: {0}."
+    },
+    "SaveBackups.PageTexts.Lines.removePoint": {
+      "en": "{0} ({1}) goes to the trash.",
+      "zh": "{0}（{1}）会移到回收站。",
+      "text": "Копия «{0}» ({1}) отправится в корзину."
+    },
+    "SaveBackups.PageTexts.Lines.deleteSaveAlone": {
+      "en": "{0} goes to the trash.",
+      "zh": "「{0}」会移到回收站。",
+      "text": "«{0}» отправится в корзину."
+    },
+    "SaveBackups.PageTexts.Lines.trashKeep": {
+      "en": "Anything in the trash can be put back until you empty it.",
+      "zh": "清空回收站之前都可以还原。",
+      "text": "Из корзины можно всё вернуть, пока вы её не очистите."
+    },
+    "SaveBackups.PageTexts.Lines.sentences": {
+      "en": "{0} {1}",
+      "zh": "{0}{1}",
+      "text": "{0} {1}"
+    },
+    "SaveBackups.PageTexts.Lines.thinned": {
+      "en": "thinned out",
+      "zh": "已精简",
+      "text": "прорежена"
+    },
+    "SaveBackups.PageTexts.Lines.deletedWhy": {
+      "en": "deleted",
+      "zh": "已删除",
+      "text": "удалено"
+    },
+    "SaveBackups.PageTexts.Lines.goneRun": {
+      "en": "Putting it back brings its newest backup back into your saves.",
+      "zh": "还原后，它的最新备份会回到存档列表。",
+      "text": "Если вернуть, новейшая копия снова появится среди ваших сохранений."
+    },
+    "SaveBackups.PageTexts.Lines.setNav.0": {
+      "en": "When to back up",
+      "zh": "何时备份",
+      "text": "Когда делать копии"
+    },
+    "SaveBackups.PageTexts.Lines.setNav.1": {
+      "en": "How long to keep them",
+      "zh": "保留多久",
+      "text": "Сколько хранить"
+    },
+    "SaveBackups.PageTexts.Lines.setNav.2": {
+      "en": "Where they go",
+      "zh": "保存位置",
+      "text": "Где хранить"
+    },
+    "SaveBackups.PageTexts.Lines.setNav.3": {
+      "en": "Extras",
+      "zh": "其他",
+      "text": "Дополнительно"
+    },
+    "SaveBackups.PageTexts.Lines.setNavSub.0": {
+      "en": "{0} of 8 on",
+      "zh": "已开启 {0} / 8",
+      "text": "Включено {0} из 8"
+    },
+    "SaveBackups.PageTexts.Lines.setNavSub.2": {
+      "en": "Default folder",
+      "zh": "默认文件夹",
+      "text": "Папка по умолчанию"
+    },
+    "SaveBackups.PageTexts.Lines.setNavSub.3": {
+      "en": "Key, pictures, messages",
+      "zh": "按键、截图、提示",
+      "text": "Клавиша, скриншоты, сообщения"
+    },
+    "SaveBackups.PageTexts.Lines.setWhenEx": {
+      "en": "Each kind of backup has its own count, so lots of expedition backups never push out your morning ones. 0 keeps them all.",
+      "zh": "每种备份单独计数，探索前的备份再多也不会挤掉早上的备份。0 表示全部保留。",
+      "text": "Копии каждого вида считаются отдельно, поэтому множество копий перед вылазками никогда не вытеснит утренние. 0: хранить все."
+    },
+    "SaveBackups.PageTexts.Lines.keepN": {
+      "en": "Keep",
+      "zh": "保留",
+      "text": "Оставить"
+    },
+    "SaveBackups.PageTexts.Lines.always": {
+      "en": "Always",
+      "zh": "始终",
+      "text": "Всегда"
+    },
+    "SaveBackups.PageTexts.Lines.every": {
+      "en": "every",
+      "zh": "每",
+      "text": "каждые"
+    },
+    "SaveBackups.PageTexts.Lines.minutes": {
+      "en": "minutes",
+      "zh": "分钟",
+      "text": "мин"
+    },
+    "SaveBackups.PageTexts.Lines.trig.morning": {
+      "en": "Every morning",
+      "zh": "每天早上",
+      "text": "Каждое утро"
+    },
+    "SaveBackups.PageTexts.Lines.trig.morning.hint": {
+      "en": "When a new day starts, right after the game saves.",
+      "zh": "新的一天开始、游戏存档之后。",
+      "text": "Когда начинается новый день, сразу после сохранения игры."
+    },
+    "SaveBackups.PageTexts.Lines.trig.expedition": {
+      "en": "Before each expedition",
+      "zh": "每次探索前",
+      "text": "Перед каждой вылазкой"
+    },
+    "SaveBackups.PageTexts.Lines.trig.expedition.hint": {
+      "en": "When you leave home for a map.",
+      "zh": "离家前往地图时。",
+      "text": "Когда вы уходите из дома на карту."
+    },
+    "SaveBackups.PageTexts.Lines.trig.wave.hint": {
+      "en": "Once a day, the last save before it hits.",
+      "zh": "每天一次，尸潮来临前的最后一次存档。",
+      "text": "Раз в день, последнее сохранение перед её началом."
+    },
+    "SaveBackups.PageTexts.Lines.trig.rebirth": {
+      "en": "Before a rebirth",
+      "zh": "重生前",
+      "text": "Перед перерождением"
+    },
+    "SaveBackups.PageTexts.Lines.trig.rebirth.hint": {
+      "en": "The next loop never writes over it.",
+      "zh": "下一轮不会覆盖它。",
+      "text": "Следующий цикл никогда не запишется поверх неё."
+    },
+    "SaveBackups.PageTexts.Lines.trig.ending": {
+      "en": "At an ending",
+      "zh": "到达结局时",
+      "text": "При концовке"
+    },
+    "SaveBackups.PageTexts.Lines.trig.ending.hint": {
+      "en": "So you can go back and try another ending.",
+      "zh": "方便回去尝试其他结局。",
+      "text": "Чтобы можно было вернуться и попробовать другую концовку."
+    },
+    "SaveBackups.PageTexts.Lines.trig.quit": {
+      "en": "When you quit",
+      "zh": "退出时",
+      "text": "При выходе"
+    },
+    "SaveBackups.PageTexts.Lines.trig.quit.hint": {
+      "en": "To the title screen or out of the game.",
+      "zh": "回到标题画面或退出游戏时。",
+      "text": "В главное меню или из игры."
+    },
+    "SaveBackups.PageTexts.Lines.trig.timer": {
+      "en": "On a timer",
+      "zh": "定时备份",
+      "text": "По таймеру"
+    },
+    "SaveBackups.PageTexts.Lines.trig.timer.hint": {
+      "en": "Real minutes, counted only while you play.",
+      "zh": "现实时间，只在游玩时计时。",
+      "text": "Реальные минуты, считаются только во время игры."
+    },
+    "SaveBackups.PageTexts.Lines.trig.update.hint": {
+      "en": "When the Mod Manager installs updates.",
+      "zh": "Mod Manager 安装更新时。",
+      "text": "Когда Mod Manager устанавливает обновления."
+    },
+    "SaveBackups.PageTexts.Lines.trig.manual": {
+      "en": "Your own backups",
+      "zh": "手动备份",
+      "text": "Ваши копии"
+    },
+    "SaveBackups.PageTexts.Lines.trig.manual.hint": {
+      "en": "Back up now, here or in the pause menu.",
+      "zh": "这里或暂停菜单里的「立即备份」。",
+      "text": "Кнопка «Сделать копию» здесь или в меню паузы."
+    },
+    "SaveBackups.PageTexts.Lines.trig.safety.hint": {
+      "en": "So any step here can be undone.",
+      "zh": "这里的任何操作都能撤销。",
+      "text": "Чтобы любое действие здесь можно было отменить."
+    },
+    "SaveBackups.PageTexts.Lines.ladderEx": {
+      "en": "Old backups are thinned out automatically, so the folder doesn't fill up and you can still go far back. The days here are days in the game.",
+      "zh": "旧备份会自动精简，文件夹不会被塞满，也依然能回到很久以前。这里的天数是游戏里的天数。",
+      "text": "Старые копии прореживаются автоматически: папка не переполняется, а вернуться всё равно можно далеко назад. Дни здесь игровые."
+    },
+    "SaveBackups.PageTexts.Lines.lad1a": {
+      "en": "Keep everything from the last",
+      "zh": "保留最近",
+      "text": "Хранить всё за последние"
+    },
+    "SaveBackups.PageTexts.Lines.lad1b": {
+      "en": "days of play",
+      "zh": "天的全部备份",
+      "text": "дн. игры"
+    },
+    "SaveBackups.PageTexts.Lines.lad2a": {
+      "en": "Then one a day for",
+      "zh": "之后每天保留一个，持续",
+      "text": "Затем по одной в день ещё за"
+    },
+    "SaveBackups.PageTexts.Lines.lad2b": {
+      "en": "more days",
+      "zh": "天",
+      "text": "дн."
+    },
+    "SaveBackups.PageTexts.Lines.lad3a": {
+      "en": "Then the last one of each loop",
+      "zh": "再往前，每轮保留最后一个",
+      "text": "Затем последнюю из каждого цикла"
+    },
+    "SaveBackups.PageTexts.Lines.ladKept": {
+      "en": "Backups you keep forever are never thinned out or removed.",
+      "zh": "永久保留的备份不会被精简或删除。",
+      "text": "Копии, которые хранятся всегда, не прореживаются и не удаляются."
+    },
+    "SaveBackups.PageTexts.Lines.ladNow": {
+      "en": "Today",
+      "zh": "今天",
+      "text": "Сегодня"
+    },
+    "SaveBackups.PageTexts.Lines.ladOld": {
+      "en": "Older",
+      "zh": "更早",
+      "text": "Ранее"
+    },
+    "SaveBackups.PageTexts.Lines.maxMb": {
+      "en": "Space limit for all backups",
+      "zh": "所有备份的空间上限",
+      "text": "Лимит места для всех копий"
+    },
+    "SaveBackups.PageTexts.Lines.maxMb.hint": {
+      "en": "When it fills up, the trash is emptied first, then the oldest automatic backups are deleted. 0 means no limit.",
+      "zh": "满了以后先清空回收站，再删除最旧的自动备份。0 表示不限。",
+      "text": "Когда место кончается, сначала очищается корзина, затем удаляются самые старые автоматические копии. 0: без лимита."
+    },
+    "SaveBackups.PageTexts.Lines.binDays": {
+      "en": "The trash keeps things for",
+      "zh": "回收站保留",
+      "text": "Хранить в корзине"
+    },
+    "SaveBackups.PageTexts.Lines.binDays.hint": {
+      "en": "0 keeps them until you empty it.",
+      "zh": "0 表示保留到你手动清空。",
+      "text": "0: хранить, пока вы её не очистите."
+    },
+    "SaveBackups.PageTexts.Lines.days": {
+      "en": "days",
+      "zh": "天",
+      "text": "дн."
+    },
+    "SaveBackups.PageTexts.Lines.mb": {
+      "en": "MB",
+      "zh": "MB",
+      "text": "МБ"
+    },
+    "SaveBackups.PageTexts.Lines.folder": {
+      "en": "Backup folder",
+      "zh": "备份文件夹",
+      "text": "Папка для копий"
+    },
+    "SaveBackups.PageTexts.Lines.folder.hint": {
+      "en": "Outside the game's Saves folder, so Steam Cloud never touches it. Leave it empty for the default.",
+      "zh": "在游戏的存档文件夹之外，Steam 云不会碰它。留空就是默认位置。",
+      "text": "Вне папки Saves игры, поэтому Steam Cloud её не трогает. Оставьте поле пустым для папки по умолчанию."
+    },
+    "SaveBackups.PageTexts.Lines.second": {
+      "en": "Second copy",
+      "zh": "第二份副本",
+      "text": "Вторая копия"
+    },
+    "SaveBackups.PageTexts.Lines.second.hint": {
+      "en": "Every backup is copied here too, for example to another drive, a USB stick, OneDrive or Dropbox. Leave it empty for no second copy.",
+      "zh": "每个备份也会复制一份到这里，比如另一块硬盘、U 盘、OneDrive 或 Dropbox。留空就是不复制。",
+      "text": "Каждая резервная копия записывается и сюда: например, на другой диск, флешку, в OneDrive или Dropbox. Оставьте поле пустым, если вторая копия не нужна."
+    },
+    "SaveBackups.PageTexts.Lines.setPath": {
+      "en": "Set",
+      "zh": "设置",
+      "text": "Задать"
+    },
+    "SaveBackups.PageTexts.Lines.cloudNote": {
+      "en": "Steam Cloud only syncs the game's Saves folder, so your backups stay on this PC. Set a second copy if you want them somewhere else too.",
+      "zh": "Steam 云只同步游戏的存档文件夹，所以备份只在这台电脑上。想在别处也留一份，就设置第二份副本。",
+      "text": "Steam Cloud синхронизирует только папку Saves игры, поэтому резервные копии остаются на этом ПК. Если они нужны и в другом месте, задайте вторую копию."
+    },
+    "SaveBackups.PageTexts.Lines.keyRow": {
+      "en": "Back up now key",
+      "zh": "立即备份按键",
+      "text": "Клавиша «Сделать копию»"
+    },
+    "SaveBackups.PageTexts.Lines.keyRow.hint": {
+      "en": "Saves the run and backs it up. Click, then press a key. Backspace clears it.",
+      "zh": "保存当前这局并备份。点击后按下按键，退格键清除。",
+      "text": "Сохраняет текущую игру и делает её резервную копию. Щёлкните, затем нажмите клавишу. Backspace убирает её."
+    },
+    "SaveBackups.PageTexts.Lines.keyNone": {
+      "en": "None",
+      "zh": "无",
+      "text": "Нет"
+    },
+    "SaveBackups.PageTexts.Lines.keyPress": {
+      "en": "Press a key",
+      "zh": "请按键",
+      "text": "Нажмите клавишу"
+    },
+    "SaveBackups.PageTexts.Lines.pics": {
+      "en": "Take a picture with each backup",
+      "zh": "每次备份时截图",
+      "text": "Делать скриншот с каждой копией"
+    },
+    "SaveBackups.PageTexts.Lines.pics.hint": {
+      "en": "Only for backups made while you play.",
+      "zh": "只限游玩时做的备份。",
+      "text": "Только для копий, сделанных во время игры."
+    },
+    "SaveBackups.PageTexts.Lines.verify": {
+      "en": "Check every backup after writing it",
+      "zh": "写入后检查每个备份",
+      "text": "Проверять каждую копию после записи"
+    },
+    "SaveBackups.PageTexts.Lines.verify.hint": {
+      "en": "Each backup is read back, so a broken copy never counts as a backup.",
+      "zh": "每个备份都会回读一遍，坏掉的副本不会被当成备份。",
+      "text": "Каждая копия читается заново, поэтому повреждённая никогда не считается резервной копией."
+    },
+    "SaveBackups.PageTexts.Lines.warnBehind": {
+      "en": "Warn me when a save goes back in time",
+      "zh": "存档变旧时提醒我",
+      "text": "Предупреждать, если сохранение откатилось назад"
+    },
+    "SaveBackups.PageTexts.Lines.warnBehind.hint": {
+      "en": "For example after Steam Cloud puts back an older copy.",
+      "zh": "比如 Steam 云放回了旧存档。",
+      "text": "Например, если Steam Cloud вернул старую версию."
+    },
+    "SaveBackups.PageTexts.Lines.snapsRow": {
+      "en": "Show the game's day snapshots",
+      "zh": "显示游戏的每日快照",
+      "text": "Показывать снимки дней, сделанные игрой"
+    },
+    "SaveBackups.PageTexts.Lines.snapsRow.hint": {
+      "en": "Adds the Day snapshots tab to each save.",
+      "zh": "在每个存档里显示「每日快照」标签。",
+      "text": "Добавляет к каждому сохранению вкладку «Снимки дней»."
+    },
+    "SaveBackups.PageTexts.Lines.replaceScreen": {
+      "en": "Open the save manager from the Load button",
+      "zh": "点击「读取」时打开存档管理",
+      "text": "Открывать менеджер сохранений кнопкой «Загрузить»"
+    },
+    "SaveBackups.PageTexts.Lines.replaceScreen.hint": {
+      "en": "Off opens the default Load screen.",
+      "zh": "关闭后打开默认的读取画面。",
+      "text": "Если выключить, откроется обычный список сохранений."
+    },
+    "SaveBackups.PageTexts.Lines.toasts": {
+      "en": "Show a message for each automatic backup",
+      "zh": "每次自动备份时显示提示",
+      "text": "Показывать сообщение о каждой автоматической копии"
+    },
+    "SaveBackups.PageTexts.Lines.uiScale": {
+      "en": "Window size",
+      "zh": "窗口大小",
+      "text": "Размер окна"
+    },
+    "SaveBackups.PageTexts.Lines.uiScale.hint": {
+      "en": "From 75 to 200. At 0 it follows the UI size set in Exiled's Toolkit.",
+      "zh": "范围 75 到 200。设为 0 时跟随 Exiled's Toolkit 的界面大小。",
+      "text": "От 75 до 200. При 0 берётся размер интерфейса из Exiled's Toolkit."
+    },
+    "SaveBackups.PageTexts.Lines.percent": {
+      "en": "%",
+      "zh": "%",
+      "text": "%"
+    },
+    "SaveBackups.PageTexts.Lines.footRun": {
+      "en": "To load a save or start a new game, quit to the title screen first.",
+      "zh": "要读取存档或开始新游戏，请先退回标题画面。",
+      "text": "Чтобы загрузить сохранение или начать новую игру, сначала выйдите в главное меню."
+    },
+    "SaveBackups.PageTexts.Lines.defaultLoad": {
+      "en": "Default Load screen",
+      "zh": "默认读取画面",
+      "text": "Обычный список сохранений"
+    },
+    "SaveBackups.PageTexts.Lines.ago.now": {
+      "en": "just now",
+      "zh": "刚刚",
+      "text": "только что"
+    },
+    "SaveBackups.PageTexts.Lines.ago.min": {
+      "en": "{0} min ago",
+      "zh": "{0} 分钟前",
+      "text": "{0} мин назад"
+    },
+    "SaveBackups.PageTexts.Lines.ago.hour": {
+      "en": "{0} h ago",
+      "zh": "{0} 小时前",
+      "text": "{0} ч назад"
+    },
+    "SaveBackups.PageTexts.Lines.ago.day": {
+      "en": "yesterday",
+      "zh": "昨天",
+      "text": "вчера"
+    },
+    "SaveBackups.PageTexts.Lines.noRuns": {
+      "en": "No saves yet.",
+      "zh": "还没有存档。",
+      "text": "Сохранений пока нет."
+    },
+    "SaveBackups.PageTexts.Lines.noPictureSnap": {
+      "en": "The game keeps no picture with its snapshots.",
+      "zh": "游戏的快照没有截图。",
+      "text": "У снимков, сделанных игрой, нет скриншотов."
+    },
+    "SaveBackups.PageTexts.Lines.reading": {
+      "en": "Reading the save...",
+      "zh": "正在读取存档...",
+      "text": "Чтение сохранения..."
+    },
+    "SaveBackups.PageTexts.Lines.untilEmptied": {
+      "en": "Kept until you empty the trash",
+      "zh": "保留到你清空回收站",
+      "text": "Хранится, пока вы не очистите корзину"
+    },
+    "SaveBackups.PageTexts.Lines.binIntroKeep": {
+      "en": "Deleted saves and removed backups wait here until you empty the trash. Backups that get thinned out land here too.",
+      "zh": "删除的存档和备份会一直留在这里，直到你清空回收站。被精简掉的备份也会先放到这里。",
+      "text": "Удалённые сохранения и копии лежат здесь, пока вы не очистите корзину. Сюда же попадают прореженные копии."
+    },
+    "SaveBackups.PageTexts.Lines.openNow": {
+      "en": "Open the backup folder",
+      "zh": "打开备份文件夹",
+      "text": "Открыть папку с копиями"
+    },
+    "SaveBackups.PageTexts.Lines.footNone": {
+      "en": "No backups yet. The first ones are made the next time you play.",
+      "zh": "还没有备份。下次游玩时会自动开始备份。",
+      "text": "Резервных копий пока нет. Первые появятся, когда вы снова начнёте играть."
+    },
+    "SaveBackups.PageTexts.Lines.deleteForGood": {
+      "en": "{0} and all its backups are deleted for good.",
+      "zh": "「{0}」和它的所有备份将被永久删除。",
+      "text": "«{0}» и все его резервные копии будут удалены навсегда."
+    },
+    "SaveBackups.PageTexts.Lines.looking": {
+      "en": "Looking in the folder...",
+      "zh": "正在查看文件夹...",
+      "text": "Просмотр папки..."
+    },
+    "SaveBackups.PageTexts.Lines.importNone": {
+      "en": "Nothing in the folder yet.",
+      "zh": "文件夹里还没有文件。",
+      "text": "В папке пока ничего нет."
+    },
+    "SaveBackups.PageTexts.Lines.playTime": {
+      "en": "{0} h {1} m",
+      "zh": "{0} 小时 {1} 分",
+      "text": "{0} ч {1} мин"
+    },
+    "SaveBackups.PageTexts.Counts.saves.One": {
+      "en": "{0} save",
+      "zh": "{0} 个存档",
+      "text": "{0} сохранение"
+    },
+    "SaveBackups.PageTexts.Counts.saves.Many": {
+      "en": "{0} saves",
+      "zh": "{0} 个存档",
+      "text": "{0} сохранений",
+      "counts": {
+        "one": "{0} сохранение",
+        "few": "{0} сохранения",
+        "many": "{0} сохранений",
+        "other": "{0} сохранения"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.backups.One": {
+      "en": "{0} backup",
+      "zh": "{0} 个备份",
+      "text": "{0} копия"
+    },
+    "SaveBackups.PageTexts.Counts.backups.Many": {
+      "en": "{0} backups",
+      "zh": "{0} 个备份",
+      "text": "{0} копий",
+      "counts": {
+        "one": "{0} копия",
+        "few": "{0} копии",
+        "many": "{0} копий",
+        "other": "{0} копии"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.exportAll.Many": {
+      "en": "All {0} backups",
+      "zh": "全部 {0} 个备份",
+      "text": "Все копии: {0}",
+      "counts": {
+        "one": "Все копии: {0}",
+        "few": "Все копии: {0}",
+        "many": "Все копии: {0}",
+        "other": "Все копии: {0}"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.daysLeft.One": {
+      "en": "{0} day left",
+      "zh": "还剩 {0} 天",
+      "text": "Остался {0} день"
+    },
+    "SaveBackups.PageTexts.Counts.daysLeft.Many": {
+      "en": "{0} days left",
+      "zh": "还剩 {0} 天",
+      "text": "Осталось {0} дней",
+      "counts": {
+        "one": "Остался {0} день",
+        "few": "Осталось {0} дня",
+        "many": "Осталось {0} дней",
+        "other": "Осталось {0} дня"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.ago.days.One": {
+      "en": "{0} day ago",
+      "zh": "{0} 天前",
+      "text": "{0} день назад"
+    },
+    "SaveBackups.PageTexts.Counts.ago.days.Many": {
+      "en": "{0} days ago",
+      "zh": "{0} 天前",
+      "text": "{0} дней назад",
+      "counts": {
+        "one": "{0} день назад",
+        "few": "{0} дня назад",
+        "many": "{0} дней назад",
+        "other": "{0} дня назад"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.setNavSub.1.One": {
+      "en": "{0} day, then daily",
+      "zh": "{0} 天全留，之后每天一个",
+      "text": "{0} день, затем по одной в день"
+    },
+    "SaveBackups.PageTexts.Counts.setNavSub.1.Many": {
+      "en": "{0} days, then daily",
+      "zh": "{0} 天全留，之后每天一个",
+      "text": "{0} дней, затем по одной в день",
+      "counts": {
+        "one": "{0} день, затем по одной в день",
+        "few": "{0} дня, затем по одной в день",
+        "many": "{0} дней, затем по одной в день",
+        "other": "{0} дня, затем по одной в день"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.binIntro.One": {
+      "en": "Deleted saves and removed backups wait here for {0} day, then they are gone for good. Backups that get thinned out land here too.",
+      "zh": "删除的存档和备份会在这里保留 {0} 天，之后永久删除。被精简掉的备份也会先放到这里。",
+      "text": "Удалённые сохранения и копии лежат здесь {0} день, а потом удаляются навсегда. Сюда же попадают прореженные копии."
+    },
+    "SaveBackups.PageTexts.Counts.binIntro.Many": {
+      "en": "Deleted saves and removed backups wait here for {0} days, then they are gone for good. Backups that get thinned out land here too.",
+      "zh": "删除的存档和备份会在这里保留 {0} 天，之后永久删除。被精简掉的备份也会先放到这里。",
+      "text": "Удалённые сохранения и копии лежат здесь {0} дней, а потом удаляются навсегда. Сюда же попадают прореженные копии.",
+      "counts": {
+        "one": "Удалённые сохранения и копии лежат здесь {0} день, а потом удаляются навсегда. Сюда же попадают прореженные копии.",
+        "few": "Удалённые сохранения и копии лежат здесь {0} дня, а потом удаляются навсегда. Сюда же попадают прореженные копии.",
+        "many": "Удалённые сохранения и копии лежат здесь {0} дней, а потом удаляются навсегда. Сюда же попадают прореженные копии.",
+        "other": "Удалённые сохранения и копии лежат здесь {0} дня, а потом удаляются навсегда. Сюда же попадают прореженные копии."
+      }
+    },
+    "SaveBackups.PageTexts.Counts.deleteSave.One": {
+      "en": "{1} and its backup go to the trash.",
+      "zh": "「{1}」和它的备份会移到回收站。",
+      "text": "«{1}» и его резервная копия отправятся в корзину."
+    },
+    "SaveBackups.PageTexts.Counts.deleteSave.Many": {
+      "en": "{1} and its {0} backups go to the trash.",
+      "zh": "「{1}」和它的 {0} 个备份会移到回收站。",
+      "text": "«{1}» и {0} его резервных копий отправятся в корзину.",
+      "counts": {
+        "one": "«{1}» и {0} его резервная копия отправятся в корзину.",
+        "few": "«{1}» и {0} его резервные копии отправятся в корзину.",
+        "many": "«{1}» и {0} его резервных копий отправятся в корзину.",
+        "other": "«{1}» и {0} его резервной копии отправятся в корзину."
+      }
+    },
+    "SaveBackups.PageTexts.Counts.trashDays.One": {
+      "en": "Anything in the trash can be put back for {0} day.",
+      "zh": "{0} 天内都可以还原。",
+      "text": "Из корзины можно всё вернуть в течение {0} дня."
+    },
+    "SaveBackups.PageTexts.Counts.trashDays.Many": {
+      "en": "Anything in the trash can be put back for {0} days.",
+      "zh": "{0} 天内都可以还原。",
+      "text": "Из корзины можно всё вернуть в течение {0} дней.",
+      "counts": {
+        "one": "Из корзины можно всё вернуть в течение {0} дня.",
+        "few": "Из корзины можно всё вернуть в течение {0} дней.",
+        "many": "Из корзины можно всё вернуть в течение {0} дней.",
+        "other": "Из корзины можно всё вернуть в течение {0} дня."
+      }
+    },
+    "SaveBackups.PageTexts.Counts.footWarn.One": {
+      "en": "{0} save needs a look.",
+      "zh": "有 {0} 个存档需要查看。",
+      "text": "{0} сохранение нужно проверить."
+    },
+    "SaveBackups.PageTexts.Counts.footWarn.Many": {
+      "en": "{0} saves need a look.",
+      "zh": "有 {0} 个存档需要查看。",
+      "text": "{0} сохранений нужно проверить.",
+      "counts": {
+        "one": "{0} сохранение нужно проверить.",
+        "few": "{0} сохранения нужно проверить.",
+        "many": "{0} сохранений нужно проверить.",
+        "other": "{0} сохранения нужно проверить."
+      }
+    },
+    "SaveBackups.PageTexts.Counts.footOk.One": {
+      "en": "Your save is backed up. Newest backup: {1} ({2}).",
+      "zh": "存档已有备份。最新备份：{1}（{2}）。",
+      "text": "У вашего сохранения есть копия. Новейшая копия: {1} ({2})."
+    },
+    "SaveBackups.PageTexts.Counts.footOk.Many": {
+      "en": "All {0} saves are backed up. Newest backup: {1} ({2}).",
+      "zh": "全部 {0} 个存档都有备份。最新备份：{1}（{2}）。",
+      "text": "Копии есть у всех сохранений ({0}). Новейшая копия: {1} ({2}).",
+      "counts": {
+        "one": "Копии есть у всех сохранений ({0}). Новейшая копия: {1} ({2}).",
+        "few": "Копии есть у всех сохранений ({0}). Новейшая копия: {1} ({2}).",
+        "many": "Копии есть у всех сохранений ({0}). Новейшая копия: {1} ({2}).",
+        "other": "Копии есть у всех сохранений ({0}). Новейшая копия: {1} ({2})."
+      }
+    },
+    "SaveBackups.PageTexts.Counts.footSome.One": {
+      "en": "{0} of {1} saves is backed up. Newest backup: {2} ({3}).",
+      "zh": "{1} 个存档中有 {0} 个已备份。最新备份：{2}（{3}）。",
+      "text": "Сохранения с копиями: {0} из {1}. Новейшая копия: {2} ({3})."
+    },
+    "SaveBackups.PageTexts.Counts.footSome.Many": {
+      "en": "{0} of {1} saves are backed up. Newest backup: {2} ({3}).",
+      "zh": "{1} 个存档中有 {0} 个已备份。最新备份：{2}（{3}）。",
+      "text": "Сохранения с копиями: {0} из {1}. Новейшая копия: {2} ({3}).",
+      "counts": {
+        "one": "Сохранения с копиями: {0} из {1}. Новейшая копия: {2} ({3}).",
+        "few": "Сохранения с копиями: {0} из {1}. Новейшая копия: {2} ({3}).",
+        "many": "Сохранения с копиями: {0} из {1}. Новейшая копия: {2} ({3}).",
+        "other": "Сохранения с копиями: {0} из {1}. Новейшая копия: {2} ({3})."
+      }
+    },
+    "SaveBackups.Texts.Source": {
+      "en": "Save Backups",
+      "zh": "存档备份",
+      "text": "Save Backups"
+    },
+    "SaveBackups.Texts.BackedUp": {
+      "en": "Backed up {0}, day {1}.",
+      "zh": "已备份「{0}」，第 {1} 天。",
+      "text": "Сделана резервная копия «{0}», день {1}."
+    },
+    "SaveBackups.Texts.NotNow": {
+      "en": "The game is busy, try again in a moment.",
+      "zh": "游戏正忙，请稍后再试。",
+      "text": "Игра занята, попробуйте чуть позже."
+    },
+    "SaveBackups.Texts.NoRun": {
+      "en": "There is no run to back up.",
+      "zh": "当前没有可备份的存档。",
+      "text": "Нет текущей игры, копировать нечего."
+    },
+    "SaveBackups.Texts.Failed": {
+      "en": "Something went wrong. See BepInEx/save-backups.log for details.",
+      "zh": "出错了，详见 BepInEx/save-backups.log。",
+      "text": "Что-то пошло не так. Подробности в BepInEx/save-backups.log."
+    },
+    "SaveBackups.Texts.Restored": {
+      "en": "Restored {0} to day {1}.",
+      "zh": "已将「{0}」恢复到第 {1} 天。",
+      "text": "«{0}» восстановлено: день {1}."
+    },
+    "SaveBackups.Texts.Deleted": {
+      "en": "Deleted {0}. Its backups are kept under Deleted saves.",
+      "zh": "已删除「{0}」。它的备份保留在「已删除的存档」中。",
+      "text": "«{0}» удалено. Его резервные копии лежат в разделе «Удалённые сохранения»."
+    },
+    "SaveBackups.Texts.BroughtBack": {
+      "en": "{0} is back in your saves.",
+      "zh": "「{0}」已回到存档列表。",
+      "text": "«{0}» снова среди ваших сохранений."
+    },
+    "SaveBackups.Texts.Behind": {
+      "en": "{0} is behind its last backup (day {1}). Steam Cloud may have put back an older copy. Open Load to restore it.",
+      "zh": "「{0}」比最近的备份（第 {1} 天）更旧，可能是 Steam 云同步换回了旧存档。打开「读取存档」即可恢复。",
+      "text": "«{0}» отстаёт от своей последней резервной копии (день {1}). Возможно, Steam Cloud вернул старую версию. Нажмите «Загрузить», чтобы восстановить его."
+    },
+    "SaveBackups.Texts.CopyName": {
+      "en": "{0} (day {1} copy)",
+      "zh": "{0}（第 {1} 天副本）",
+      "text": "{0} (копия, день {1})"
+    },
+    "SaveBackups.Texts.Copied": {
+      "en": "Copied as a new save: {0}.",
+      "zh": "已复制为新存档：「{0}」。",
+      "text": "Скопировано как новое сохранение: {0}."
+    },
+    "SaveBackups.Texts.Exported": {
+      "en": "Exported to {0}",
+      "zh": "已导出到 {0}",
+      "text": "Экспортировано в {0}"
+    },
+    "SaveBackups.Texts.Imported": {
+      "en": "Imported {0} backup(s).",
+      "zh": "已导入 {0} 个备份。",
+      "text": "Импортировано копий: {0}."
+    },
+    "SaveBackups.Texts.ImportedSome": {
+      "en": "Imported {0} backup(s). {1} file(s) could not be imported, see BepInEx/save-backups.log.",
+      "zh": "已导入 {0} 个备份。有 {1} 个文件无法导入，详见 BepInEx/save-backups.log。",
+      "text": "Импортировано копий: {0}. Не удалось импортировать файлов: {1}, см. BepInEx/save-backups.log."
+    },
+    "SaveBackups.Texts.NothingToImport": {
+      "en": "Nothing to import. Put .slsave files in {0} and press Import again.",
+      "zh": "没有可导入的文件。请把 .slsave 文件放进 {0}，然后再点一次「导入」。",
+      "text": "Импортировать нечего. Положите файлы .slsave в {0} и снова нажмите «Импорт»."
+    },
+    "SaveBackups.Texts.Renamed": {
+      "en": "Renamed to {0}.",
+      "zh": "已改名为「{0}」。",
+      "text": "Новое название: {0}."
+    },
+    "SaveBackups.Texts.DuplicateName": {
+      "en": "{0} (copy)",
+      "zh": "{0}（副本）",
+      "text": "{0} (копия)"
+    },
+    "SaveBackups.Texts.PutBack": {
+      "en": "Put back in the list of {0}.",
+      "zh": "已放回「{0}」的还原点列表。",
+      "text": "Копия возвращена в список «{0}»."
+    },
+    "SaveBackups.Texts.BinDeleted": {
+      "en": "Deleted for good.",
+      "zh": "已永久删除。",
+      "text": "Удалено навсегда."
+    },
+    "SaveBackups.Texts.BinEmptied": {
+      "en": "The trash is empty. {0} backup(s) deleted for good.",
+      "zh": "回收站已清空，永久删除了 {0} 个备份。",
+      "text": "Корзина очищена. Навсегда удалено копий: {0}."
+    },
+    "SaveBackups.Texts.SettingRefused": {
+      "en": "That setting could not be changed: {0}",
+      "zh": "无法修改这项设置：{0}",
+      "text": "Не удалось изменить эту настройку: {0}"
+    },
+    "SaveBackups.Texts.SnapCopied": {
+      "en": "The game's snapshot of day {0} is now a new save: {1}.",
+      "zh": "游戏的第 {0} 天快照已成为新存档：「{1}」。",
+      "text": "Снимок игры за день {0} стал новым сохранением: {1}."
+    },
+    "SaveBackups.Texts.ImportedSave": {
+      "en": "Added {0} as a new save.",
+      "zh": "已添加为新存档：「{0}」。",
+      "text": "«{0}» добавлено как новое сохранение."
+    },
+    "SaveBackups.Texts.MirrorFailed": {
+      "en": "The second copy could not be written: {0}",
+      "zh": "无法写入第二份备份：{0}",
+      "text": "Не удалось записать вторую копию: {0}"
+    },
+    "SaveBackups.Texts.VerifyFailed": {
+      "en": "A backup did not match the save and was not kept. See BepInEx/save-backups.log.",
+      "zh": "有一个备份与存档不一致，未保留。详见 BepInEx/save-backups.log。",
+      "text": "Одна резервная копия не совпала с сохранением и не была оставлена. См. BepInEx/save-backups.log."
+    },
+    "SaveBackups.Texts.NoPicture": {
+      "en": "No picture this time: {0}",
+      "zh": "这次没有拍到画面：{0}",
+      "text": "На этот раз без скриншота: {0}"
+    },
+    "SaveBackups.Texts.InRunBlocked": {
+      "en": "Not while you are playing this save. Quit to the title screen first.",
+      "zh": "正在游玩这个存档时不能这样做。请先返回标题画面。",
+      "text": "Нельзя, пока вы играете в это сохранение. Сначала выйдите в главное меню."
+    },
+    "SaveBackups.Texts.NotANumber": {
+      "en": "Type a whole number from {0} to {1}. The setting was not changed.",
+      "zh": "请输入 {0} 到 {1} 之间的整数，设置未更改。",
+      "text": "Введите целое число от {0} до {1}. Настройка не изменена."
+    },
+    "SaveBackups.Texts.NotAFolder": {
+      "en": "Type a full folder path, like D:/Backups. The setting was not changed.",
+      "zh": "请输入完整的文件夹路径，例如 D:/Backups，设置未更改。",
+      "text": "Введите полный путь к папке, например D:/Backups. Настройка не изменена."
+    },
+    "SaveBackups.Texts.NotAKey": {
+      "en": "Pick one key, like F8. The setting was not changed.",
+      "zh": "请选择一个按键，例如 F8，设置未更改。",
+      "text": "Выберите одну клавишу, например F8. Настройка не изменена."
+    },
+    "SaveBackups.Texts.NotAValue": {
+      "en": "That value doesn't work for this setting. The setting was not changed.",
+      "zh": "这个值不适用于这项设置，设置未更改。",
+      "text": "Это значение не подходит для этой настройки. Настройка не изменена."
+    },
+    "SaveBackups.about.Name": {
+      "en": "Save Backups",
+      "zh": "存档备份",
+      "text": "Save Backups"
+    },
+    "SaveBackups.about.Description": {
+      "en": "Backs up every save automatically each morning, when you quit, before a rebirth, an expedition or a zombie wave, and at an ending. The backups are kept where Steam Cloud can't touch them, each with a picture of the game. The Load button opens a save manager with each survivor's portrait and a timeline of backups, where you can compare a backup with now, restore it as a new save or over the old one, bring things back from the trash, and export or import saves. The pause menu gets a Back up now button.",
+      "zh": "每天早上、退出时、重生前、探索前、尸潮前和到达结局时自动备份所有存档。备份放在 Steam 云同步碰不到的地方，每个都附带一张游戏画面。「读取存档」按钮会打开存档管理，显示每位角色的头像和备份时间线，可以与当前对比、恢复为新存档或覆盖原存档、从回收站找回，以及导出和导入存档。暂停菜单会多出「立即备份」按钮。",
+      "text": "Автоматически делает резервные копии всех сохранений: каждое утро, при выходе, перед перерождением, вылазкой или волной зомби и при концовке. Копии хранятся там, где Steam Cloud их не тронет, каждая со скриншотом игры. Кнопка «Загрузить» открывает менеджер сохранений с портретом каждого выжившего и лентой копий. Там можно сравнить копию с текущим сохранением, восстановить её как новое сохранение или поверх старого, вернуть удалённое из корзины, экспортировать и импортировать сохранения. В меню паузы появляется кнопка «Сделать копию»."
+    },
+    "SaveBackups.config.Backups.Folder": {
+      "en": "Folder the backups are kept in. Empty, the default, keeps them in the game's folder (LocalLow/LLS/SLGame/SaveBackups), next to Saves but out of Steam Cloud.",
+      "zh": "备份存放的文件夹。留空（默认）则放在游戏的数据文件夹（LocalLow/LLS/SLGame/SaveBackups），与 Saves 相邻，但不会被 Steam 云同步。",
+      "text": "Папка, где хранятся резервные копии. Если оставить пустой (по умолчанию), они лежат в папке игры (LocalLow/LLS/SLGame/SaveBackups), рядом с Saves, но вне Steam Cloud."
+    },
+    "SaveBackups.config.Backups.SecondFolder": {
+      "en": "A second folder that gets a copy of every backup, such as another drive or a synced folder. Empty, the default, keeps one copy.",
+      "zh": "第二个文件夹，每个备份都会再复制一份到这里，例如另一块硬盘或同步文件夹。留空（默认）则只保留一份。",
+      "text": "Вторая папка, куда записывается ещё один экземпляр каждой резервной копии, например на другом диске или в синхронизируемой папке. Если оставить пустой (по умолчанию), хранится один экземпляр."
+    },
+    "SaveBackups.config.Backups.OnMorning": {
+      "en": "Back up the run each morning, right after the game saves.",
+      "zh": "每天早上游戏自动存档后，备份当前存档。",
+      "text": "Делать резервную копию текущей игры каждое утро, сразу после сохранения игры."
+    },
+    "SaveBackups.config.Backups.OnQuit": {
+      "en": "Back up the run when you quit to the title screen or close the game.",
+      "zh": "返回标题画面或关闭游戏时，备份当前存档。",
+      "text": "Делать резервную копию текущей игры при выходе в главное меню или закрытии игры."
+    },
+    "SaveBackups.config.Backups.BeforeRebirth": {
+      "en": "Back up the run right before a rebirth rolls it back.",
+      "zh": "在重生让存档回退之前，备份当前存档。",
+      "text": "Делать резервную копию текущей игры прямо перед тем, как перерождение откатит её назад."
+    },
+    "SaveBackups.config.Backups.BeforeExpedition": {
+      "en": "Back up the run right before the survivor sets out on an expedition. The game saves first when it can.",
+      "zh": "幸存者出发探索之前，备份当前存档。可以存档时会先让游戏存档。",
+      "text": "Делать резервную копию текущей игры прямо перед тем, как выживший отправится на вылазку. Если можно, игра сначала сохраняется."
+    },
+    "SaveBackups.config.Backups.BeforeWave": {
+      "en": "Back up the run right before a zombie wave starts, once a day. The game saves first when it can.",
+      "zh": "尸潮开始之前备份当前存档，每天一次。可以存档时会先让游戏存档。",
+      "text": "Делать резервную копию текущей игры прямо перед началом волны зомби, раз в день. Если можно, игра сначала сохраняется."
+    },
+    "SaveBackups.config.Backups.AtEnding": {
+      "en": "Back up the run when it reaches an ending and the game saved your choice, so you can restore it and try another ending.",
+      "zh": "存档到达结局、游戏保存你的选择时备份，之后可以恢复它去尝试其他结局。",
+      "text": "Делать резервную копию текущей игры, когда она дошла до концовки и игра сохранила ваш выбор. Копию можно восстановить и попробовать другую концовку."
+    },
+    "SaveBackups.config.Backups.BeforeModUpdates": {
+      "en": "Back up your saves when the Mod Manager is about to install mod updates: the run you are playing, or every save on the title screen.",
+      "zh": "Mod Manager 安装模组更新之前备份存档：游戏中备份当前存档，在标题画面则备份所有存档。",
+      "text": "Делать резервные копии сохранений, когда Mod Manager собирается установить обновления модов: во время игры копируется текущая игра, в главном меню все сохранения."
+    },
+    "SaveBackups.config.Backups.OnTimer": {
+      "en": "Also back up the run after every TimerMinutes minutes of play. The game saves first.",
+      "zh": "每游玩 TimerMinutes 分钟也备份一次当前存档。备份前会先让游戏存档。",
+      "text": "Делать резервную копию текущей игры ещё и через каждые TimerMinutes минут игры. Сначала игра сохраняется."
+    },
+    "SaveBackups.config.Backups.TimerMinutes": {
+      "en": "Minutes of play between timer backups, when OnTimer is on.",
+      "zh": "开启 OnTimer 时，两次定时备份之间的游玩分钟数。",
+      "text": "Сколько минут игры проходит между копиями по таймеру, когда включён OnTimer."
+    },
+    "SaveBackups.config.Backups.TakePictures": {
+      "en": "Take a picture of the game with each backup made while you play, shown in the save manager.",
+      "zh": "游玩时每次备份都会拍一张游戏画面，在存档管理中显示。",
+      "text": "Делать скриншот игры с каждой копией, созданной во время игры. Он виден в менеджере сохранений."
+    },
+    "SaveBackups.config.Backups.Verify": {
+      "en": "Read each backup back and compare it with the save before it counts as made. A copy that does not match is not kept.",
+      "zh": "每次备份后都会读回并与存档比对，一致才算完成。不一致的副本不会保留。",
+      "text": "Прочитать каждую копию заново и сравнить с сохранением, прежде чем считать её готовой. Копия, которая не совпала, не остаётся."
+    },
+    "SaveBackups.config.Controls.BackupKey": {
+      "en": "Key that saves the run you are playing and backs it up, like the Back up now button in the pause menu. It only works in a run, when the game can save. None, the default, leaves it unbound.",
+      "zh": "在游戏中按下此键会先保存当前存档，再备份它，与暂停菜单里的「立即备份」按钮相同。只在可以存档的时候有效。默认为 None，即不绑定按键。",
+      "text": "Клавиша, которая сохраняет текущую игру и делает её резервную копию, как кнопка «Сделать копию» в меню паузы. Работает только во время игры, когда игра может сохраниться. None (по умолчанию): клавиша не назначена."
+    },
+    "SaveBackups.config.Interface.UiScale": {
+      "en": "How big the save manager is drawn, in percent, from 75 to 200. At 0 it follows the UI size set in Exiled's Toolkit (its UiScale). The save manager nearly fills the screen, so above about 105 it stops at the biggest size that still fits.",
+      "zh": "存档管理的显示大小（百分比），范围 75 到 200。设为 0 时跟随 Exiled's Toolkit 的界面大小设置（它的 UiScale）。存档管理几乎占满屏幕，所以超过 105 左右后只会以能完整显示的最大尺寸显示。",
+      "text": "Размер менеджера сохранений в процентах, от 75 до 200. При 0 берётся размер интерфейса из Exiled's Toolkit (его настройка UiScale). Менеджер занимает почти весь экран, поэтому примерно после 105 он остаётся самого большого размера, который ещё помещается."
+    },
+    "SaveBackups.config.Keep.Morning": {
+      "en": "How many morning backups each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个早上的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Сколько утренних резервных копий хранится у каждого сохранения. Когда создаётся новая, более старые отправляются в корзину. Копии с отметкой «Хранится всегда» не считаются. 0: хранить все."
+    },
+    "SaveBackups.config.Keep.Quit": {
+      "en": "How many backups made when you quit each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个退出时的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Сколько резервных копий, сделанных при выходе, хранится у каждого сохранения. Когда создаётся новая, более старые отправляются в корзину. Копии с отметкой «Хранится всегда» не считаются. 0: хранить все."
+    },
+    "SaveBackups.config.Keep.Rebirth": {
+      "en": "How many backups made before a rebirth each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个重生前的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Сколько резервных копий, сделанных перед перерождением, хранится у каждого сохранения. Когда создаётся новая, более старые отправляются в корзину. Копии с отметкой «Хранится всегда» не считаются. 0: хранить все."
+    },
+    "SaveBackups.config.Keep.Manual": {
+      "en": "How many backups you made yourself each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个手动备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Сколько резервных копий, сделанных вами, хранится у каждого сохранения. Когда создаётся новая, более старые отправляются в корзину. Копии с отметкой «Хранится всегда» не считаются. 0: хранить все."
+    },
+    "SaveBackups.config.Keep.Safety": {
+      "en": "How many backups made before a restore or a delete each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个恢复或删除前的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Сколько резервных копий, сделанных перед восстановлением или удалением, хранится у каждого сохранения. Когда создаётся новая, более старые отправляются в корзину. Копии с отметкой «Хранится всегда» не считаются. 0: хранить все."
+    },
+    "SaveBackups.config.Keep.Expedition": {
+      "en": "How many backups made before an expedition each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个探索前的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Сколько резервных копий, сделанных перед вылазкой, хранится у каждого сохранения. Когда создаётся новая, более старые отправляются в корзину. Копии с отметкой «Хранится всегда» не считаются. 0: хранить все."
+    },
+    "SaveBackups.config.Keep.Wave": {
+      "en": "How many backups made before a zombie wave each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个尸潮前的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Сколько резервных копий, сделанных перед волной зомби, хранится у каждого сохранения. Когда создаётся новая, более старые отправляются в корзину. Копии с отметкой «Хранится всегда» не считаются. 0: хранить все."
+    },
+    "SaveBackups.config.Keep.Ending": {
+      "en": "How many backups made at an ending each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个结局时的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Сколько резервных копий, сделанных при концовке, хранится у каждого сохранения. Когда создаётся новая, более старые отправляются в корзину. Копии с отметкой «Хранится всегда» не считаются. 0: хранить все."
+    },
+    "SaveBackups.config.Keep.Timer": {
+      "en": "How many timer backups each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个定时备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Сколько резервных копий по таймеру хранится у каждого сохранения. Когда создаётся новая, более старые отправляются в корзину. Копии с отметкой «Хранится всегда» не считаются. 0: хранить все."
+    },
+    "SaveBackups.config.Keep.Update": {
+      "en": "How many backups made before mod updates each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个模组更新前的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Сколько резервных копий, сделанных перед обновлением модов, хранится у каждого сохранения. Когда создаётся новая, более старые отправляются в корзину. Копии с отметкой «Хранится всегда» не считаются. 0: хранить все."
+    },
+    "SaveBackups.config.Keep.KeepAllDays": {
+      "en": "Every backup from this many of the most recent days of play is kept. Older automatic backups are thinned to one a day (see DailyDays). 0 turns thinning off.",
+      "zh": "最近这么多个游戏日的备份全部保留。更早的自动备份会精简为每天一个（见 DailyDays）。设为 0 表示不精简。",
+      "text": "За столько последних дней игры хранятся все резервные копии. Более старые автоматические копии прореживаются до одной в день (см. DailyDays). 0: не прореживать."
+    },
+    "SaveBackups.config.Keep.DailyDays": {
+      "en": "After KeepAllDays, one backup a day is kept for this many more days of play. For older backups, the last one of each loop is kept when PerLoop is on. Thinned backups go to the trash.",
+      "zh": "超过 KeepAllDays 之后，再往前这么多个游戏日每天保留一个备份。更早的备份在开启 PerLoop 时每个轮回保留最后一个。被精简的备份会进入回收站。",
+      "text": "После KeepAllDays ещё за столько дней игры хранится по одной копии в день. Из более старых остаётся последняя копия каждого цикла, если включён PerLoop. Прореженные копии отправляются в корзину."
+    },
+    "SaveBackups.config.Keep.PerLoop": {
+      "en": "Past DailyDays, keep the last backup of each loop. False leaves them to the limit for each kind of backup.",
+      "zh": "超过 DailyDays 后，保留每个轮回的最后一个备份。设为 false 则交给各类备份的数量上限处理。",
+      "text": "За пределами DailyDays хранить последнюю копию каждого цикла. При false действуют только лимиты для каждого вида копий."
+    },
+    "SaveBackups.config.Keep.MaxTotalMB": {
+      "en": "The most space all backups and the trash together may take, in MB. Past it, the trash is emptied oldest first, then the oldest backups go, automatic ones before your own. Pinned backups and each save's newest backup are always kept. 0 means no limit.",
+      "zh": "所有备份和回收站合计最多占用的空间（MB）。超出后先从最旧的开始清空回收站，再删除最旧的备份，自动备份先于手动备份。已固定的备份和每个存档最新的备份始终保留。设为 0 表示不限制。",
+      "text": "Сколько места в МБ могут занимать все резервные копии вместе с корзиной. При превышении сначала очищается корзина, начиная с самого старого, затем удаляются самые старые копии: автоматические раньше ваших. Копии с отметкой «Хранится всегда» и новейшая копия каждого сохранения остаются всегда. 0: без лимита."
+    },
+    "SaveBackups.config.Keep.TrashDays": {
+      "en": "Days a removed backup, or a deleted save's backups, stay in the trash before they are deleted for good. 0 keeps them until you empty the trash.",
+      "zh": "被移除的备份以及已删除存档的备份在回收站中保留的天数，之后永久删除。设为 0 表示一直保留，直到手动清空回收站。",
+      "text": "Сколько дней удалённая копия или копии удалённого сохранения лежат в корзине, прежде чем удалиться навсегда. 0: хранить, пока вы не очистите корзину."
+    },
+    "SaveBackups.config.Screen.ReplaceLoadScreen": {
+      "en": "The title screen's Load button opens the save manager, with every save's backups. Its Default Load screen button opens the game's list. False keeps the game's list.",
+      "zh": "标题画面的「读取存档」按钮会打开存档管理，显示每个存档的备份。其中的「默认读取画面」按钮可打开游戏原本的列表。设为 false 则使用游戏原本的列表。",
+      "text": "Кнопка «Загрузить» в главном меню открывает менеджер сохранений с резервными копиями каждого сохранения. Кнопка «Обычный список сохранений» в нём открывает список самой игры. При false остаётся список игры."
+    },
+    "SaveBackups.config.Screen.WarnWhenBehind": {
+      "en": "Warn on the title screen when a save is older than its last backup, as when Steam Cloud put back an older copy.",
+      "zh": "当某个存档比它最近的备份更旧时（例如 Steam 云同步换回了旧存档），在标题画面提醒。",
+      "text": "Предупреждать в главном меню, если сохранение старее своей последней резервной копии, например когда Steam Cloud вернул старую версию."
+    },
+    "SaveBackups.config.Screen.ShowGameSnapshots": {
+      "en": "Show the game's day snapshots of a save in the save manager, where each can be copied out as a new save.",
+      "zh": "在存档管理中显示游戏的每日快照，每个快照都可以复制为新存档。",
+      "text": "Показывать в менеджере сохранений снимки дней, сделанные игрой. Любой из них можно скопировать как новое сохранение."
+    },
+    "SaveBackups.config.Toasts.AutoBackupToasts": {
+      "en": "Show a message for every automatic backup as well as the ones you make yourself.",
+      "zh": "除了手动备份，每次自动备份也显示提示。",
+      "text": "Показывать сообщение о каждой автоматической копии, а не только о сделанных вами."
+    }
+  }
+}

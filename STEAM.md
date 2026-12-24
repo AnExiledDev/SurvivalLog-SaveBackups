@@ -5,7 +5,7 @@ Required items: Exiled's Toolkit (3857695440) and Mod Manager (3857707463).
 Description (Steam BBCode):
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857711972][img]https://sldb.core-directive.com/media/steam/needs-bepinex.png?v=2[/img][/url]
 [img]https://sldb.core-directive.com/media/steam/save/2-changes-stay.png?v=2[/img]
-[img]https://sldb.core-directive.com/media/steam/languages.png?v=1[/img]
+[img]https://sldb.core-directive.com/media/steam/languages-6.png?v=1[/img]
 [url=https://sldb.core-directive.com/mods/save-backups/]This mod's page and the install guide in your language / 中文模组页面和安装教程 / 한국어 설치 가이드 / 日本語の導入ガイド / Как установить (на русском) / Guide d'installation en français[/url]
 
 [h2]Before you subscribe[/h2]
@@ -15,7 +15,7 @@ Description (Steam BBCode):
 [*]It writes outside the game folder: backups go next to your saves. See What it touches below.[/*]
 [*]BepInEx mods can do anything on your PC, and nobody checks them. Only install mods from authors you trust.[/*]
 [*]Subscribing doesn't put it in the game, and unsubscribing doesn't take it out. The guide shows how.[/*]
-[*]Made for Survival Log 1.2.24510. A game update can break it until the mod is updated.[/*]
+[*]Made for Survival Log 1.2.24806. A game update can break it until the mod is updated.[/*]
 [/list]
 
 The game keeps one copy of each save, and Steam Cloud can quietly put back an older one. Save Backups copies your save at the moments that matter, into a folder Steam Cloud never touches, with a picture of where you were. The title screen's Load button opens a save manager where you can see every backup on a timeline and put any of them back.
@@ -28,6 +28,7 @@ The game keeps one copy of each save, and Steam Cloud can quietly put back an ol
 [*][b]Steam Cloud check:[/b] if a save is suddenly behind its own last backup, you see both and keep either.[/*]
 [*][b]Trash, export and import:[/b] removed backups wait 30 days. Share a backup as a .slsave file.[/*]
 [*][b]Thinning and a size limit,[/b] 2 GB by default. Pinned backups are always kept.[/*]
+[*][b]Six languages:[/b] English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in Exiled's Toolkit's Language setting.[/*]
 [/list]
 
 [h2]What it touches[/h2]
@@ -52,7 +53,7 @@ For bugs, send BepInEx\LogOutput.log and BepInEx\save-backups.log.
 [*]它会在游戏目录以外写入文件：备份放在存档旁边。详见下方「会用到什么」。[/*]
 [*]BepInEx 模组能在你的电脑上做任何事，且无人审核。只安装你信任的作者的模组。[/*]
 [*]订阅不会把它装进游戏，取消订阅也不会移除它。教程里有做法。[/*]
-[*]适用于 Survival Log 1.2.24510。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]适用于 Survival Log 1.2.24806。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [/list]
 
 游戏每个存档只保留一份，Steam 云还可能悄悄换回旧的存档。Save Backups 在关键时刻复制你的存档，放进 Steam 云不会碰的文件夹，并拍下当时的画面。标题画面的「读取」按钮会打开存档管理，可以在时间线上查看每个备份，并恢复任意一个。
@@ -65,6 +66,7 @@ For bugs, send BepInEx\LogOutput.log and BepInEx\save-backups.log.
 [*][b]Steam 云检查：[/b]如果存档突然比自己最近的备份还旧，会把两个都显示出来，保留哪个由你决定。[/*]
 [*][b]回收站、导出与导入：[/b]移除的备份保留 30 天。可以把备份导出为 .slsave 文件分享。[/*]
 [*][b]精简与空间上限，[/b]默认 2 GB。固定的备份始终保留。[/*]
+[*][b]六种语言：[/b]英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译，需要 Exiled's Toolkit 0.47.0 或更高版本。游戏没有法语翻译包，想用法语请在 Exiled's Toolkit 的「Language」设置中选择。[/*]
 [/list]
 
 [h2]会用到什么[/h2]
