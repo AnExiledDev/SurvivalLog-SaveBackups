@@ -101,7 +101,7 @@
       "text": "条件に合うセーブデータがありません。"
     },
     "SaveBackups.PageTexts.Lines.pip.playing": {
-      "en": "Playing",
+      "en": "In play",
       "zh": "游玩中",
       "text": "プレイ中"
     },
@@ -666,9 +666,9 @@
       "text": "当時"
     },
     "SaveBackups.PageTexts.Lines.change": {
-      "en": "Change",
+      "en": "Difference",
       "zh": "变化",
-      "text": "変更"
+      "text": "差分"
     },
     "SaveBackups.PageTexts.Lines.same": {
       "en": "same",

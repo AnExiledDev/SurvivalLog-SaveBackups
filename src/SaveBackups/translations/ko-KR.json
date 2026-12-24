@@ -101,7 +101,7 @@
       "text": "조건에 맞는 세이브가 없습니다."
     },
     "SaveBackups.PageTexts.Lines.pip.playing": {
-      "en": "Playing",
+      "en": "In play",
       "zh": "游玩中",
       "text": "플레이 중"
     },
@@ -666,9 +666,9 @@
       "text": "당시"
     },
     "SaveBackups.PageTexts.Lines.change": {
-      "en": "Change",
+      "en": "Difference",
       "zh": "变化",
-      "text": "변경"
+      "text": "차이"
     },
     "SaveBackups.PageTexts.Lines.same": {
       "en": "same",

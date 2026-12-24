@@ -101,7 +101,7 @@
       "text": "Aucune sauvegarde ne correspond."
     },
     "SaveBackups.PageTexts.Lines.pip.playing": {
-      "en": "Playing",
+      "en": "In play",
       "zh": "游玩中",
       "text": "En cours"
     },
@@ -666,9 +666,9 @@
       "text": "Avant"
     },
     "SaveBackups.PageTexts.Lines.change": {
-      "en": "Change",
+      "en": "Difference",
       "zh": "变化",
-      "text": "Changement"
+      "text": "Différence"
     },
     "SaveBackups.PageTexts.Lines.same": {
       "en": "same",

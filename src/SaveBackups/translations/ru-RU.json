@@ -101,9 +101,9 @@
       "text": "Подходящих сохранений нет."
     },
     "SaveBackups.PageTexts.Lines.pip.playing": {
-      "en": "Playing",
+      "en": "In play",
       "zh": "游玩中",
-      "text": "Играет"
+      "text": "В игре"
     },
     "SaveBackups.PageTexts.Lines.pip.ending": {
       "en": "Ending",
@@ -666,9 +666,9 @@
       "text": "Тогда"
     },
     "SaveBackups.PageTexts.Lines.change": {
-      "en": "Change",
+      "en": "Difference",
       "zh": "变化",
-      "text": "Изменение"
+      "text": "Разница"
     },
     "SaveBackups.PageTexts.Lines.same": {
       "en": "same",
