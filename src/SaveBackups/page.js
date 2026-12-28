@@ -146,6 +146,7 @@
     '.slsb-box p{margin:0 0 10px;color:#d9cfc0;font-size:14px;line-height:1.45;overflow-wrap:anywhere}.slsb-box p b{color:#fff}',
     '.slsb-end{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px;flex:none;padding:10px 14px;border-top:1px solid #ffffff1c}',
     '.slsb-end .ex-soft{flex:1 1 200px}',
+    '.slsb-root .slsb-del{color:#ff8a78}',
     '.slsb-vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px}',
     '.slsb-vs .slsb-pic{height:190px;margin-bottom:8px}.slsb-vs .slsb-words em{color:#ffc933;font-size:12px;font-style:normal;font-weight:700}',
     '.slsb-opt{display:flex;gap:10px;margin-bottom:8px}.slsb-opt>i{width:18px;height:18px;flex:none;margin-top:1px;border:2px solid #a9a196;border-radius:50%}.slsb-opt.on>i{border:5px solid #ffc933}.slsb-opt.off{opacity:.5;cursor:default}',
@@ -1760,7 +1761,7 @@
       case 'cloud': return run && run.behind && backupById(run, run.behind.id) ? cloudDialog(run) : null;
       case 'export': return run ? exportDialog(run) : null;
       case 'import': return importDialog();
-      case 'confirm': return frame(modal.title, [putParts(h('p'), modal.body)], [cancelBtn(), button('ex-btn danger', modal.label, 'confirm')]);
+      case 'confirm': return frame(modal.title, [putParts(h('p'), modal.body)], [cancelBtn(), button('ex-go alt slsb-del', modal.label, 'confirm')]);
       case 'text': return textDialog(modal);
       default: return null;
     }
