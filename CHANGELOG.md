@@ -10,7 +10,7 @@
 - The game's day snapshots take less room.
 - Long lists of saves, backups and trash load more as you scroll.
 - Needs Exiled's Toolkit 0.51.0 or later.
-- Made for Survival Log 1.2.25264.
+- Made for Survival Log 1.3.25706.
 
 ## 0.5.11
 

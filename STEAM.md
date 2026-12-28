@@ -15,7 +15,7 @@ Description (Steam BBCode):
 [*]It writes outside the game folder: backups go next to your saves. See What it touches below.[/*]
 [*]BepInEx mods can do anything on your PC, and nobody checks them. Only install mods from authors you trust.[/*]
 [*]Subscribing doesn't put it in the game, and unsubscribing doesn't take it out. The guide shows how.[/*]
-[*]Made for Survival Log 1.2.25264. A game update can break it until the mod is updated.[/*]
+[*]Made for Survival Log 1.3.25706. A game update can break it until the mod is updated.[/*]
 [/list]
 
 The game keeps one copy of each save, and Steam Cloud can quietly put back an older one. Save Backups copies your save at the moments that matter, into a folder Steam Cloud never touches, with a picture of where you were. The title screen's Load button opens a save manager where you can see every backup on a timeline and put any of them back.
@@ -53,7 +53,7 @@ For bugs, send BepInEx\LogOutput.log and BepInEx\save-backups.log.
 [*]它会在游戏目录以外写入文件：备份放在存档旁边。详见下方「会用到什么」。[/*]
 [*]BepInEx 模组能在你的电脑上做任何事，且无人审核。只安装你信任的作者的模组。[/*]
 [*]订阅不会把它装进游戏，取消订阅也不会移除它。教程里有做法。[/*]
-[*]适用于 Survival Log 1.2.25264。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
+[*]适用于 Survival Log 1.3.25706。游戏更新后模组可能暂时失效，直到模组更新为止。[/*]
 [/list]
 
 游戏每个存档只保留一份，Steam 云还可能悄悄换回旧的存档。Save Backups 在关键时刻复制你的存档，放进 Steam 云不会碰的文件夹，并拍下当时的画面。标题画面的「读取」按钮会打开存档管理，可以在时间线上查看每个备份，并恢复任意一个。
