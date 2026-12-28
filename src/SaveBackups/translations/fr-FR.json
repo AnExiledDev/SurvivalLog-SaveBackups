@@ -20,21 +20,6 @@
       "zh": "设置",
       "text": "Paramètres"
     },
-    "SaveBackups.PageTexts.Lines.deco": {
-      "en": "// Save Backups",
-      "zh": "// 存档备份",
-      "text": "// Save Backups"
-    },
-    "SaveBackups.PageTexts.Lines.decoPlaying": {
-      "en": "playing {0}",
-      "zh": "正在游玩 {0}",
-      "text": "en jeu : {0}"
-    },
-    "SaveBackups.PageTexts.Lines.close": {
-      "en": "close",
-      "zh": "关闭",
-      "text": "fermer"
-    },
     "SaveBackups.PageTexts.Lines.search": {
       "en": "Search saves, survivors, notes",
       "zh": "搜索存档、角色、备注",
@@ -1314,6 +1299,31 @@
       "en": "{0} h {1} m",
       "zh": "{0} 小时 {1} 分",
       "text": "{0} h {1} min"
+    },
+    "SaveBackups.PageTexts.Lines.decoPlaying": {
+      "en": "Playing {0}",
+      "zh": "正在游玩 {0}",
+      "text": "En jeu : {0}"
+    },
+    "SaveBackups.PageTexts.Lines.autoOff": {
+      "en": "Every automatic backup is turned off, so this save is only backed up when you do it yourself.",
+      "zh": "所有自动备份都已关闭，只有你手动备份时才会备份此存档。",
+      "text": "Toutes les copies automatiques sont désactivées : cette sauvegarde n'est copiée que lorsque vous le faites vous-même."
+    },
+    "SaveBackups.PageTexts.Lines.allItems": {
+      "en": "Show all {0}",
+      "zh": "显示全部 {0} 项",
+      "text": "Tout afficher ({0})"
+    },
+    "SaveBackups.PageTexts.Lines.searchBin": {
+      "en": "Search the trash",
+      "zh": "搜索回收站",
+      "text": "Chercher dans la corbeille"
+    },
+    "SaveBackups.PageTexts.Lines.noBin": {
+      "en": "Nothing matches.",
+      "zh": "没有匹配项。",
+      "text": "Aucun résultat."
     },
     "SaveBackups.PageTexts.Counts.saves.One": {
       "en": "{0} save",

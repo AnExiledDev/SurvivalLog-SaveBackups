@@ -69,15 +69,15 @@ public class PageTextsTests
         });
     }
 
-    // t('name'), word('name'), lab('name'), hintOf('name'), htmlLine('name'), tf('group', 'key') and the names the
+    // t('name'), word('name'), lab('name'), hintOf('name'), tf('group', 'key') and the names the
     // settings rows hand to lab.
     private static IEnumerable<string> LineNamesCalled() =>
-        Matches(@"\b(?:t|word|lab|hintOf|htmlLine)\('([^']+)'\s*[,)]")
+        Matches(@"\b(?:t|word|lab|hintOf)\('([^']+)'\s*[,)]")
             .Concat(Regex.Matches(Page, @"\btf\('(\w+)', '(\w+)'\)").Select(m => m.Groups[1].Value + "." + m.Groups[2].Value))
-            .Concat(Matches(@"\bpathRow\('[\w.]+', '(\w+)'"))
+            .Concat(Matches(@"\bpathRow\(marks, '[\w.]+', '(\w+)'"))
             .Concat(Matches(@"\['[A-Z]\w*\.\w+', '(\w+)'\]"));
 
-    private static IEnumerable<string> CountNamesCalled() => Matches(@"\b(?:counted|countHtml)\('([^']+)'\s*[,)]");
+    private static IEnumerable<string> CountNamesCalled() => Matches(@"\bcounted\('([^']+)'\s*[,)]");
 
     // The words the page names with a list entry, such as tf('sorts', key) for every entry of SORTS.
     private static IEnumerable<string> ListNames() =>

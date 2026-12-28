@@ -26,7 +26,7 @@ internal sealed class WebPage
         _page = new ToolkitPage(typeof(WebPage).Assembly, ScriptResource, Api, PageCommand.Prefix + "noscript", log)
         {
             Words = PageTexts.Words.Script,
-            ToolkitScripts = new[] { ToolkitPage.Text },
+            ToolkitScripts = new[] { ToolkitPage.Text, ToolkitPage.Look },
         };
     }
 

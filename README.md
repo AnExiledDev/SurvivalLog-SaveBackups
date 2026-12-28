@@ -15,7 +15,7 @@ The game keeps one copy of each save, and Steam Cloud can quietly put back an ol
 - **Restore**: load any backup as a new save next to the original, or replace the save with it. The save as it is gets a backup of its own first, and if that backup cannot be made, nothing is changed.
 - **Snapshots as new saves**: any of the game's day snapshots can become a save of its own.
 - **Duplicate and export**: duplicate a save, export one backup to a `.slsave` file, or export a whole save with every backup. To bring one in, put `.slsave` files or loose save files in `SaveBackups\Import` and press **Import**: it lists what each file holds before you add it.
-- **Trash**: removed backups and deleted saves wait in the trash for 30 days by default, where you can put them back or delete them for good.
+- **Trash**: removed backups and deleted saves wait in the trash for 30 days by default, where you can search them, put them back or delete them for good.
 - **Thinning**: by default, every backup from the last 3 days of play is kept, then one a day for 14 more days, then the last one of each loop. You set all of these. Thinned backups go to the trash. Pinned backups are never touched, and you also set how many of each kind of backup every save keeps.
 - **Size limit**: all backups and the trash together stay under a limit you set, 2 GB by default. When it fills up, the trash is emptied first, then the oldest automatic backups are deleted. A bar in the save manager shows how much is in use.
 - **Second copy**: set a second folder, such as another drive or a synced folder, and every backup is copied there too.
@@ -24,7 +24,7 @@ The game keeps one copy of each save, and Steam Cloud can quietly put back an ol
 - **Settings tab**: change every setting in the save manager, the backup key included. Changes apply at once.
 - **Log file**: every backup, restore and delete is written to `BepInEx\save-backups.log`.
 
-The save manager and messages follow the game's language: English, Chinese, Korean, Japanese, Russian or French. Korean, Japanese, Russian and French are machine translations and need Exiled's Toolkit 0.47.0 or later. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
+The save manager and messages follow the game's language: English, Chinese, Korean, Japanese, Russian or French. Korean, Japanese, Russian and French are machine translations. The game has no French pack, so to get French, pick it in the Toolkit's `Language` setting.
 
 Save Backups writes only one thing into a save: the maximum Life, Satiety, Morale and Stamina your survivor can reach, so the save manager can show them. Those numbers stay in the save if you remove the mod, and the game ignores them. You can remove the mod at any time. Your saves stay as they are, and the backups stay in their folder.
 
@@ -54,9 +54,9 @@ Steam Cloud only syncs `Saves`, so the backups stay on this PC. Copy the folder 
 
 ## Requirements
 
-- Survival Log 1.2.24806. It was built on this version, and a game update can break it until the mod is updated.
+- Survival Log 1.2.25264. It was built on this version, and a game update can break it until the mod is updated.
 - The [BepInEx Pack for Survival Log](https://www.nexusmods.com/survivallog/mods/12), the BepInEx 6 (IL2CPP) build for the game.
-- [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.37.0 or newer. Save Backups does not load without it. It shows the mod's messages as toasts, sizes the save manager to the Toolkit's UI size, and applies settings changed on the Mod Manager's Mods screen without a restart.
+- [Exiled's Toolkit](https://github.com/AnExiledDev/SurvivalLog-ExiledToolkit) 0.51.0 or newer. Save Backups does not load without it. It shows the mod's messages as toasts, sizes the save manager to the Toolkit's UI size, and applies settings changed on the Mod Manager's Mods screen without a restart.
 - Optional: [Mod Manager](https://www.nexusmods.com/survivallog/mods/73). With it, you can change every setting in game on its Mods screen and see what each one does, without opening the config file.
 
 ## Install
@@ -79,7 +79,7 @@ Settings live in `BepInEx\config\com.dev.survivallog.savebackups.cfg`, created t
 
 Check `BepInEx\LogOutput.log` for `===== Save Backups <version> started`, then a `backup key` line with the key you set (`None` when unbound). Every backup, restore and delete, and anything that went wrong, is in `BepInEx\save-backups.log`, which survives restarts.
 
-If the pause menu has no **Back up now** button, check that Exiled's Toolkit 0.37.0 or newer is installed, since the Toolkit places the button. If the Load button opens the game's normal Load screen, check that `ReplaceLoadScreen` is `true`, and look in the log for a line starting with `could not hook`.
+If the pause menu has no **Back up now** button, check that Exiled's Toolkit 0.51.0 or newer is installed, since the Toolkit places the button. If the Load button opens the game's normal Load screen, check that `ReplaceLoadScreen` is `true`, and look in the log for a line starting with `could not hook`.
 
 ## Feedback and bug reports
 

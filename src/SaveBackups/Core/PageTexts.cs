@@ -17,9 +17,8 @@ public static class PageTexts
         ("tabSaves", new("Saves", "存档")),
         ("tabBin", new("Trash", "回收站")),
         ("tabSettings", new("Settings", "设置")),
-        ("deco", new("// Save Backups", "// 存档备份")),
-        ("decoPlaying", new("playing {0}", "正在游玩 {0}")),
-        ("close", new("close", "关闭")),
+        ("title", Texts.Source),
+        ("decoPlaying", new("Playing {0}", "正在游玩 {0}")),
 
         ("search", new("Search saves, survivors, notes", "搜索存档、角色、备注")),
         ("filters.all", new("All", "全部")),
@@ -83,6 +82,7 @@ public static class PageTexts
         ("lookBoth", new("Look at both", "对比两者")),
         ("dismiss", new("Dismiss", "忽略")),
 
+        ("autoOff", new("Every automatic backup is turned off, so this save is only backed up when you do it yourself.", "所有自动备份都已关闭，只有你手动备份时才会备份此存档。")),
         ("tabBackups", new("Backups", "备份")),
         ("tabSnaps", new("Day snapshots", "每日快照")),
         ("tabPhotos", new("Ending photos", "结局照片")),
@@ -168,6 +168,7 @@ public static class PageTexts
         ("nowCol", new("Now", "现在")),
         ("change", new("Difference", "变化")),
         ("same", new("same", "不变")),
+        ("allItems", new("Show all {0}", "显示全部 {0} 项")),
         ("itemsChanged", new("What changed in your storage since then", "从那以后储物的变化")),
         ("gained", new("Gained since", "之后多了")),
         ("lost", new("Used or lost since", "之后用掉或丢了")),
@@ -206,6 +207,8 @@ public static class PageTexts
 
         ("binSaves", new("Deleted saves", "已删除的存档")),
         ("binBackups", new("Backups", "备份")),
+        ("searchBin", new("Search the trash", "搜索回收站")),
+        ("noBin", new("Nothing matches.", "没有匹配项。")),
         ("binEmpty", new("The trash is empty.", "回收站是空的。")),
         ("putBack", new("Put back", "还原")),
         ("deleteNow", new("Delete now", "立即删除")),

@@ -20,21 +20,6 @@
       "zh": "设置",
       "text": "설정"
     },
-    "SaveBackups.PageTexts.Lines.deco": {
-      "en": "// Save Backups",
-      "zh": "// 存档备份",
-      "text": "// Save Backups"
-    },
-    "SaveBackups.PageTexts.Lines.decoPlaying": {
-      "en": "playing {0}",
-      "zh": "正在游玩 {0}",
-      "text": "{0} 플레이 중"
-    },
-    "SaveBackups.PageTexts.Lines.close": {
-      "en": "close",
-      "zh": "关闭",
-      "text": "닫기"
-    },
     "SaveBackups.PageTexts.Lines.search": {
       "en": "Search saves, survivors, notes",
       "zh": "搜索存档、角色、备注",
@@ -1314,6 +1299,31 @@
       "en": "{0} h {1} m",
       "zh": "{0} 小时 {1} 分",
       "text": "{0}시간 {1}분"
+    },
+    "SaveBackups.PageTexts.Lines.decoPlaying": {
+      "en": "Playing {0}",
+      "zh": "正在游玩 {0}",
+      "text": "{0} 플레이 중"
+    },
+    "SaveBackups.PageTexts.Lines.autoOff": {
+      "en": "Every automatic backup is turned off, so this save is only backed up when you do it yourself.",
+      "zh": "所有自动备份都已关闭，只有你手动备份时才会备份此存档。",
+      "text": "자동 백업이 모두 꺼져 있어, 직접 백업할 때만 이 세이브가 백업됩니다."
+    },
+    "SaveBackups.PageTexts.Lines.allItems": {
+      "en": "Show all {0}",
+      "zh": "显示全部 {0} 项",
+      "text": "전체 {0}개 보기"
+    },
+    "SaveBackups.PageTexts.Lines.searchBin": {
+      "en": "Search the trash",
+      "zh": "搜索回收站",
+      "text": "휴지통 검색"
+    },
+    "SaveBackups.PageTexts.Lines.noBin": {
+      "en": "Nothing matches.",
+      "zh": "没有匹配项。",
+      "text": "일치하는 항목이 없습니다."
     },
     "SaveBackups.PageTexts.Counts.saves.One": {
       "en": "{0} save",

@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.6.0
+
+- New look for the save manager: your saves on the left, the picked save and its backups in the middle, and the picked backup on the right. Everything the old one did is still there.
+- The details of a backup now list the items you gained or lost since, with their pictures. "Show all" opens the full comparison.
+- The sort button now opens a list to pick from.
+- You can search the trash.
+- If every automatic backup is turned off, the save manager says so and links to the settings.
+- The game's day snapshots take less room.
+- Long lists of saves, backups and trash load more as you scroll.
+- Needs Exiled's Toolkit 0.51.0 or later.
+- Made for Survival Log 1.2.25264.
+
 ## 0.5.11
 
 - Now in Korean, Japanese, Russian and French too. These are machine translations. They need Exiled's Toolkit 0.47.0 or later.
