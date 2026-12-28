@@ -105,6 +105,40 @@ public sealed class PageScriptTests
         Assert.Equal(new PageCommand[] { new PageCommand.DeleteSave("Save_A") }, page.Take());
     }
 
+    [Theory]
+    [InlineData("1")]
+    [InlineData("0")]
+    public void Restoring_makes_a_new_save_or_replaces_this_one_as_picked(string asNew)
+    {
+        var backup = Make.Backup(BackupKind.Manual, 2);
+        var page = Opened(Screen(backups: new[] { backup }));
+
+        page.Click("pt", backup.Id);
+        page.Click("restore");
+        page.Click("asnew", asNew);
+
+        Assert.Empty(page.Take());
+
+        page.Click("dorestore");
+
+        PageCommand expected = asNew == "1" ? new PageCommand.CopyAsNew("Save_A", backup.Id) : new PageCommand.Restore("Save_A", backup.Id);
+
+        Assert.Equal(new[] { expected }, page.Take());
+    }
+
+    [Fact]
+    public void The_save_being_played_is_never_replaced()
+    {
+        var backup = Make.Backup(BackupKind.Manual, 2);
+        var page = Opened(Screen(backups: new[] { backup }) with { InRunStem = "Save_A" });
+
+        page.Click("pt", backup.Id);
+        page.Click("restore");
+        page.Click("dorestore");
+
+        Assert.Equal(new PageCommand[] { new PageCommand.CopyAsNew("Save_A", backup.Id) }, page.Take());
+    }
+
     [Fact]
     public void Esc_closes_the_dialog_before_the_window()
     {

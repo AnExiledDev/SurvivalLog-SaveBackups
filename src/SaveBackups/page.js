@@ -1760,7 +1760,7 @@
       case 'cloud': return run && run.behind && backupById(run, run.behind.id) ? cloudDialog(run) : null;
       case 'export': return run ? exportDialog(run) : null;
       case 'import': return importDialog();
-      case 'confirm': return frame(modal.title, [putParts(h('p'), modal.body)], [cancelBtn(), button('ex-go', modal.label, 'confirm')]);
+      case 'confirm': return frame(modal.title, [putParts(h('p'), modal.body)], [cancelBtn(), button('ex-btn danger', modal.label, 'confirm')]);
       case 'text': return textDialog(modal);
       default: return null;
     }
