@@ -1,0 +1,1827 @@
+{
+  "format": 1,
+  "language": "es-ES",
+  "name": "Español",
+  "author": "Exiled",
+  "machine": true,
+  "entries": {
+    "SaveBackups.PageTexts.Lines.tabSaves": {
+      "en": "Saves",
+      "zh": "存档",
+      "text": "Partidas guardadas"
+    },
+    "SaveBackups.PageTexts.Lines.tabBin": {
+      "en": "Trash",
+      "zh": "回收站",
+      "text": "Papelera"
+    },
+    "SaveBackups.PageTexts.Lines.tabSettings": {
+      "en": "Settings",
+      "zh": "设置",
+      "text": "Ajustes"
+    },
+    "SaveBackups.PageTexts.Lines.search": {
+      "en": "Search saves, survivors, notes",
+      "zh": "搜索存档、角色、备注",
+      "text": "Buscar partidas, supervivientes, notas"
+    },
+    "SaveBackups.PageTexts.Lines.filters.all": {
+      "en": "All",
+      "zh": "全部",
+      "text": "Todos"
+    },
+    "SaveBackups.PageTexts.Lines.filters.live": {
+      "en": "In progress",
+      "zh": "进行中",
+      "text": "En curso"
+    },
+    "SaveBackups.PageTexts.Lines.filters.end": {
+      "en": "Finished",
+      "zh": "已结束",
+      "text": "Terminadas"
+    },
+    "SaveBackups.PageTexts.Lines.filters.warn": {
+      "en": "Needs a look",
+      "zh": "需要查看",
+      "text": "Por revisar"
+    },
+    "SaveBackups.PageTexts.Lines.sorts.played": {
+      "en": "Last played",
+      "zh": "最近游玩",
+      "text": "Más recientes"
+    },
+    "SaveBackups.PageTexts.Lines.sorts.days": {
+      "en": "Most days",
+      "zh": "天数最多",
+      "text": "Más días"
+    },
+    "SaveBackups.PageTexts.Lines.sorts.survivor": {
+      "en": "Survivor",
+      "zh": "角色",
+      "text": "Superviviente"
+    },
+    "SaveBackups.PageTexts.Lines.sorts.name": {
+      "en": "Name",
+      "zh": "名称",
+      "text": "Nombre"
+    },
+    "SaveBackups.PageTexts.Lines.grpPinned": {
+      "en": "Pinned",
+      "zh": "置顶",
+      "text": "Fijados"
+    },
+    "SaveBackups.PageTexts.Lines.grpSort": {
+      "en": "Sort: {0}",
+      "zh": "排序：{0}",
+      "text": "Orden: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.newGame": {
+      "en": "+ New game",
+      "zh": "+ 新游戏",
+      "text": "+ Nueva partida"
+    },
+    "SaveBackups.PageTexts.Lines.noMatch": {
+      "en": "No saves match.",
+      "zh": "没有符合条件的存档。",
+      "text": "No hay partidas que coincidan."
+    },
+    "SaveBackups.PageTexts.Lines.pip.playing": {
+      "en": "In play",
+      "zh": "游玩中",
+      "text": "En juego"
+    },
+    "SaveBackups.PageTexts.Lines.pip.ending": {
+      "en": "Ending",
+      "zh": "结局",
+      "text": "Final"
+    },
+    "SaveBackups.PageTexts.Lines.pip.check": {
+      "en": "Check",
+      "zh": "待查看",
+      "text": "Comprobar"
+    },
+    "SaveBackups.PageTexts.Lines.storage": {
+      "en": "Backups",
+      "zh": "备份",
+      "text": "Copias de seguridad"
+    },
+    "SaveBackups.PageTexts.Lines.storageOf": {
+      "en": "{0} of {1}",
+      "zh": "{0} / {1}",
+      "text": "{0} de {1}"
+    },
+    "SaveBackups.PageTexts.Lines.storageSaves": {
+      "en": "Your saves {0}",
+      "zh": "存档本身 {0}",
+      "text": "Tus partidas: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.storageBin": {
+      "en": "Trash {0}",
+      "zh": "回收站 {0}",
+      "text": "Papelera: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.day": {
+      "en": "Day {0}",
+      "zh": "第 {0} 天",
+      "text": "Día {0}"
+    },
+    "SaveBackups.PageTexts.Lines.dayAt": {
+      "en": "Day {0}, {1}",
+      "zh": "第 {0} 天 {1}",
+      "text": "Día {0}, {1}"
+    },
+    "SaveBackups.PageTexts.Lines.loopDay": {
+      "en": "Loop {0}, day {1}",
+      "zh": "第 {0} 轮第 {1} 天",
+      "text": "Ciclo {0}, día {1}"
+    },
+    "SaveBackups.PageTexts.Lines.loopDayAt": {
+      "en": "Loop {0}, day {1}, {2}",
+      "zh": "第 {0} 轮第 {1} 天 {2}",
+      "text": "Ciclo {0}, día {1}, {2}"
+    },
+    "SaveBackups.PageTexts.Lines.loop": {
+      "en": "Loop {0}",
+      "zh": "第 {0} 轮",
+      "text": "Ciclo {0}"
+    },
+    "SaveBackups.PageTexts.Lines.played": {
+      "en": "Played {0}",
+      "zh": "游玩 {0}",
+      "text": "Tiempo jugado: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.lastPlayed": {
+      "en": "Last played {0}",
+      "zh": "上次游玩 {0}",
+      "text": "Última vez: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.game": {
+      "en": "Game {0}",
+      "zh": "游戏版本 {0}",
+      "text": "Juego {0}"
+    },
+    "SaveBackups.PageTexts.Lines.withBackups": {
+      "en": "{0} with backups",
+      "zh": "含备份 {0}",
+      "text": "{0} con las copias"
+    },
+    "SaveBackups.PageTexts.Lines.endless": {
+      "en": "Endless",
+      "zh": "无尽",
+      "text": "Infinito"
+    },
+    "SaveBackups.PageTexts.Lines.winter": {
+      "en": "Winter Rules",
+      "zh": "冬季规则",
+      "text": "Reglas de invierno"
+    },
+    "SaveBackups.PageTexts.Lines.autumn": {
+      "en": "Autumn Rules",
+      "zh": "秋季规则",
+      "text": "Reglas de otoño"
+    },
+    "SaveBackups.PageTexts.Lines.safe": {
+      "en": "Backed up",
+      "zh": "已备份",
+      "text": "Con copia de seguridad"
+    },
+    "SaveBackups.PageTexts.Lines.safeSub": {
+      "en": "Newest: {0} ({1})",
+      "zh": "最新：{0}（{1}）",
+      "text": "Última: {0} ({1})"
+    },
+    "SaveBackups.PageTexts.Lines.noneYet": {
+      "en": "No backups yet",
+      "zh": "还没有备份",
+      "text": "Aún no hay copias"
+    },
+    "SaveBackups.PageTexts.Lines.noneYetSub": {
+      "en": "The first one is made tomorrow morning",
+      "zh": "明天早上会自动备份第一次",
+      "text": "La primera se hace mañana por la mañana"
+    },
+    "SaveBackups.PageTexts.Lines.wentBack": {
+      "en": "Went back in time",
+      "zh": "存档变旧了",
+      "text": "Ha retrocedido en el tiempo"
+    },
+    "SaveBackups.PageTexts.Lines.wentBackSub": {
+      "en": "Your newest backup is ahead of it",
+      "zh": "你的最新备份比它新",
+      "text": "Tu última copia va por delante"
+    },
+    "SaveBackups.PageTexts.Lines.playingNow": {
+      "en": "Playing now",
+      "zh": "正在游玩",
+      "text": "Jugando ahora"
+    },
+    "SaveBackups.PageTexts.Lines.cont": {
+      "en": "Continue",
+      "zh": "继续",
+      "text": "Continuar"
+    },
+    "SaveBackups.PageTexts.Lines.seeEnding": {
+      "en": "See the ending",
+      "zh": "查看结局",
+      "text": "Ver el final"
+    },
+    "SaveBackups.PageTexts.Lines.backUp": {
+      "en": "Back up now",
+      "zh": "立即备份",
+      "text": "Hacer copia ahora"
+    },
+    "SaveBackups.PageTexts.Lines.rename": {
+      "en": "Rename",
+      "zh": "改名",
+      "text": "Cambiar nombre"
+    },
+    "SaveBackups.PageTexts.Lines.pin": {
+      "en": "Pin",
+      "zh": "置顶",
+      "text": "Fijar"
+    },
+    "SaveBackups.PageTexts.Lines.unpin": {
+      "en": "Unpin",
+      "zh": "取消置顶",
+      "text": "Desfijar"
+    },
+    "SaveBackups.PageTexts.Lines.duplicate": {
+      "en": "Duplicate",
+      "zh": "复制",
+      "text": "Duplicar"
+    },
+    "SaveBackups.PageTexts.Lines.exportBtn": {
+      "en": "Export",
+      "zh": "导出",
+      "text": "Exportar"
+    },
+    "SaveBackups.PageTexts.Lines.openFolder": {
+      "en": "Open folder",
+      "zh": "打开文件夹",
+      "text": "Abrir carpeta"
+    },
+    "SaveBackups.PageTexts.Lines.del": {
+      "en": "Delete",
+      "zh": "删除",
+      "text": "Eliminar"
+    },
+    "SaveBackups.PageTexts.Lines.notePh": {
+      "en": "Add a note to this save",
+      "zh": "给这个存档写个备注",
+      "text": "Añade una nota a esta partida"
+    },
+    "SaveBackups.PageTexts.Lines.playingHint": {
+      "en": "This save is open in your game right now. You can back it up or copy it. To load, replace or delete it, quit to the title screen first.",
+      "zh": "这个存档正在游戏中运行。现在可以备份或复制它。要读取、替换或删除，请先退回标题画面。",
+      "text": "Esta partida está abierta en el juego ahora mismo. Puedes hacer una copia de seguridad o duplicarla. Para cargarla, reemplazarla o eliminarla, sal antes a la pantalla de título."
+    },
+    "SaveBackups.PageTexts.Lines.otherHint": {
+      "en": "To load a different save, quit to the title screen first.",
+      "zh": "要读取其他存档，请先退回标题画面。",
+      "text": "Para cargar otra partida, sal antes a la pantalla de título."
+    },
+    "SaveBackups.PageTexts.Lines.behindTitle": {
+      "en": "This save went back in time.",
+      "zh": "这个存档变旧了。",
+      "text": "Esta partida ha retrocedido en el tiempo."
+    },
+    "SaveBackups.PageTexts.Lines.behindBody": {
+      "en": "It is at {0} now, but your backup from {1} is at {2}. This happens when Steam Cloud puts back an older copy, or after a crash. The newer copy is safe in your backups.",
+      "zh": "它现在在{0}，但你 {1} 的备份在{2}。Steam 云放回旧存档或者游戏崩溃时就会这样。较新的那份在备份里，很安全。",
+      "text": "Ahora está en: {0}. Pero tu copia de seguridad ({1}) está en: {2}. Esto pasa cuando Steam Cloud recupera una copia más antigua o después de un cierre inesperado. La copia más reciente está a salvo entre tus copias de seguridad."
+    },
+    "SaveBackups.PageTexts.Lines.lookBoth": {
+      "en": "Look at both",
+      "zh": "对比两者",
+      "text": "Comparar las dos"
+    },
+    "SaveBackups.PageTexts.Lines.dismiss": {
+      "en": "Dismiss",
+      "zh": "忽略",
+      "text": "Ignorar"
+    },
+    "SaveBackups.PageTexts.Lines.tabSnaps": {
+      "en": "Day snapshots",
+      "zh": "每日快照",
+      "text": "Instantáneas diarias"
+    },
+    "SaveBackups.PageTexts.Lines.tabPhotos": {
+      "en": "Ending photos",
+      "zh": "结局照片",
+      "text": "Fotos de finales"
+    },
+    "SaveBackups.PageTexts.Lines.bkFilter.auto": {
+      "en": "Automatic",
+      "zh": "自动",
+      "text": "Automáticas"
+    },
+    "SaveBackups.PageTexts.Lines.bkFilter.mine": {
+      "en": "Yours",
+      "zh": "手动",
+      "text": "Tuyos"
+    },
+    "SaveBackups.PageTexts.Lines.bkFilter.kept": {
+      "en": "Kept forever",
+      "zh": "已永久保留",
+      "text": "Conservadas siempre"
+    },
+    "SaveBackups.PageTexts.Lines.snapsIntro": {
+      "en": "The game keeps these so a rebirth can go back to them. Any of them can become a save of its own.",
+      "zh": "游戏保存这些快照供重生时回到过去。每一个都可以变成一个新存档。",
+      "text": "El juego las guarda para poder volver a ellas al renacer. Cualquiera puede convertirse en una partida independiente."
+    },
+    "SaveBackups.PageTexts.Lines.photosIntro": {
+      "en": "The game takes these at each ending this save reached.",
+      "zh": "这个存档每到达一个结局，游戏都会拍下照片。",
+      "text": "El juego hace estas fotos en cada final al que ha llegado esta partida."
+    },
+    "SaveBackups.PageTexts.Lines.nowRow": {
+      "en": "The save right now",
+      "zh": "存档现在的样子",
+      "text": "La partida ahora mismo"
+    },
+    "SaveBackups.PageTexts.Lines.newest": {
+      "en": "Newest",
+      "zh": "最新",
+      "text": "Última"
+    },
+    "SaveBackups.PageTexts.Lines.older": {
+      "en": "Older game",
+      "zh": "旧版本",
+      "text": "Versión antigua"
+    },
+    "SaveBackups.PageTexts.Lines.noKind": {
+      "en": "Nothing here yet.",
+      "zh": "这里还没有。",
+      "text": "Aún no hay nada aquí."
+    },
+    "SaveBackups.PageTexts.Lines.howTitle": {
+      "en": "How backups work",
+      "zh": "备份是怎么工作的",
+      "text": "Cómo funcionan las copias"
+    },
+    "SaveBackups.PageTexts.Lines.how1b": {
+      "en": "Every morning, when you quit, and before a rebirth, an expedition or a zombie wave.",
+      "zh": "每天早上、退出时，以及重生、出门探索和尸潮之前都会备份。",
+      "text": "Cada mañana, al salir y antes de renacer, de una expedición o de una oleada de zombis."
+    },
+    "SaveBackups.PageTexts.Lines.how2": {
+      "en": "Out of Steam Cloud's reach",
+      "zh": "不受 Steam 云影响",
+      "text": "Fuera del alcance de Steam Cloud"
+    },
+    "SaveBackups.PageTexts.Lines.how2b": {
+      "en": "Backups are kept in their own folder, so an older copy from Steam Cloud can never replace them.",
+      "zh": "备份放在单独的文件夹里，云端的旧存档永远不会覆盖它们。",
+      "text": "Las copias se guardan en su propia carpeta, así que una copia más antigua de Steam Cloud nunca puede reemplazarlas."
+    },
+    "SaveBackups.PageTexts.Lines.how3": {
+      "en": "Restore any of them",
+      "zh": "随时恢复",
+      "text": "Restaura la que quieras"
+    },
+    "SaveBackups.PageTexts.Lines.how3b": {
+      "en": "Restore a backup as a new save next to this one, or over this save. Replacing the save backs it up first, so you can always go back.",
+      "zh": "可以把备份恢复为新存档，也可以直接覆盖这个存档。覆盖前会先备份当前存档，随时都能回去。",
+      "text": "Restaura una copia como partida nueva junto a esta, o encima de esta. Antes de reemplazar la partida se hace una copia de ella, así que siempre puedes volver atrás."
+    },
+    "SaveBackups.PageTexts.Lines.howKey": {
+      "en": "You can also press {0} in a run, or use Back up now in the pause menu.",
+      "zh": "游戏中也可以按 {0}，或者在暂停菜单里点「立即备份」。",
+      "text": "También puedes pulsar {0} durante una partida o usar «Hacer copia ahora» en el menú de pausa."
+    },
+    "SaveBackups.PageTexts.Lines.howPause": {
+      "en": "You can also use Back up now in the pause menu.",
+      "zh": "游戏中也可以在暂停菜单里点「立即备份」。",
+      "text": "También puedes usar «Hacer copia ahora» en el menú de pausa."
+    },
+    "SaveBackups.PageTexts.Lines.restore": {
+      "en": "Restore",
+      "zh": "恢复",
+      "text": "Restaurar"
+    },
+    "SaveBackups.PageTexts.Lines.compare": {
+      "en": "Compare with now",
+      "zh": "与现在对比",
+      "text": "Comparar con ahora"
+    },
+    "SaveBackups.PageTexts.Lines.keep": {
+      "en": "Keep forever",
+      "zh": "永久保留",
+      "text": "Conservar siempre"
+    },
+    "SaveBackups.PageTexts.Lines.noteBtn": {
+      "en": "Note",
+      "zh": "备注",
+      "text": "Nota"
+    },
+    "SaveBackups.PageTexts.Lines.playAsNew": {
+      "en": "Play as a new save",
+      "zh": "作为新存档游玩",
+      "text": "Jugar como partida nueva"
+    },
+    "SaveBackups.PageTexts.Lines.noPicture": {
+      "en": "No picture",
+      "zh": "没有截图",
+      "text": "Sin imagen"
+    },
+    "SaveBackups.PageTexts.Lines.noPictureWhy": {
+      "en": "Pictures are taken only for backups made while you play.",
+      "zh": "只有游玩时做的备份才会截图。",
+      "text": "Solo se guardan imágenes en las copias hechas mientras juegas."
+    },
+    "SaveBackups.PageTexts.Lines.thisIsNow": {
+      "en": "This is your save as it is right now.",
+      "zh": "这是存档现在的样子。",
+      "text": "Así está tu partida ahora mismo."
+    },
+    "SaveBackups.PageTexts.Lines.atThis": {
+      "en": "At this backup",
+      "zh": "备份时的状态",
+      "text": "En esta copia"
+    },
+    "SaveBackups.PageTexts.Lines.atNow": {
+      "en": "Right now",
+      "zh": "现在的状态",
+      "text": "Ahora mismo"
+    },
+    "SaveBackups.PageTexts.Lines.atSnap": {
+      "en": "At this snapshot",
+      "zh": "快照时的状态",
+      "text": "En esta instantánea"
+    },
+    "SaveBackups.PageTexts.Lines.nowVal": {
+      "en": "now {0}",
+      "zh": "现在 {0}",
+      "text": "ahora {0}"
+    },
+    "SaveBackups.PageTexts.Lines.madeAt": {
+      "en": "Made {0}",
+      "zh": "备份于 {0}",
+      "text": "Fabricado: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.madeAuto": {
+      "en": "automatic",
+      "zh": "自动",
+      "text": "automática"
+    },
+    "SaveBackups.PageTexts.Lines.madeYou": {
+      "en": "made by you",
+      "zh": "手动",
+      "text": "hecha por ti"
+    },
+    "SaveBackups.PageTexts.Lines.byGame": {
+      "en": "kept by the game",
+      "zh": "由游戏保存",
+      "text": "guardada por el juego"
+    },
+    "SaveBackups.PageTexts.Lines.oldWarn": {
+      "en": "Made on game version {0}, and you are playing {1}. It may not load as it did.",
+      "zh": "这是游戏版本 {0} 时的备份，当前版本是 {1}，读取后可能和原来不一样。",
+      "text": "Hecha en la versión {0} del juego, y estás jugando en la {1}. Puede que no se cargue como antes."
+    },
+    "SaveBackups.PageTexts.Lines.st.life": {
+      "en": "Life",
+      "zh": "生命",
+      "text": "Vida"
+    },
+    "SaveBackups.PageTexts.Lines.st.satiety": {
+      "en": "Satiety",
+      "zh": "饱腹",
+      "text": "Saciedad"
+    },
+    "SaveBackups.PageTexts.Lines.st.mood": {
+      "en": "Morale",
+      "zh": "心态",
+      "text": "Moral"
+    },
+    "SaveBackups.PageTexts.Lines.st.stamina": {
+      "en": "Stamina",
+      "zh": "体力",
+      "text": "Energía"
+    },
+    "SaveBackups.PageTexts.Lines.st.planning": {
+      "en": "Planning Points",
+      "zh": "信念点",
+      "text": "Puntos de convicción"
+    },
+    "SaveBackups.PageTexts.Lines.st.survival": {
+      "en": "Survival Points",
+      "zh": "生存点",
+      "text": "Puntos de supervivencia"
+    },
+    "SaveBackups.PageTexts.Lines.st.items": {
+      "en": "Items",
+      "zh": "物品",
+      "text": "Objetos"
+    },
+    "SaveBackups.PageTexts.Lines.st.day": {
+      "en": "Current day",
+      "zh": "天数",
+      "text": "Día actual"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.now": {
+      "en": "Now",
+      "zh": "现在",
+      "text": "Ahora"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.morning": {
+      "en": "Morning",
+      "zh": "早上",
+      "text": "Por la mañana"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.quit": {
+      "en": "Quit",
+      "zh": "退出",
+      "text": "Al salir"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.rebirth": {
+      "en": "Before rebirth",
+      "zh": "重生前",
+      "text": "Antes de renacer"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.manual": {
+      "en": "Made by you",
+      "zh": "手动备份",
+      "text": "Hecha por ti"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.safety": {
+      "en": "Before a restore or delete",
+      "zh": "恢复或删除前",
+      "text": "Antes de restaurar o eliminar"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.expedition": {
+      "en": "Before an expedition",
+      "zh": "探索前",
+      "text": "Antes de una expedición"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.wave": {
+      "en": "Before a zombie wave",
+      "zh": "尸潮前",
+      "text": "Antes de una oleada de zombis"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.imported": {
+      "en": "Imported",
+      "zh": "导入",
+      "text": "Importada"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.timer": {
+      "en": "Timer",
+      "zh": "定时",
+      "text": "Temporizador"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.update": {
+      "en": "Before mod updates",
+      "zh": "模组更新前",
+      "text": "Antes de actualizar mods"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.snap": {
+      "en": "Day snapshot",
+      "zh": "每日快照",
+      "text": "Instantánea diaria"
+    },
+    "SaveBackups.PageTexts.Lines.kinds.round": {
+      "en": "Start of the loop",
+      "zh": "本轮开始",
+      "text": "Inicio del ciclo"
+    },
+    "SaveBackups.PageTexts.Lines.cancel": {
+      "en": "Cancel",
+      "zh": "取消",
+      "text": "Cancelar"
+    },
+    "SaveBackups.PageTexts.Lines.closeBtn": {
+      "en": "Close",
+      "zh": "关闭",
+      "text": "Cerrar"
+    },
+    "SaveBackups.PageTexts.Lines.save": {
+      "en": "Save",
+      "zh": "保存",
+      "text": "Guardar"
+    },
+    "SaveBackups.PageTexts.Lines.restoreTitle": {
+      "en": "Restore a backup",
+      "zh": "恢复备份",
+      "text": "Restaurar una copia"
+    },
+    "SaveBackups.PageTexts.Lines.asNew": {
+      "en": "As a new save",
+      "zh": "作为新存档",
+      "text": "Como partida nueva"
+    },
+    "SaveBackups.PageTexts.Lines.safest": {
+      "en": "Safest",
+      "zh": "最安全",
+      "text": "Lo más seguro"
+    },
+    "SaveBackups.PageTexts.Lines.asNewBody": {
+      "en": "A copy from {0} is added to your saves. {1} stays exactly as it is.",
+      "zh": "把{0}的副本加到存档列表里，「{1}」保持原样。",
+      "text": "Se añade a tus partidas una copia de este momento: {0}. {1} se queda exactamente como está."
+    },
+    "SaveBackups.PageTexts.Lines.replace": {
+      "en": "Replace this save",
+      "zh": "替换这个存档",
+      "text": "Reemplazar esta partida"
+    },
+    "SaveBackups.PageTexts.Lines.replaceBody": {
+      "en": "The save goes back to {0}. The save as it is now, at {1}, is backed up first, so you can come back to it from this list.",
+      "zh": "存档回到{0}。现在的存档（{1}）会先备份，以后可以从列表里回来。",
+      "text": "La partida vuelve a este momento: {0}. Antes se hace una copia de la partida tal como está ahora ({1}), así que puedes volver a ella desde esta lista."
+    },
+    "SaveBackups.PageTexts.Lines.replaceBlocked": {
+      "en": "Not while you are playing it. Quit to the title screen first.",
+      "zh": "正在游玩时不能替换，请先回到标题画面。",
+      "text": "No se puede mientras la estás jugando. Sal antes a la pantalla de título."
+    },
+    "SaveBackups.PageTexts.Lines.doAsNew": {
+      "en": "Add as a new save",
+      "zh": "加为新存档",
+      "text": "Añadir como partida nueva"
+    },
+    "SaveBackups.PageTexts.Lines.doReplace": {
+      "en": "Go back to {0}",
+      "zh": "回到{0}",
+      "text": "Volver a: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.then": {
+      "en": "Then",
+      "zh": "当时",
+      "text": "Entonces"
+    },
+    "SaveBackups.PageTexts.Lines.change": {
+      "en": "Difference",
+      "zh": "变化",
+      "text": "Diferencia"
+    },
+    "SaveBackups.PageTexts.Lines.same": {
+      "en": "same",
+      "zh": "不变",
+      "text": "igual"
+    },
+    "SaveBackups.PageTexts.Lines.itemsChanged": {
+      "en": "What changed in your storage since then",
+      "zh": "从那以后储物的变化",
+      "text": "Qué ha cambiado en tu almacenamiento desde entonces"
+    },
+    "SaveBackups.PageTexts.Lines.gained": {
+      "en": "Gained since",
+      "zh": "之后多了",
+      "text": "Obtenido desde entonces"
+    },
+    "SaveBackups.PageTexts.Lines.lost": {
+      "en": "Used or lost since",
+      "zh": "之后用掉或丢了",
+      "text": "Usado o perdido desde entonces"
+    },
+    "SaveBackups.PageTexts.Lines.noItemChange": {
+      "en": "No change in items.",
+      "zh": "物品没有变化。",
+      "text": "Sin cambios en los objetos."
+    },
+    "SaveBackups.PageTexts.Lines.cloudTitle": {
+      "en": "A save went back in time",
+      "zh": "存档变旧了",
+      "text": "Una partida ha retrocedido en el tiempo"
+    },
+    "SaveBackups.PageTexts.Lines.cloudBody": {
+      "en": "{0} is older than your newest backup of it. Steam Cloud or another PC may have put back an older copy.",
+      "zh": "「{0}」比它的最新备份还旧，可能是 Steam 云或别的电脑放回了旧存档。",
+      "text": "{0} es anterior a su última copia de seguridad. Puede que Steam Cloud u otro PC haya recuperado una copia más antigua."
+    },
+    "SaveBackups.PageTexts.Lines.onDisk": {
+      "en": "On disk now",
+      "zh": "当前存档",
+      "text": "En el disco ahora"
+    },
+    "SaveBackups.PageTexts.Lines.newestBackup": {
+      "en": "Your newest backup",
+      "zh": "你的最新备份",
+      "text": "Tu última copia"
+    },
+    "SaveBackups.PageTexts.Lines.written": {
+      "en": "written {0}",
+      "zh": "写入于 {0}",
+      "text": "guardada: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.made": {
+      "en": "made {0}",
+      "zh": "备份于 {0}",
+      "text": "hecha: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.cloudFoot": {
+      "en": "Whichever you pick, the other one stays in your backups.",
+      "zh": "无论选哪个，另一个都会留在备份里。",
+      "text": "Elijas la que elijas, la otra se queda entre tus copias."
+    },
+    "SaveBackups.PageTexts.Lines.keepDisk": {
+      "en": "Keep {0}",
+      "zh": "保留{0}",
+      "text": "Conservar: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.useBackup": {
+      "en": "Use {0}",
+      "zh": "使用{0}",
+      "text": "Usar: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.exportBody": {
+      "en": "Export {0} as one .slsave file. Move it to another PC, keep it somewhere safe, or send it with a bug report.",
+      "zh": "把「{0}」导出为一个 .slsave 文件，可以拿到别的电脑、妥善保存，或随问题报告一起发送。",
+      "text": "Exporta {0} como un solo archivo .slsave. Llévalo a otro PC, guárdalo en un lugar seguro o envíalo con un informe de error."
+    },
+    "SaveBackups.PageTexts.Lines.exportSave": {
+      "en": "The save as it is now",
+      "zh": "存档现在的样子",
+      "text": "La partida como está ahora"
+    },
+    "SaveBackups.PageTexts.Lines.exportAllSize": {
+      "en": "{0} instead of {1}",
+      "zh": "{0}，只导出存档为 {1}",
+      "text": "{0} en lugar de {1}"
+    },
+    "SaveBackups.PageTexts.Lines.exportExtras": {
+      "en": "Pictures and your notes",
+      "zh": "截图和备注",
+      "text": "Imágenes y tus notas"
+    },
+    "SaveBackups.PageTexts.Lines.savedTo": {
+      "en": "Saved to",
+      "zh": "保存到",
+      "text": "Guardado en"
+    },
+    "SaveBackups.PageTexts.Lines.importBtn": {
+      "en": "Import",
+      "zh": "导入",
+      "text": "Importar"
+    },
+    "SaveBackups.PageTexts.Lines.importTitle": {
+      "en": "Import a save",
+      "zh": "导入存档",
+      "text": "Importar una partida"
+    },
+    "SaveBackups.PageTexts.Lines.importBody": {
+      "en": "Put a {0} file, or a loose {1} file from another PC, in this folder, then pick it here.",
+      "zh": "把 {0} 文件或别的电脑上的 {1} 存档放进这个文件夹，再在这里选择。",
+      "text": "Pon un archivo {0}, o un archivo {1} suelto de otro PC, en esta carpeta y luego elígelo aquí."
+    },
+    "SaveBackups.PageTexts.Lines.importLoose": {
+      "en": "A loose save file",
+      "zh": "单独的存档文件",
+      "text": "Un archivo de partida suelto"
+    },
+    "SaveBackups.PageTexts.Lines.importBad": {
+      "en": "Could not be read",
+      "zh": "无法读取",
+      "text": "No se pudo leer"
+    },
+    "SaveBackups.PageTexts.Lines.importFoot": {
+      "en": "It is added as a new save. Nothing you have is replaced.",
+      "zh": "会作为新存档加入，不会替换已有的存档。",
+      "text": "Se añade como partida nueva. No se reemplaza nada de lo que tienes."
+    },
+    "SaveBackups.PageTexts.Lines.lookAgain": {
+      "en": "Look again",
+      "zh": "刷新",
+      "text": "Volver a mirar"
+    },
+    "SaveBackups.PageTexts.Lines.deleteTitle": {
+      "en": "Delete this save?",
+      "zh": "删除这个存档？",
+      "text": "¿Eliminar esta partida?"
+    },
+    "SaveBackups.PageTexts.Lines.removeTitle": {
+      "en": "Delete this backup?",
+      "zh": "删除这个备份？",
+      "text": "¿Eliminar esta copia?"
+    },
+    "SaveBackups.PageTexts.Lines.noteTitle": {
+      "en": "Note on this backup",
+      "zh": "这个备份的备注",
+      "text": "Nota de esta copia"
+    },
+    "SaveBackups.PageTexts.Lines.noteHint": {
+      "en": "A few words to tell it apart. Leave it empty to remove the note.",
+      "zh": "写几个字方便区分。留空就是删除备注。",
+      "text": "Unas palabras para distinguirla. Déjalo vacío para quitar la nota."
+    },
+    "SaveBackups.PageTexts.Lines.binSaves": {
+      "en": "Deleted saves",
+      "zh": "已删除的存档",
+      "text": "Partidas eliminadas"
+    },
+    "SaveBackups.PageTexts.Lines.binEmpty": {
+      "en": "The trash is empty.",
+      "zh": "回收站是空的。",
+      "text": "La papelera está vacía."
+    },
+    "SaveBackups.PageTexts.Lines.putBack": {
+      "en": "Put back",
+      "zh": "还原",
+      "text": "Restaurar"
+    },
+    "SaveBackups.PageTexts.Lines.deleteNow": {
+      "en": "Delete now",
+      "zh": "立即删除",
+      "text": "Eliminar ahora"
+    },
+    "SaveBackups.PageTexts.Lines.emptyBin": {
+      "en": "Empty the trash ({0})",
+      "zh": "清空回收站（{0}）",
+      "text": "Vaciar la papelera ({0})"
+    },
+    "SaveBackups.PageTexts.Lines.emptyTitle": {
+      "en": "Empty the trash?",
+      "zh": "清空回收站？",
+      "text": "¿Vaciar la papelera?"
+    },
+    "SaveBackups.PageTexts.Lines.emptyBody": {
+      "en": "Everything in the trash is deleted for good: {0}.",
+      "zh": "回收站里的所有内容将被永久删除：{0}。",
+      "text": "Todo lo que hay en la papelera se elimina para siempre: {0}."
+    },
+    "SaveBackups.PageTexts.Lines.removePoint": {
+      "en": "{0} ({1}) goes to the trash.",
+      "zh": "{0}（{1}）会移到回收站。",
+      "text": "{0} ({1}) va a la papelera."
+    },
+    "SaveBackups.PageTexts.Lines.deleteSaveAlone": {
+      "en": "{0} goes to the trash.",
+      "zh": "「{0}」会移到回收站。",
+      "text": "{0} va a la papelera."
+    },
+    "SaveBackups.PageTexts.Lines.trashKeep": {
+      "en": "Anything in the trash can be put back until you empty it.",
+      "zh": "清空回收站之前都可以还原。",
+      "text": "Todo lo que hay en la papelera se puede recuperar hasta que la vacíes."
+    },
+    "SaveBackups.PageTexts.Lines.sentences": {
+      "en": "{0} {1}",
+      "zh": "{0}{1}",
+      "text": "{0} {1}"
+    },
+    "SaveBackups.PageTexts.Lines.thinned": {
+      "en": "thinned out",
+      "zh": "已精简",
+      "text": "depurada"
+    },
+    "SaveBackups.PageTexts.Lines.deletedWhy": {
+      "en": "deleted",
+      "zh": "已删除",
+      "text": "eliminada"
+    },
+    "SaveBackups.PageTexts.Lines.goneRun": {
+      "en": "Putting it back brings its newest backup back into your saves.",
+      "zh": "还原后，它的最新备份会回到存档列表。",
+      "text": "Al recuperarla, su última copia vuelve a tus partidas."
+    },
+    "SaveBackups.PageTexts.Lines.setNav.0": {
+      "en": "When to back up",
+      "zh": "何时备份",
+      "text": "Cuándo hacer copias"
+    },
+    "SaveBackups.PageTexts.Lines.setNav.1": {
+      "en": "How long to keep them",
+      "zh": "保留多久",
+      "text": "Cuánto tiempo conservarlas"
+    },
+    "SaveBackups.PageTexts.Lines.setNav.2": {
+      "en": "Where they go",
+      "zh": "保存位置",
+      "text": "Dónde se guardan"
+    },
+    "SaveBackups.PageTexts.Lines.setNav.3": {
+      "en": "Extras",
+      "zh": "其他",
+      "text": "Extras"
+    },
+    "SaveBackups.PageTexts.Lines.setNavSub.0": {
+      "en": "{0} of 8 on",
+      "zh": "已开启 {0} / 8",
+      "text": "{0} de 8 activadas"
+    },
+    "SaveBackups.PageTexts.Lines.setNavSub.2": {
+      "en": "Default folder",
+      "zh": "默认文件夹",
+      "text": "Carpeta predeterminada"
+    },
+    "SaveBackups.PageTexts.Lines.setNavSub.3": {
+      "en": "Key, pictures, messages",
+      "zh": "按键、截图、提示",
+      "text": "Tecla, imágenes, mensajes"
+    },
+    "SaveBackups.PageTexts.Lines.setWhenEx": {
+      "en": "Each kind of backup has its own count, so lots of expedition backups never push out your morning ones. 0 keeps them all.",
+      "zh": "每种备份单独计数，探索前的备份再多也不会挤掉早上的备份。0 表示全部保留。",
+      "text": "Cada tipo de copia tiene su propio límite, así que tener muchas copias de expediciones nunca elimina las de la mañana. 0 las conserva todas."
+    },
+    "SaveBackups.PageTexts.Lines.keepN": {
+      "en": "Keep",
+      "zh": "保留",
+      "text": "Mantener"
+    },
+    "SaveBackups.PageTexts.Lines.always": {
+      "en": "Always",
+      "zh": "始终",
+      "text": "Siempre"
+    },
+    "SaveBackups.PageTexts.Lines.every": {
+      "en": "every",
+      "zh": "每",
+      "text": "cada"
+    },
+    "SaveBackups.PageTexts.Lines.minutes": {
+      "en": "minutes",
+      "zh": "分钟",
+      "text": "minutos"
+    },
+    "SaveBackups.PageTexts.Lines.trig.morning": {
+      "en": "Every morning",
+      "zh": "每天早上",
+      "text": "Cada mañana"
+    },
+    "SaveBackups.PageTexts.Lines.trig.morning.hint": {
+      "en": "When a new day starts, right after the game saves.",
+      "zh": "新的一天开始、游戏存档之后。",
+      "text": "Cuando empieza un nuevo día, justo después de que el juego guarde."
+    },
+    "SaveBackups.PageTexts.Lines.trig.expedition": {
+      "en": "Before each expedition",
+      "zh": "每次探索前",
+      "text": "Antes de cada expedición"
+    },
+    "SaveBackups.PageTexts.Lines.trig.expedition.hint": {
+      "en": "When you leave home for a map.",
+      "zh": "离家前往地图时。",
+      "text": "Cuando sales de casa hacia un mapa."
+    },
+    "SaveBackups.PageTexts.Lines.trig.wave.hint": {
+      "en": "Once a day, the last save before it hits.",
+      "zh": "每天一次，尸潮来临前的最后一次存档。",
+      "text": "Una vez al día, el último guardado antes de que llegue."
+    },
+    "SaveBackups.PageTexts.Lines.trig.rebirth": {
+      "en": "Before a rebirth",
+      "zh": "重生前",
+      "text": "Antes de renacer"
+    },
+    "SaveBackups.PageTexts.Lines.trig.rebirth.hint": {
+      "en": "The next loop never writes over it.",
+      "zh": "下一轮不会覆盖它。",
+      "text": "El siguiente ciclo nunca la sobrescribe."
+    },
+    "SaveBackups.PageTexts.Lines.trig.ending": {
+      "en": "At an ending",
+      "zh": "到达结局时",
+      "text": "En un final"
+    },
+    "SaveBackups.PageTexts.Lines.trig.ending.hint": {
+      "en": "So you can go back and try another ending.",
+      "zh": "方便回去尝试其他结局。",
+      "text": "Para que puedas volver y probar otro final."
+    },
+    "SaveBackups.PageTexts.Lines.trig.quit": {
+      "en": "When you quit",
+      "zh": "退出时",
+      "text": "Al salir"
+    },
+    "SaveBackups.PageTexts.Lines.trig.quit.hint": {
+      "en": "To the title screen or out of the game.",
+      "zh": "回到标题画面或退出游戏时。",
+      "text": "A la pantalla de título o del juego."
+    },
+    "SaveBackups.PageTexts.Lines.trig.timer": {
+      "en": "On a timer",
+      "zh": "定时备份",
+      "text": "Con temporizador"
+    },
+    "SaveBackups.PageTexts.Lines.trig.timer.hint": {
+      "en": "Real minutes, counted only while you play.",
+      "zh": "现实时间，只在游玩时计时。",
+      "text": "Minutos reales, contados solo mientras juegas."
+    },
+    "SaveBackups.PageTexts.Lines.trig.update.hint": {
+      "en": "When the Mod Manager installs updates.",
+      "zh": "Mod Manager 安装更新时。",
+      "text": "Cuando Mod Manager instala actualizaciones."
+    },
+    "SaveBackups.PageTexts.Lines.trig.manual": {
+      "en": "Your own backups",
+      "zh": "手动备份",
+      "text": "Tus propias copias"
+    },
+    "SaveBackups.PageTexts.Lines.trig.manual.hint": {
+      "en": "Back up now, here or in the pause menu.",
+      "zh": "这里或暂停菜单里的「立即备份」。",
+      "text": "«Hacer copia ahora», aquí o en el menú de pausa."
+    },
+    "SaveBackups.PageTexts.Lines.trig.safety.hint": {
+      "en": "So any step here can be undone.",
+      "zh": "这里的任何操作都能撤销。",
+      "text": "Para poder deshacer cualquier paso de aquí."
+    },
+    "SaveBackups.PageTexts.Lines.ladderEx": {
+      "en": "Old backups are thinned out automatically, so the folder doesn't fill up and you can still go far back. The days here are days in the game.",
+      "zh": "旧备份会自动精简，文件夹不会被塞满，也依然能回到很久以前。这里的天数是游戏里的天数。",
+      "text": "Las copias antiguas se van depurando solas, así la carpeta no se llena y aún puedes volver muy atrás. Los días de aquí son días del juego."
+    },
+    "SaveBackups.PageTexts.Lines.lad1a": {
+      "en": "Keep everything from the last",
+      "zh": "保留最近",
+      "text": "Conservar todo de los últimos"
+    },
+    "SaveBackups.PageTexts.Lines.lad1b": {
+      "en": "days of play",
+      "zh": "天的全部备份",
+      "text": "días de juego"
+    },
+    "SaveBackups.PageTexts.Lines.lad2a": {
+      "en": "Then one a day for",
+      "zh": "之后每天保留一个，持续",
+      "text": "Luego, una al día durante"
+    },
+    "SaveBackups.PageTexts.Lines.lad2b": {
+      "en": "more days",
+      "zh": "天",
+      "text": "días más"
+    },
+    "SaveBackups.PageTexts.Lines.lad3a": {
+      "en": "Then the last one of each loop",
+      "zh": "再往前，每轮保留最后一个",
+      "text": "Luego, la última de cada ciclo"
+    },
+    "SaveBackups.PageTexts.Lines.ladKept": {
+      "en": "Backups you keep forever are never thinned out or removed.",
+      "zh": "永久保留的备份不会被精简或删除。",
+      "text": "Las copias que conservas siempre nunca se depuran ni se eliminan."
+    },
+    "SaveBackups.PageTexts.Lines.ladNow": {
+      "en": "Today",
+      "zh": "今天",
+      "text": "Hoy"
+    },
+    "SaveBackups.PageTexts.Lines.ladOld": {
+      "en": "Older",
+      "zh": "更早",
+      "text": "Más antiguas"
+    },
+    "SaveBackups.PageTexts.Lines.maxMb": {
+      "en": "Space limit for all backups",
+      "zh": "所有备份的空间上限",
+      "text": "Límite de espacio para todas las copias"
+    },
+    "SaveBackups.PageTexts.Lines.maxMb.hint": {
+      "en": "When it fills up, the trash is emptied first, then the oldest automatic backups are deleted. 0 means no limit.",
+      "zh": "满了以后先清空回收站，再删除最旧的自动备份。0 表示不限。",
+      "text": "Cuando se llena, primero se vacía la papelera y luego se eliminan las copias automáticas más antiguas. 0 significa sin límite."
+    },
+    "SaveBackups.PageTexts.Lines.binDays": {
+      "en": "The trash keeps things for",
+      "zh": "回收站保留",
+      "text": "La papelera guarda las cosas durante"
+    },
+    "SaveBackups.PageTexts.Lines.binDays.hint": {
+      "en": "0 keeps them until you empty it.",
+      "zh": "0 表示保留到你手动清空。",
+      "text": "0 las guarda hasta que la vacíes."
+    },
+    "SaveBackups.PageTexts.Lines.days": {
+      "en": "days",
+      "zh": "天",
+      "text": "días"
+    },
+    "SaveBackups.PageTexts.Lines.mb": {
+      "en": "MB",
+      "zh": "MB",
+      "text": "MB"
+    },
+    "SaveBackups.PageTexts.Lines.folder": {
+      "en": "Backup folder",
+      "zh": "备份文件夹",
+      "text": "Carpeta de copias"
+    },
+    "SaveBackups.PageTexts.Lines.folder.hint": {
+      "en": "Outside the game's Saves folder, so Steam Cloud never touches it. Leave it empty for the default.",
+      "zh": "在游戏的存档文件夹之外，Steam 云不会碰它。留空就是默认位置。",
+      "text": "Fuera de la carpeta Saves del juego, para que Steam Cloud nunca la toque. Déjalo vacío para usar la predeterminada."
+    },
+    "SaveBackups.PageTexts.Lines.second": {
+      "en": "Second copy",
+      "zh": "第二份副本",
+      "text": "Segunda copia"
+    },
+    "SaveBackups.PageTexts.Lines.second.hint": {
+      "en": "Every backup is copied here too, for example to another drive, a USB stick, OneDrive or Dropbox. Leave it empty for no second copy.",
+      "zh": "每个备份也会复制一份到这里，比如另一块硬盘、U 盘、OneDrive 或 Dropbox。留空就是不复制。",
+      "text": "Cada copia de seguridad se guarda también aquí, por ejemplo en otra unidad, una memoria USB, OneDrive o Dropbox. Déjalo vacío para no hacer una segunda copia."
+    },
+    "SaveBackups.PageTexts.Lines.setPath": {
+      "en": "Set",
+      "zh": "设置",
+      "text": "Fijar"
+    },
+    "SaveBackups.PageTexts.Lines.cloudNote": {
+      "en": "Steam Cloud only syncs the game's Saves folder, so your backups stay on this PC. Set a second copy if you want them somewhere else too.",
+      "zh": "Steam 云只同步游戏的存档文件夹，所以备份只在这台电脑上。想在别处也留一份，就设置第二份副本。",
+      "text": "Steam Cloud solo sincroniza la carpeta Saves del juego, así que tus copias se quedan en este PC. Configura una segunda copia si también las quieres en otro sitio."
+    },
+    "SaveBackups.PageTexts.Lines.keyRow": {
+      "en": "Back up now key",
+      "zh": "立即备份按键",
+      "text": "Tecla para hacer copia ahora"
+    },
+    "SaveBackups.PageTexts.Lines.keyRow.hint": {
+      "en": "Saves the run and backs it up. Click, then press a key. Backspace clears it.",
+      "zh": "保存当前这局并备份。点击后按下按键，退格键清除。",
+      "text": "Guarda la partida y hace una copia. Haz clic y luego pulsa una tecla. Retroceso la borra."
+    },
+    "SaveBackups.PageTexts.Lines.keyNone": {
+      "en": "None",
+      "zh": "无",
+      "text": "Ninguna"
+    },
+    "SaveBackups.PageTexts.Lines.keyPress": {
+      "en": "Press a key",
+      "zh": "请按键",
+      "text": "Pulsa una tecla"
+    },
+    "SaveBackups.PageTexts.Lines.pics": {
+      "en": "Take a picture with each backup",
+      "zh": "每次备份时截图",
+      "text": "Hacer una captura con cada copia"
+    },
+    "SaveBackups.PageTexts.Lines.pics.hint": {
+      "en": "Only for backups made while you play.",
+      "zh": "只限游玩时做的备份。",
+      "text": "Solo en las copias hechas mientras juegas."
+    },
+    "SaveBackups.PageTexts.Lines.verify": {
+      "en": "Check every backup after writing it",
+      "zh": "写入后检查每个备份",
+      "text": "Comprobar cada copia después de escribirla"
+    },
+    "SaveBackups.PageTexts.Lines.verify.hint": {
+      "en": "Each backup is read back, so a broken copy never counts as a backup.",
+      "zh": "每个备份都会回读一遍，坏掉的副本不会被当成备份。",
+      "text": "Se vuelve a leer cada copia, para que una dañada nunca cuente como copia de seguridad."
+    },
+    "SaveBackups.PageTexts.Lines.warnBehind": {
+      "en": "Warn me when a save goes back in time",
+      "zh": "存档变旧时提醒我",
+      "text": "Avisarme cuando una partida retroceda en el tiempo"
+    },
+    "SaveBackups.PageTexts.Lines.warnBehind.hint": {
+      "en": "For example after Steam Cloud puts back an older copy.",
+      "zh": "比如 Steam 云放回了旧存档。",
+      "text": "Por ejemplo, cuando Steam Cloud recupera una copia más antigua."
+    },
+    "SaveBackups.PageTexts.Lines.snapsRow": {
+      "en": "Show the game's day snapshots",
+      "zh": "显示游戏的每日快照",
+      "text": "Mostrar las instantáneas diarias del juego"
+    },
+    "SaveBackups.PageTexts.Lines.snapsRow.hint": {
+      "en": "Adds the Day snapshots tab to each save.",
+      "zh": "在每个存档里显示「每日快照」标签。",
+      "text": "Añade la pestaña «Instantáneas diarias» a cada partida."
+    },
+    "SaveBackups.PageTexts.Lines.replaceScreen": {
+      "en": "Open the save manager from the Load button",
+      "zh": "点击「读取」时打开存档管理",
+      "text": "Abrir el gestor de partidas con el botón Cargar"
+    },
+    "SaveBackups.PageTexts.Lines.replaceScreen.hint": {
+      "en": "Off opens the default Load screen.",
+      "zh": "关闭后打开默认的读取画面。",
+      "text": "Desactivado, se abre la pantalla de carga predeterminada."
+    },
+    "SaveBackups.PageTexts.Lines.toasts": {
+      "en": "Show a message for each automatic backup",
+      "zh": "每次自动备份时显示提示",
+      "text": "Mostrar un mensaje con cada copia automática"
+    },
+    "SaveBackups.PageTexts.Lines.uiScale": {
+      "en": "Window size",
+      "zh": "窗口大小",
+      "text": "Tamaño de la ventana"
+    },
+    "SaveBackups.PageTexts.Lines.uiScale.hint": {
+      "en": "From 75 to 200. At 0 it follows the UI size set in Exiled's Toolkit.",
+      "zh": "范围 75 到 200。设为 0 时跟随 Exiled's Toolkit 的界面大小。",
+      "text": "De 75 a 200. En 0 usa el tamaño de interfaz configurado en Exiled's Toolkit."
+    },
+    "SaveBackups.PageTexts.Lines.percent": {
+      "en": "%",
+      "zh": "%",
+      "text": "%"
+    },
+    "SaveBackups.PageTexts.Lines.footRun": {
+      "en": "To load a save or start a new game, quit to the title screen first.",
+      "zh": "要读取存档或开始新游戏，请先退回标题画面。",
+      "text": "Para cargar una partida o empezar una nueva, sal antes a la pantalla de título."
+    },
+    "SaveBackups.PageTexts.Lines.defaultLoad": {
+      "en": "Default Load screen",
+      "zh": "默认读取画面",
+      "text": "Pantalla de carga predeterminada"
+    },
+    "SaveBackups.PageTexts.Lines.ago.now": {
+      "en": "just now",
+      "zh": "刚刚",
+      "text": "ahora mismo"
+    },
+    "SaveBackups.PageTexts.Lines.ago.min": {
+      "en": "{0} min ago",
+      "zh": "{0} 分钟前",
+      "text": "hace {0} min"
+    },
+    "SaveBackups.PageTexts.Lines.ago.hour": {
+      "en": "{0} h ago",
+      "zh": "{0} 小时前",
+      "text": "hace {0} h"
+    },
+    "SaveBackups.PageTexts.Lines.ago.day": {
+      "en": "yesterday",
+      "zh": "昨天",
+      "text": "ayer"
+    },
+    "SaveBackups.PageTexts.Lines.noRuns": {
+      "en": "No saves yet.",
+      "zh": "还没有存档。",
+      "text": "Aún no hay partidas."
+    },
+    "SaveBackups.PageTexts.Lines.noPictureSnap": {
+      "en": "The game keeps no picture with its snapshots.",
+      "zh": "游戏的快照没有截图。",
+      "text": "El juego no guarda ninguna imagen con sus instantáneas."
+    },
+    "SaveBackups.PageTexts.Lines.reading": {
+      "en": "Reading the save...",
+      "zh": "正在读取存档...",
+      "text": "Leyendo la partida..."
+    },
+    "SaveBackups.PageTexts.Lines.untilEmptied": {
+      "en": "Kept until you empty the trash",
+      "zh": "保留到你清空回收站",
+      "text": "Se guarda hasta que vacíes la papelera"
+    },
+    "SaveBackups.PageTexts.Lines.binIntroKeep": {
+      "en": "Deleted saves and removed backups wait here until you empty the trash. Backups that get thinned out land here too.",
+      "zh": "删除的存档和备份会一直留在这里，直到你清空回收站。被精简掉的备份也会先放到这里。",
+      "text": "Las partidas y copias eliminadas esperan aquí hasta que vacíes la papelera. Las copias depuradas también acaban aquí."
+    },
+    "SaveBackups.PageTexts.Lines.openNow": {
+      "en": "Open the backup folder",
+      "zh": "打开备份文件夹",
+      "text": "Abrir la carpeta de copias"
+    },
+    "SaveBackups.PageTexts.Lines.footNone": {
+      "en": "No backups yet. The first ones are made the next time you play.",
+      "zh": "还没有备份。下次游玩时会自动开始备份。",
+      "text": "Aún no hay copias. Las primeras se hacen la próxima vez que juegues."
+    },
+    "SaveBackups.PageTexts.Lines.deleteForGood": {
+      "en": "{0} and all its backups are deleted for good.",
+      "zh": "「{0}」和它的所有备份将被永久删除。",
+      "text": "{0} y todas sus copias se eliminan para siempre."
+    },
+    "SaveBackups.PageTexts.Lines.looking": {
+      "en": "Looking in the folder...",
+      "zh": "正在查看文件夹...",
+      "text": "Mirando en la carpeta..."
+    },
+    "SaveBackups.PageTexts.Lines.importNone": {
+      "en": "Nothing in the folder yet.",
+      "zh": "文件夹里还没有文件。",
+      "text": "Aún no hay nada en la carpeta."
+    },
+    "SaveBackups.PageTexts.Lines.playTime": {
+      "en": "{0} h {1} m",
+      "zh": "{0} 小时 {1} 分",
+      "text": "{0} h {1} min"
+    },
+    "SaveBackups.PageTexts.Lines.decoPlaying": {
+      "en": "Playing {0}",
+      "zh": "正在游玩 {0}",
+      "text": "Jugando: {0}"
+    },
+    "SaveBackups.PageTexts.Lines.autoOff": {
+      "en": "Every automatic backup is turned off, so this save is only backed up when you do it yourself.",
+      "zh": "所有自动备份都已关闭，只有你手动备份时才会备份此存档。",
+      "text": "Todas las copias automáticas están desactivadas, así que esta partida solo tiene copia cuando la haces tú."
+    },
+    "SaveBackups.PageTexts.Lines.allItems": {
+      "en": "Show all {0}",
+      "zh": "显示全部 {0} 项",
+      "text": "Mostrar todo ({0})"
+    },
+    "SaveBackups.PageTexts.Lines.searchBin": {
+      "en": "Search the trash",
+      "zh": "搜索回收站",
+      "text": "Buscar en la papelera"
+    },
+    "SaveBackups.PageTexts.Lines.noBin": {
+      "en": "Nothing matches.",
+      "zh": "没有匹配项。",
+      "text": "Sin coincidencias."
+    },
+    "SaveBackups.PageTexts.Counts.saves.One": {
+      "en": "{0} save",
+      "zh": "{0} 个存档",
+      "text": "{0} partida"
+    },
+    "SaveBackups.PageTexts.Counts.saves.Many": {
+      "en": "{0} saves",
+      "zh": "{0} 个存档",
+      "text": "{0} partidas",
+      "counts": {
+        "one": "{0} partida",
+        "other": "{0} partidas"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.backups.One": {
+      "en": "{0} backup",
+      "zh": "{0} 个备份",
+      "text": "{0} copia"
+    },
+    "SaveBackups.PageTexts.Counts.backups.Many": {
+      "en": "{0} backups",
+      "zh": "{0} 个备份",
+      "text": "{0} copias",
+      "counts": {
+        "one": "{0} copia",
+        "other": "{0} copias"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.exportAll.Many": {
+      "en": "All {0} backups",
+      "zh": "全部 {0} 个备份",
+      "text": "Las {0} copias",
+      "counts": {
+        "one": "{0} copia",
+        "other": "Las {0} copias"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.daysLeft.One": {
+      "en": "{0} day left",
+      "zh": "还剩 {0} 天",
+      "text": "Queda {0} día"
+    },
+    "SaveBackups.PageTexts.Counts.daysLeft.Many": {
+      "en": "{0} days left",
+      "zh": "还剩 {0} 天",
+      "text": "Quedan {0} días",
+      "counts": {
+        "one": "Queda {0} día",
+        "other": "Quedan {0} días"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.ago.days.One": {
+      "en": "{0} day ago",
+      "zh": "{0} 天前",
+      "text": "hace {0} día"
+    },
+    "SaveBackups.PageTexts.Counts.ago.days.Many": {
+      "en": "{0} days ago",
+      "zh": "{0} 天前",
+      "text": "hace {0} días",
+      "counts": {
+        "one": "hace {0} día",
+        "other": "hace {0} días"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.setNavSub.1.One": {
+      "en": "{0} day, then daily",
+      "zh": "{0} 天全留，之后每天一个",
+      "text": "{0} día, luego una al día"
+    },
+    "SaveBackups.PageTexts.Counts.setNavSub.1.Many": {
+      "en": "{0} days, then daily",
+      "zh": "{0} 天全留，之后每天一个",
+      "text": "{0} días, luego una al día",
+      "counts": {
+        "one": "{0} día, luego una al día",
+        "other": "{0} días, luego una al día"
+      }
+    },
+    "SaveBackups.PageTexts.Counts.binIntro.One": {
+      "en": "Deleted saves and removed backups wait here for {0} day, then they are gone for good. Backups that get thinned out land here too.",
+      "zh": "删除的存档和备份会在这里保留 {0} 天，之后永久删除。被精简掉的备份也会先放到这里。",
+      "text": "Las partidas y copias eliminadas esperan aquí {0} día y luego desaparecen para siempre. Las copias depuradas también acaban aquí."
+    },
+    "SaveBackups.PageTexts.Counts.binIntro.Many": {
+      "en": "Deleted saves and removed backups wait here for {0} days, then they are gone for good. Backups that get thinned out land here too.",
+      "zh": "删除的存档和备份会在这里保留 {0} 天，之后永久删除。被精简掉的备份也会先放到这里。",
+      "text": "Las partidas y copias eliminadas esperan aquí {0} días y luego desaparecen para siempre. Las copias depuradas también acaban aquí.",
+      "counts": {
+        "one": "Las partidas y copias eliminadas esperan aquí {0} día y luego desaparecen para siempre. Las copias depuradas también acaban aquí.",
+        "other": "Las partidas y copias eliminadas esperan aquí {0} días y luego desaparecen para siempre. Las copias depuradas también acaban aquí."
+      }
+    },
+    "SaveBackups.PageTexts.Counts.deleteSave.One": {
+      "en": "{1} and its backup go to the trash.",
+      "zh": "「{1}」和它的备份会移到回收站。",
+      "text": "{1} y su copia van a la papelera."
+    },
+    "SaveBackups.PageTexts.Counts.deleteSave.Many": {
+      "en": "{1} and its {0} backups go to the trash.",
+      "zh": "「{1}」和它的 {0} 个备份会移到回收站。",
+      "text": "{1} y sus {0} copias van a la papelera.",
+      "counts": {
+        "one": "{1} y su {0} copia van a la papelera.",
+        "other": "{1} y sus {0} copias van a la papelera."
+      }
+    },
+    "SaveBackups.PageTexts.Counts.trashDays.One": {
+      "en": "Anything in the trash can be put back for {0} day.",
+      "zh": "{0} 天内都可以还原。",
+      "text": "Todo lo que hay en la papelera se puede recuperar durante {0} día."
+    },
+    "SaveBackups.PageTexts.Counts.trashDays.Many": {
+      "en": "Anything in the trash can be put back for {0} days.",
+      "zh": "{0} 天内都可以还原。",
+      "text": "Todo lo que hay en la papelera se puede recuperar durante {0} días.",
+      "counts": {
+        "one": "Todo lo que hay en la papelera se puede recuperar durante {0} día.",
+        "other": "Todo lo que hay en la papelera se puede recuperar durante {0} días."
+      }
+    },
+    "SaveBackups.PageTexts.Counts.footWarn.One": {
+      "en": "{0} save needs a look.",
+      "zh": "有 {0} 个存档需要查看。",
+      "text": "{0} partida por revisar."
+    },
+    "SaveBackups.PageTexts.Counts.footWarn.Many": {
+      "en": "{0} saves need a look.",
+      "zh": "有 {0} 个存档需要查看。",
+      "text": "{0} partidas por revisar.",
+      "counts": {
+        "one": "{0} partida por revisar.",
+        "other": "{0} partidas por revisar."
+      }
+    },
+    "SaveBackups.PageTexts.Counts.footOk.One": {
+      "en": "Your save is backed up. Newest backup: {1} ({2}).",
+      "zh": "存档已有备份。最新备份：{1}（{2}）。",
+      "text": "Tu partida tiene copia de seguridad. Última copia: {1} ({2})."
+    },
+    "SaveBackups.PageTexts.Counts.footOk.Many": {
+      "en": "All {0} saves are backed up. Newest backup: {1} ({2}).",
+      "zh": "全部 {0} 个存档都有备份。最新备份：{1}（{2}）。",
+      "text": "Las {0} partidas tienen copia de seguridad. Última copia: {1} ({2}).",
+      "counts": {
+        "one": "{0} partida tiene copia de seguridad. Última copia: {1} ({2}).",
+        "other": "Las {0} partidas tienen copia de seguridad. Última copia: {1} ({2})."
+      }
+    },
+    "SaveBackups.PageTexts.Counts.footSome.One": {
+      "en": "{0} of {1} saves is backed up. Newest backup: {2} ({3}).",
+      "zh": "{1} 个存档中有 {0} 个已备份。最新备份：{2}（{3}）。",
+      "text": "{0} de {1} partidas tiene copia de seguridad. Última copia: {2} ({3})."
+    },
+    "SaveBackups.PageTexts.Counts.footSome.Many": {
+      "en": "{0} of {1} saves are backed up. Newest backup: {2} ({3}).",
+      "zh": "{1} 个存档中有 {0} 个已备份。最新备份：{2}（{3}）。",
+      "text": "{0} de {1} partidas tienen copia de seguridad. Última copia: {2} ({3}).",
+      "counts": {
+        "one": "{0} de {1} partidas tiene copia de seguridad. Última copia: {2} ({3}).",
+        "other": "{0} de {1} partidas tienen copia de seguridad. Última copia: {2} ({3})."
+      }
+    },
+    "SaveBackups.Texts.Source": {
+      "en": "Save Backups",
+      "zh": "存档备份",
+      "text": "Save Backups"
+    },
+    "SaveBackups.Texts.BackedUp": {
+      "en": "Backed up {0}, day {1}.",
+      "zh": "已备份「{0}」，第 {1} 天。",
+      "text": "Copia hecha de {0}, día {1}."
+    },
+    "SaveBackups.Texts.NotNow": {
+      "en": "The game is busy, try again in a moment.",
+      "zh": "游戏正忙，请稍后再试。",
+      "text": "El juego está ocupado, inténtalo de nuevo en un momento."
+    },
+    "SaveBackups.Texts.NoRun": {
+      "en": "There is no run to back up.",
+      "zh": "当前没有可备份的存档。",
+      "text": "No hay ninguna partida en curso de la que hacer copia."
+    },
+    "SaveBackups.Texts.Failed": {
+      "en": "Something went wrong. See BepInEx/save-backups.log for details.",
+      "zh": "出错了，详见 BepInEx/save-backups.log。",
+      "text": "Algo ha salido mal. Consulta los detalles en BepInEx/save-backups.log."
+    },
+    "SaveBackups.Texts.Restored": {
+      "en": "Restored {0} to day {1}.",
+      "zh": "已将「{0}」恢复到第 {1} 天。",
+      "text": "Partida restaurada al día {1}: {0}."
+    },
+    "SaveBackups.Texts.Deleted": {
+      "en": "Deleted {0}. Its backups are kept under Deleted saves.",
+      "zh": "已删除「{0}」。它的备份保留在「已删除的存档」中。",
+      "text": "Partida eliminada: {0}. Sus copias se guardan en «Partidas eliminadas»."
+    },
+    "SaveBackups.Texts.BroughtBack": {
+      "en": "{0} is back in your saves.",
+      "zh": "「{0}」已回到存档列表。",
+      "text": "{0} vuelve a estar entre tus partidas."
+    },
+    "SaveBackups.Texts.Behind": {
+      "en": "{0} is behind its last backup (day {1}). Steam Cloud may have put back an older copy. Open Load to restore it.",
+      "zh": "「{0}」比最近的备份（第 {1} 天）更旧，可能是 Steam 云同步换回了旧存档。打开「读取存档」即可恢复。",
+      "text": "{0} va por detrás de su última copia (día {1}). Puede que Steam Cloud haya recuperado una copia más antigua. Abre Cargar para restaurarla."
+    },
+    "SaveBackups.Texts.CopyName": {
+      "en": "{0} (day {1} copy)",
+      "zh": "{0}（第 {1} 天副本）",
+      "text": "{0} (copia del día {1})"
+    },
+    "SaveBackups.Texts.Copied": {
+      "en": "Copied as a new save: {0}.",
+      "zh": "已复制为新存档：「{0}」。",
+      "text": "Copiada como partida nueva: {0}."
+    },
+    "SaveBackups.Texts.Exported": {
+      "en": "Exported to {0}",
+      "zh": "已导出到 {0}",
+      "text": "Exportado a {0}"
+    },
+    "SaveBackups.Texts.Imported": {
+      "en": "Imported {0} backup(s).",
+      "zh": "已导入 {0} 个备份。",
+      "text": "Copias importadas: {0}."
+    },
+    "SaveBackups.Texts.ImportedSome": {
+      "en": "Imported {0} backup(s). {1} file(s) could not be imported, see BepInEx/save-backups.log.",
+      "zh": "已导入 {0} 个备份。有 {1} 个文件无法导入，详见 BepInEx/save-backups.log。",
+      "text": "Copias importadas: {0}. Archivos que no se pudieron importar: {1}. Consulta BepInEx/save-backups.log."
+    },
+    "SaveBackups.Texts.NothingToImport": {
+      "en": "Nothing to import. Put .slsave files in {0} and press Import again.",
+      "zh": "没有可导入的文件。请把 .slsave 文件放进 {0}，然后再点一次「导入」。",
+      "text": "No hay nada que importar. Pon archivos .slsave en {0} y pulsa Importar otra vez."
+    },
+    "SaveBackups.Texts.Renamed": {
+      "en": "Renamed to {0}.",
+      "zh": "已改名为「{0}」。",
+      "text": "Nuevo nombre: {0}."
+    },
+    "SaveBackups.Texts.DuplicateName": {
+      "en": "{0} (copy)",
+      "zh": "{0}（副本）",
+      "text": "{0} (copia)"
+    },
+    "SaveBackups.Texts.PutBack": {
+      "en": "Put back in the list of {0}.",
+      "zh": "已放回「{0}」的还原点列表。",
+      "text": "Devuelta a la lista de {0}."
+    },
+    "SaveBackups.Texts.BinDeleted": {
+      "en": "Deleted for good.",
+      "zh": "已永久删除。",
+      "text": "Eliminado para siempre."
+    },
+    "SaveBackups.Texts.BinEmptied": {
+      "en": "The trash is empty. {0} backup(s) deleted for good.",
+      "zh": "回收站已清空，永久删除了 {0} 个备份。",
+      "text": "La papelera está vacía. Copias eliminadas para siempre: {0}."
+    },
+    "SaveBackups.Texts.SettingRefused": {
+      "en": "That setting could not be changed: {0}",
+      "zh": "无法修改这项设置：{0}",
+      "text": "No se pudo cambiar ese ajuste: {0}"
+    },
+    "SaveBackups.Texts.SnapCopied": {
+      "en": "The game's snapshot of day {0} is now a new save: {1}.",
+      "zh": "游戏的第 {0} 天快照已成为新存档：「{1}」。",
+      "text": "La instantánea del juego del día {0} ahora es una partida nueva: {1}."
+    },
+    "SaveBackups.Texts.ImportedSave": {
+      "en": "Added {0} as a new save.",
+      "zh": "已添加为新存档：「{0}」。",
+      "text": "Añadida como partida nueva: {0}."
+    },
+    "SaveBackups.Texts.MirrorFailed": {
+      "en": "The second copy could not be written: {0}",
+      "zh": "无法写入第二份备份：{0}",
+      "text": "No se pudo escribir la segunda copia: {0}"
+    },
+    "SaveBackups.Texts.VerifyFailed": {
+      "en": "A backup did not match the save and was not kept. See BepInEx/save-backups.log.",
+      "zh": "有一个备份与存档不一致，未保留。详见 BepInEx/save-backups.log。",
+      "text": "Una copia no coincidía con la partida y no se ha conservado. Consulta BepInEx/save-backups.log."
+    },
+    "SaveBackups.Texts.NoPicture": {
+      "en": "No picture this time: {0}",
+      "zh": "这次没有拍到画面：{0}",
+      "text": "Esta vez no hay imagen: {0}"
+    },
+    "SaveBackups.Texts.InRunBlocked": {
+      "en": "Not while you are playing this save. Quit to the title screen first.",
+      "zh": "正在游玩这个存档时不能这样做。请先返回标题画面。",
+      "text": "No se puede mientras juegas esta partida. Sal antes a la pantalla de título."
+    },
+    "SaveBackups.Texts.NotANumber": {
+      "en": "Type a whole number from {0} to {1}. The setting was not changed.",
+      "zh": "请输入 {0} 到 {1} 之间的整数，设置未更改。",
+      "text": "Escribe un número entero de {0} a {1}. El ajuste no se ha cambiado."
+    },
+    "SaveBackups.Texts.NotAFolder": {
+      "en": "Type a full folder path, like D:/Backups. The setting was not changed.",
+      "zh": "请输入完整的文件夹路径，例如 D:/Backups，设置未更改。",
+      "text": "Escribe la ruta completa de una carpeta, como D:/Backups. El ajuste no se ha cambiado."
+    },
+    "SaveBackups.Texts.NotAKey": {
+      "en": "Pick one key, like F8. The setting was not changed.",
+      "zh": "请选择一个按键，例如 F8，设置未更改。",
+      "text": "Elige una sola tecla, como F8. El ajuste no se ha cambiado."
+    },
+    "SaveBackups.Texts.NotAValue": {
+      "en": "That value doesn't work for this setting. The setting was not changed.",
+      "zh": "这个值不适用于这项设置，设置未更改。",
+      "text": "Ese valor no sirve para este ajuste. El ajuste no se ha cambiado."
+    },
+    "SaveBackups.about.Name": {
+      "en": "Save Backups",
+      "zh": "存档备份",
+      "text": "Save Backups"
+    },
+    "SaveBackups.about.Description": {
+      "en": "Backs up every save automatically each morning, when you quit, before a rebirth, an expedition or a zombie wave, and at an ending. The backups are kept where Steam Cloud can't touch them, each with a picture of the game. The Load button opens a save manager with each survivor's portrait and a timeline of backups, where you can compare a backup with now, restore it as a new save or over the old one, bring things back from the trash, and export or import saves. The pause menu gets a Back up now button.",
+      "zh": "每天早上、退出时、重生前、探索前、尸潮前和到达结局时自动备份所有存档。备份放在 Steam 云同步碰不到的地方，每个都附带一张游戏画面。「读取存档」按钮会打开存档管理，显示每位角色的头像和备份时间线，可以与当前对比、恢复为新存档或覆盖原存档、从回收站找回，以及导出和导入存档。暂停菜单会多出「立即备份」按钮。",
+      "text": "Hace copias de seguridad de todas las partidas automáticamente cada mañana, al salir, antes de renacer, de una expedición o de una oleada de zombis, y en un final. Las copias se guardan donde Steam Cloud no puede tocarlas, cada una con una imagen del juego. El botón Cargar abre un gestor de partidas con el retrato de cada superviviente y una línea de tiempo de las copias, donde puedes comparar una copia con el estado actual, restaurarla como partida nueva o encima de la anterior, recuperar cosas de la papelera, y exportar o importar partidas. El menú de pausa incluye un botón «Hacer copia ahora»."
+    },
+    "SaveBackups.config.Backups.Folder": {
+      "en": "Folder the backups are kept in. Empty, the default, keeps them in the game's folder (LocalLow/LLS/SLGame/SaveBackups), next to Saves but out of Steam Cloud.",
+      "zh": "备份存放的文件夹。留空（默认）则放在游戏的数据文件夹（LocalLow/LLS/SLGame/SaveBackups），与 Saves 相邻，但不会被 Steam 云同步。",
+      "text": "Carpeta donde se guardan las copias. Vacío, el valor predeterminado, las guarda en la carpeta del juego (LocalLow/LLS/SLGame/SaveBackups), junto a Saves pero fuera de Steam Cloud."
+    },
+    "SaveBackups.config.Backups.SecondFolder": {
+      "en": "A second folder that gets a copy of every backup, such as another drive or a synced folder. Empty, the default, keeps one copy.",
+      "zh": "第二个文件夹，每个备份都会再复制一份到这里，例如另一块硬盘或同步文件夹。留空（默认）则只保留一份。",
+      "text": "Una segunda carpeta que recibe un duplicado de cada copia, como otra unidad o una carpeta sincronizada. Vacío, el valor predeterminado, guarda un solo ejemplar."
+    },
+    "SaveBackups.config.Backups.OnMorning": {
+      "en": "Back up the run each morning, right after the game saves.",
+      "zh": "每天早上游戏自动存档后，备份当前存档。",
+      "text": "Hace una copia de la partida cada mañana, justo después de que el juego guarde."
+    },
+    "SaveBackups.config.Backups.OnQuit": {
+      "en": "Back up the run when you quit to the title screen or close the game.",
+      "zh": "返回标题画面或关闭游戏时，备份当前存档。",
+      "text": "Hace una copia de la partida cuando sales a la pantalla de título o cierras el juego."
+    },
+    "SaveBackups.config.Backups.BeforeRebirth": {
+      "en": "Back up the run right before a rebirth rolls it back.",
+      "zh": "在重生让存档回退之前，备份当前存档。",
+      "text": "Hace una copia de la partida justo antes de que renacer la haga retroceder."
+    },
+    "SaveBackups.config.Backups.BeforeExpedition": {
+      "en": "Back up the run right before the survivor sets out on an expedition. The game saves first when it can.",
+      "zh": "幸存者出发探索之前，备份当前存档。可以存档时会先让游戏存档。",
+      "text": "Hace una copia de la partida justo antes de que el superviviente salga de expedición. El juego guarda antes si puede."
+    },
+    "SaveBackups.config.Backups.BeforeWave": {
+      "en": "Back up the run right before a zombie wave starts, once a day. The game saves first when it can.",
+      "zh": "尸潮开始之前备份当前存档，每天一次。可以存档时会先让游戏存档。",
+      "text": "Hace una copia de la partida justo antes de que empiece una oleada de zombis, una vez al día. El juego guarda antes si puede."
+    },
+    "SaveBackups.config.Backups.AtEnding": {
+      "en": "Back up the run when it reaches an ending and the game saved your choice, so you can restore it and try another ending.",
+      "zh": "存档到达结局、游戏保存你的选择时备份，之后可以恢复它去尝试其他结局。",
+      "text": "Hace una copia de la partida cuando llega a un final y el juego ha guardado tu elección, para que puedas restaurarla y probar otro final."
+    },
+    "SaveBackups.config.Backups.BeforeModUpdates": {
+      "en": "Back up your saves when the Mod Manager is about to install mod updates: the run you are playing, or every save on the title screen.",
+      "zh": "Mod Manager 安装模组更新之前备份存档：游戏中备份当前存档，在标题画面则备份所有存档。",
+      "text": "Hace una copia de tus partidas cuando Mod Manager está a punto de instalar actualizaciones de mods: de la partida que estás jugando o, en la pantalla de título, de todas."
+    },
+    "SaveBackups.config.Backups.OnTimer": {
+      "en": "Also back up the run after every TimerMinutes minutes of play. The game saves first.",
+      "zh": "每游玩 TimerMinutes 分钟也备份一次当前存档。备份前会先让游戏存档。",
+      "text": "Hace también una copia de la partida cada TimerMinutes minutos de juego. El juego guarda antes."
+    },
+    "SaveBackups.config.Backups.TimerMinutes": {
+      "en": "Minutes of play between timer backups, when OnTimer is on.",
+      "zh": "开启 OnTimer 时，两次定时备份之间的游玩分钟数。",
+      "text": "Minutos de juego entre las copias del temporizador, cuando OnTimer está activado."
+    },
+    "SaveBackups.config.Backups.TakePictures": {
+      "en": "Take a picture of the game with each backup made while you play, shown in the save manager.",
+      "zh": "游玩时每次备份都会拍一张游戏画面，在存档管理中显示。",
+      "text": "Hace una captura del juego con cada copia hecha mientras juegas, y la muestra en el gestor de partidas."
+    },
+    "SaveBackups.config.Backups.Verify": {
+      "en": "Read each backup back and compare it with the save before it counts as made. A copy that does not match is not kept.",
+      "zh": "每次备份后都会读回并与存档比对，一致才算完成。不一致的副本不会保留。",
+      "text": "Vuelve a leer cada copia y la compara con la partida antes de darla por hecha. Una copia que no coincide no se conserva."
+    },
+    "SaveBackups.config.Controls.BackupKey": {
+      "en": "Key that saves the run you are playing and backs it up, like the Back up now button in the pause menu. It only works in a run, when the game can save. None, the default, leaves it unbound.",
+      "zh": "在游戏中按下此键会先保存当前存档，再备份它，与暂停菜单里的「立即备份」按钮相同。只在可以存档的时候有效。默认为 None，即不绑定按键。",
+      "text": "Tecla que guarda la partida que estás jugando y hace una copia, como el botón «Hacer copia ahora» del menú de pausa. Solo funciona durante una partida, cuando el juego puede guardar. None, el valor predeterminado, la deja sin asignar."
+    },
+    "SaveBackups.config.Interface.UiScale": {
+      "en": "How big the save manager is drawn, in percent, from 75 to 200. At 0 it follows the UI size set in Exiled's Toolkit (its UiScale). The save manager nearly fills the screen, so above about 105 it stops at the biggest size that still fits.",
+      "zh": "存档管理的显示大小（百分比），范围 75 到 200。设为 0 时跟随 Exiled's Toolkit 的界面大小设置（它的 UiScale）。存档管理几乎占满屏幕，所以超过 105 左右后只会以能完整显示的最大尺寸显示。",
+      "text": "Tamaño del gestor de partidas, en porcentaje, de 75 a 200. En 0 usa el tamaño de interfaz configurado en Exiled's Toolkit (su UiScale). El gestor de partidas ocupa casi toda la pantalla, así que por encima de 105, más o menos, se queda en el tamaño más grande que aún cabe."
+    },
+    "SaveBackups.config.Keep.Morning": {
+      "en": "How many morning backups each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个早上的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Cuántas copias de la mañana conserva cada partida. Las más antiguas van a la papelera cuando se hace una nueva. Las copias fijadas no cuentan. 0 significa conservarlas todas."
+    },
+    "SaveBackups.config.Keep.Quit": {
+      "en": "How many backups made when you quit each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个退出时的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Cuántas copias hechas al salir conserva cada partida. Las más antiguas van a la papelera cuando se hace una nueva. Las copias fijadas no cuentan. 0 significa conservarlas todas."
+    },
+    "SaveBackups.config.Keep.Rebirth": {
+      "en": "How many backups made before a rebirth each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个重生前的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Cuántas copias hechas antes de renacer conserva cada partida. Las más antiguas van a la papelera cuando se hace una nueva. Las copias fijadas no cuentan. 0 significa conservarlas todas."
+    },
+    "SaveBackups.config.Keep.Manual": {
+      "en": "How many backups you made yourself each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个手动备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Cuántas copias hechas por ti conserva cada partida. Las más antiguas van a la papelera cuando se hace una nueva. Las copias fijadas no cuentan. 0 significa conservarlas todas."
+    },
+    "SaveBackups.config.Keep.Safety": {
+      "en": "How many backups made before a restore or a delete each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个恢复或删除前的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Cuántas copias hechas antes de restaurar o eliminar conserva cada partida. Las más antiguas van a la papelera cuando se hace una nueva. Las copias fijadas no cuentan. 0 significa conservarlas todas."
+    },
+    "SaveBackups.config.Keep.Expedition": {
+      "en": "How many backups made before an expedition each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个探索前的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Cuántas copias hechas antes de una expedición conserva cada partida. Las más antiguas van a la papelera cuando se hace una nueva. Las copias fijadas no cuentan. 0 significa conservarlas todas."
+    },
+    "SaveBackups.config.Keep.Wave": {
+      "en": "How many backups made before a zombie wave each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个尸潮前的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Cuántas copias hechas antes de una oleada de zombis conserva cada partida. Las más antiguas van a la papelera cuando se hace una nueva. Las copias fijadas no cuentan. 0 significa conservarlas todas."
+    },
+    "SaveBackups.config.Keep.Ending": {
+      "en": "How many backups made at an ending each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个结局时的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Cuántas copias hechas en un final conserva cada partida. Las más antiguas van a la papelera cuando se hace una nueva. Las copias fijadas no cuentan. 0 significa conservarlas todas."
+    },
+    "SaveBackups.config.Keep.Timer": {
+      "en": "How many timer backups each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个定时备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Cuántas copias del temporizador conserva cada partida. Las más antiguas van a la papelera cuando se hace una nueva. Las copias fijadas no cuentan. 0 significa conservarlas todas."
+    },
+    "SaveBackups.config.Keep.Update": {
+      "en": "How many backups made before mod updates each save keeps. Older ones go to the trash when a new one is made. Pinned backups do not count. 0 means keep them all.",
+      "zh": "每个存档保留多少个模组更新前的备份。新备份完成后，更旧的会进入回收站，已固定的备份不计入。设为 0 表示全部保留。",
+      "text": "Cuántas copias hechas antes de actualizar mods conserva cada partida. Las más antiguas van a la papelera cuando se hace una nueva. Las copias fijadas no cuentan. 0 significa conservarlas todas."
+    },
+    "SaveBackups.config.Keep.KeepAllDays": {
+      "en": "Every backup from this many of the most recent days of play is kept. Older automatic backups are thinned to one a day (see DailyDays). 0 turns thinning off.",
+      "zh": "最近这么多个游戏日的备份全部保留。更早的自动备份会精简为每天一个（见 DailyDays）。设为 0 表示不精简。",
+      "text": "Se conservan todas las copias de los días de juego más recientes, tantos días como indique este número. Las copias automáticas más antiguas se reducen a una al día (consulta DailyDays). 0 desactiva la depuración."
+    },
+    "SaveBackups.config.Keep.DailyDays": {
+      "en": "After KeepAllDays, one backup a day is kept for this many more days of play. For older backups, the last one of each loop is kept when PerLoop is on. Thinned backups go to the trash.",
+      "zh": "超过 KeepAllDays 之后，再往前这么多个游戏日每天保留一个备份。更早的备份在开启 PerLoop 时每个轮回保留最后一个。被精简的备份会进入回收站。",
+      "text": "Después de KeepAllDays, se conserva una copia al día durante este número de días de juego más. De las copias más antiguas, se conserva la última de cada ciclo si PerLoop está activado. Las copias depuradas van a la papelera."
+    },
+    "SaveBackups.config.Keep.PerLoop": {
+      "en": "Past DailyDays, keep the last backup of each loop. False leaves them to the limit for each kind of backup.",
+      "zh": "超过 DailyDays 后，保留每个轮回的最后一个备份。设为 false 则交给各类备份的数量上限处理。",
+      "text": "Más allá de DailyDays, conserva la última copia de cada ciclo. En false, quedan sujetas al límite de cada tipo de copia."
+    },
+    "SaveBackups.config.Keep.MaxTotalMB": {
+      "en": "The most space all backups and the trash together may take, in MB. Past it, the trash is emptied oldest first, then the oldest backups go, automatic ones before your own. Pinned backups and each save's newest backup are always kept. 0 means no limit.",
+      "zh": "所有备份和回收站合计最多占用的空间（MB）。超出后先从最旧的开始清空回收站，再删除最旧的备份，自动备份先于手动备份。已固定的备份和每个存档最新的备份始终保留。设为 0 表示不限制。",
+      "text": "El espacio máximo que pueden ocupar todas las copias y la papelera juntas, en MB. Si se supera, se vacía la papelera empezando por lo más antiguo y luego se eliminan las copias más antiguas, las automáticas antes que las tuyas. Las copias fijadas y la última copia de cada partida se conservan siempre. 0 significa sin límite."
+    },
+    "SaveBackups.config.Keep.TrashDays": {
+      "en": "Days a removed backup, or a deleted save's backups, stay in the trash before they are deleted for good. 0 keeps them until you empty the trash.",
+      "zh": "被移除的备份以及已删除存档的备份在回收站中保留的天数，之后永久删除。设为 0 表示一直保留，直到手动清空回收站。",
+      "text": "Días que una copia eliminada, o las copias de una partida eliminada, pasan en la papelera antes de eliminarse para siempre. 0 las guarda hasta que vacíes la papelera."
+    },
+    "SaveBackups.config.Screen.ReplaceLoadScreen": {
+      "en": "The title screen's Load button opens the save manager, with every save's backups. Its Default Load screen button opens the game's list. False keeps the game's list.",
+      "zh": "标题画面的「读取存档」按钮会打开存档管理，显示每个存档的备份。其中的「默认读取画面」按钮可打开游戏原本的列表。设为 false 则使用游戏原本的列表。",
+      "text": "El botón Cargar de la pantalla de título abre el gestor de partidas, con las copias de todas las partidas. Su botón «Pantalla de carga predeterminada» abre la lista del juego. En false se mantiene la lista del juego."
+    },
+    "SaveBackups.config.Screen.WarnWhenBehind": {
+      "en": "Warn on the title screen when a save is older than its last backup, as when Steam Cloud put back an older copy.",
+      "zh": "当某个存档比它最近的备份更旧时（例如 Steam 云同步换回了旧存档），在标题画面提醒。",
+      "text": "Avisa en la pantalla de título cuando una partida es más antigua que su última copia, como cuando Steam Cloud ha recuperado una copia anterior."
+    },
+    "SaveBackups.config.Screen.ShowGameSnapshots": {
+      "en": "Show the game's day snapshots of a save in the save manager, where each can be copied out as a new save.",
+      "zh": "在存档管理中显示游戏的每日快照，每个快照都可以复制为新存档。",
+      "text": "Muestra en el gestor de partidas las instantáneas diarias que guarda el juego de una partida, donde cada una se puede copiar como partida nueva."
+    },
+    "SaveBackups.config.Toasts.AutoBackupToasts": {
+      "en": "Show a message for every automatic backup as well as the ones you make yourself.",
+      "zh": "除了手动备份，每次自动备份也显示提示。",
+      "text": "Muestra un mensaje con cada copia automática, además de con las que haces tú."
+    }
+  }
+}

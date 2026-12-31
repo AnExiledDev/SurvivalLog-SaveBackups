@@ -28,7 +28,7 @@ The game keeps one copy of each save, and Steam Cloud can quietly put back an ol
 [*][b]Esc[/b]: closes the save manager. In the search box or a note, it clears or closes that first.[/*]
 [/list]
 
-Works in English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations. The game has no French pack, so to get French, pick it in the Toolkit's Language setting.
+Works in English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations. The game has no French pack, so to get French, pick it in the Toolkit's Language setting.
 
 Backups are kept in [font=Courier New]AppData\LocalLow\LLS\SLGame\SaveBackups[/font], next to the game's Saves folder. Steam Cloud only syncs Saves, so the backups stay on this PC. Save Backups writes only one thing into a save: the maximum Life, Satiety, Morale and Stamina your survivor can reach, so the save manager can show them. Those numbers stay in the save if you remove the mod, and the game ignores them, so you can remove the mod at any time.
 
@@ -106,7 +106,7 @@ Open source under MIT: [url=https://github.com/AnExiledDev/SurvivalLog-SaveBacku
 
 备份保存在 [font=Courier New]AppData\LocalLow\LLS\SLGame\SaveBackups[/font]，与游戏的 Saves 文件夹相邻。Steam 云只同步 Saves，所以备份只留在这台电脑上。本模组只往存档里写入一样东西：角色生命、饱腹、心态和体力的上限，供存档管理显示。移除本模组后这些数字仍留在存档里，但游戏会忽略它们，所以你可以随时移除本模组。
 
-支持英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译。游戏没有法语翻译包，想用法语请在 Toolkit 的「Language」设置中选择。
+支持英文、中文、韩文、日文、俄文、法文和西班牙文。韩文、日文、俄文、法文和西班牙文是机器翻译。游戏没有法语翻译包，想用法语请在 Toolkit 的「Language」设置中选择。
 
 [size=5]已知问题[/size]
 [list]

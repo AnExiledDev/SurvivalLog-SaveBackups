@@ -5,8 +5,8 @@ Required items: Exiled's Toolkit (3857695440) and Mod Manager (3857707463).
 Description (Steam BBCode):
 [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3857711972][img]https://sldb.core-directive.com/media/steam/needs-bepinex.png?v=2[/img][/url]
 [img]https://sldb.core-directive.com/media/steam/save/2-changes-stay.png?v=2[/img]
-[img]https://sldb.core-directive.com/media/steam/languages-6.png?v=1[/img]
-[url=https://sldb.core-directive.com/mods/save-backups/]This mod's page and the install guide in your language / 中文模组页面和安装教程 / 한국어 설치 가이드 / 日本語の導入ガイド / Как установить (на русском) / Guide d'installation en français[/url]
+[img]https://sldb.core-directive.com/media/steam/languages-7.png?v=1[/img]
+[url=https://sldb.core-directive.com/mods/save-backups/]This mod's page and the install guide in your language / 中文模组页面和安装教程 / 한국어 설치 가이드 / 日本語の導入ガイド / Как установить (на русском) / Guide d'installation en français / Guía de instalación en español[/url]
 
 [h2]Before you subscribe[/h2]
 [list]
@@ -28,7 +28,7 @@ The game keeps one copy of each save, and Steam Cloud can quietly put back an ol
 [*][b]Steam Cloud check:[/b] if a save is suddenly behind its own last backup, you see both and keep either.[/*]
 [*][b]Trash, export and import:[/b] removed backups wait 30 days. Share a backup as a .slsave file.[/*]
 [*][b]Thinning and a size limit,[/b] 2 GB by default. Pinned backups are always kept.[/*]
-[*][b]Six languages:[/b] English, Chinese, Korean, Japanese, Russian and French. Korean, Japanese, Russian and French are machine translations. The game has no French pack, so to get French, pick it in Exiled's Toolkit's Language setting.[/*]
+[*][b]Seven languages:[/b] English, Chinese, Korean, Japanese, Russian, French and Spanish. Korean, Japanese, Russian, French and Spanish are machine translations. The game has no French pack, so to get French, pick it in Exiled's Toolkit's Language setting.[/*]
 [/list]
 
 [h2]What it touches[/h2]
@@ -66,7 +66,7 @@ For bugs, send BepInEx\LogOutput.log and BepInEx\save-backups.log.
 [*][b]Steam 云检查：[/b]如果存档突然比自己最近的备份还旧，会把两个都显示出来，保留哪个由你决定。[/*]
 [*][b]回收站、导出与导入：[/b]移除的备份保留 30 天。可以把备份导出为 .slsave 文件分享。[/*]
 [*][b]精简与空间上限，[/b]默认 2 GB。固定的备份始终保留。[/*]
-[*][b]六种语言：[/b]英文、中文、韩文、日文、俄文和法文。韩文、日文、俄文和法文是机器翻译。游戏没有法语翻译包，想用法语请在 Exiled's Toolkit 的「Language」设置中选择。[/*]
+[*][b]七种语言：[/b]英文、中文、韩文、日文、俄文、法文和西班牙文。韩文、日文、俄文、法文和西班牙文是机器翻译。游戏没有法语翻译包，想用法语请在 Exiled's Toolkit 的「Language」设置中选择。[/*]
 [/list]
 
 [h2]会用到什么[/h2]

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.1
+
+- Now in Spanish too. This is a machine translation. For Spanish you need Exiled's Toolkit 0.53.1 or later.
+
 ## 0.6.0
 
 - New look for the save manager: your saves on the left, the picked save and its backups in the middle, and the picked backup on the right. Everything the old one did is still there.
